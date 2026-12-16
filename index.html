@@ -1,14 +1,36 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Slither.io p5.js Edition</title>
-  <link rel="stylesheet" href="style.css">
-  <!-- Load p5.js library from CDN -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premier League Predictor – Make your picks</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <script src="sketch.js"></script> 
+  <nav>
+    <strong>⚽ PL Predictor</strong>
+    <a href="index.html" class="active">Make picks</a>
+    <a href="results.html">Results &amp; grades</a>
+  </nav>
+  <main>
+    <div class="toolbar">
+      <select id="matchday" aria-label="Matchday"></select>
+      <span id="summary"></span>
+    </div>
+    <details class="rules">
+      <summary>How scoring works (40 pts per match)</summary>
+      <ul>
+        <li><b>10</b> – correct winner (or draw)</li>
+        <li><b>10</b> – exact final score</li>
+        <li><b>10</b> – who's winning at half-time (or level)</li>
+        <li><b>10</b> – your goalscorer scores at any time (own goals don't count)</li>
+      </ul>
+      <p>Picks lock at kick-off. Grades appear at 10:00 UTC on the Monday after the matchday,
+        or Tuesday if there's a Monday night game. Picks are saved in this browser.</p>
+    </details>
+    <section id="matches">Loading…</section>
+  </main>
+  <script src="app.js"></script>
+  <script src="predict.js"></script>
 </body>
 </html>

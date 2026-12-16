@@ -1,16 +1,78 @@
 const fs = require("fs");
-async function main() {
-  const res = await fetch(
-    "https://api.football-data.org/v4/competitions/PL/matches",
-    { headers: { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN } }
-  );
-  if (!res.ok) throw new Error(`API error ${res.status}`);
 
-  const data = await res.json();
+const BASE = "https://api.football-data.org/v4/competitions/PL";
+const HEADERS = { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN };
+
+// Statuses that mean a match is "done" for this matchday (played, or not happening).
+const DONE = ["FINISHED", "AWARDED", "POSTPONED", "CANCELLED"];
+const NOT_STARTED = ["SCHEDULED", "TIMED", "POSTPONED", "CANCELLED"];
+
+async function get(path) {
+  const res = await fetch(BASE + path, { headers: HEADERS });
+  if (!res.ok) throw new Error(`API error ${res.status} on ${path}`);
+  return res.json();
+}
+
+function readJson(file, fallback) {
+  try {
+    return JSON.parse(fs.readFileSync(file, "utf8"));
+  } catch {
+    return fallback;
+  }
+}
+
+async function main() {
+  // 1. Fixtures + results (same as before)
+  const data = await get("/matches");
   fs.writeFileSync("matches.json", JSON.stringify(data, null, 2));
+
+  // 2. Squads, so people can pick a goalscorer (free tier)
+  try {
+    const teams = await get("/teams");
+    const slim = teams.teams.map((t) => ({
+      id: t.id,
+      name: t.name,
+      shortName: t.shortName,
+      tla: t.tla,
+      crest: t.crest,
+      squad: (t.squad || []).map((p) => ({ id: p.id, name: p.name, position: p.position })),
+    }));
+    fs.writeFileSync("teams.json", JSON.stringify({ updated: new Date().toISOString(), teams: slim }, null, 2));
+  } catch (err) {
+    console.warn("Could not update teams.json:", err.message);
+  }
+
+  // 3. Top scorers snapshot. Goal-by-goal data is a paid feature, but the
+  //    scorers table is free. We save a snapshot once each matchday is
+  //    finished; the difference between two snapshots tells us who scored.
+  const scorers = await get("/scorers?limit=500");
+  const goals = {};
+  for (const s of scorers.scorers || []) {
+    goals[s.player.id] = { goals: s.goals || 0, team: s.team.id, name: s.player.name };
+  }
+
+  const history = readJson("scorer-history.json", { snapshots: {} });
+  const byMatchday = {};
+  for (const m of data.matches) (byMatchday[m.matchday] ||= []).push(m);
+
+  for (const [md, list] of Object.entries(byMatchday)) {
+    if (history.snapshots[md]) continue;
+    if (!list.every((m) => DONE.includes(m.status))) continue;
+
+    // Only a clean snapshot if nothing from a later round has kicked off yet.
+    const lastKick = Math.max(...list.map((m) => Date.parse(m.utcDate)));
+    const laterStarted = data.matches.some(
+      (m) => m.matchday != md && Date.parse(m.utcDate) > lastKick && !NOT_STARTED.includes(m.status)
+    );
+    if (laterStarted) continue;
+
+    history.snapshots[md] = { takenAt: new Date().toISOString(), goals };
+    console.log(`Saved scorer snapshot for matchday ${md}`);
+  }
+  fs.writeFileSync("scorer-history.json", JSON.stringify(history, null, 2));
 }
 
 main().catch((err) => {
   console.error(err);
-  process.exit(1); 
+  process.exit(1);
 });
