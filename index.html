@@ -3,40 +3,35 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Premier League Predictor – Make your picks</title>
+  <title>PL Predictor | Make your picks</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Permanent+Marker&family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header class="masthead">
-    <a class="logo" href="index.html">PL Predictor
-      <svg class="scribble" viewBox="0 0 220 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9 C 40 3, 80 12, 120 6 S 190 4, 217 8" /></svg>
-    </a>
-    <p class="tagline">call the scores. get graded. bragging rights only.</p>
-    <nav>
-      <a href="index.html" class="tab tab-pick active" aria-current="page">make picks</a>
-      <a href="results.html" class="tab tab-grade">my grades</a>
-      <a href="leaderboard.html" class="tab tab-table">the table</a>
-    </nav>
-  </header>
+  <nav>
+    <a href="index.html" class="brand">PL Predictor</a>
+    <a href="index.html" class="active">Make picks</a>
+    <a href="results.html">Results</a>
+    <a href="leaderboard.html">Leaderboard</a>
+  </nav>
   <main>
     <section id="account" class="account" hidden></section>
     <div class="toolbar">
       <select id="matchday" aria-label="Matchday"></select>
       <span id="summary"></span>
     </div>
-    <details class="rules sticky">
-      <summary>how the points work (40 a game)</summary>
+    <details class="rules">
+      <summary>How the points work</summary>
       <ul>
-        <li><b>10</b> get the winner (or the draw)</li>
-        <li><b>10</b> nail the exact score</li>
-        <li><b>10</b> who's ahead at half-time (or level)</li>
-        <li><b>10</b> your guy scores at any point (own goals don't count, sorry)</li>
+        <li><b>10</b> for the right result (draws count)</li>
+        <li><b>10</b> for the exact score</li>
+        <li><b>10</b> for who's winning at half-time</li>
+        <li><b>10</b> if your goalscorer scores at any point (own goals don't count)</li>
       </ul>
-      <p>Picks lock at kick-off, no take-backs. Grades come out Monday morning (10:00 UTC),
-        or Tuesday if there's a Monday night game. Join the league and your picks save online; otherwise they just live in this browser.</p>
+      <p>So 40 is a perfect game. You can change picks right up to kick-off. Each matchday gets
+        scored on the Monday morning after, or Tuesday if there's a Monday night game.</p>
     </details>
     <section id="matches">Loading…</section>
   </main>

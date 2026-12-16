@@ -35,31 +35,30 @@ function matchCard(m, pick) {
       <span class="vs">${locked && m.score.fullTime.home != null ? `${m.score.fullTime.home}–${m.score.fullTime.away}` : "v"}</span>
       ${teamBadge(m.awayTeam)}
     </header>
-    ${locked ? `<span class="stamp">locked</span>` : ""}
-    <p class="kickoff">${fmtDate(Date.parse(m.utcDate))}</p>
+    <p class="kickoff">${fmtDate(Date.parse(m.utcDate))}${locked ? ` <span class="tag">Locked</span>` : ""}</p>
 
-    <label>who wins? <span class="worth">${POINTS.winner}</span></label>
+    <label>Result <span class="worth">${POINTS.winner}</span></label>
     ${choiceButtons("winner", m, p.winner, locked)}
 
-    <label>final score <span class="worth">${POINTS.score}</span></label>
+    <label>Score <span class="worth">${POINTS.score}</span></label>
     <div class="score">
       <input type="number" min="0" max="20" data-field="home" value="${p.home ?? ""}" ${locked ? "disabled" : ""} aria-label="${m.homeTeam.shortName} goals">
       <span>–</span>
       <input type="number" min="0" max="20" data-field="away" value="${p.away ?? ""}" ${locked ? "disabled" : ""} aria-label="${m.awayTeam.shortName} goals">
     </div>
 
-    <label>who's ahead at half-time? <span class="worth">${POINTS.halftime}</span></label>
+    <label>Winning at half-time <span class="worth">${POINTS.halftime}</span></label>
     ${choiceButtons("halftime", m, p.halftime, locked)}
 
-    <label>who scores? <span class="worth">${POINTS.scorer}</span></label>
+    <label>Goalscorer <span class="worth">${POINTS.scorer}</span></label>
     <select data-field="scorer" ${locked || !hasSquads ? "disabled" : ""}>
-      <option value="">${hasSquads ? "pick a player" : "Squads load after the next data update"}</option>
+      <option value="">${hasSquads ? "Pick a player" : "Squads aren't loaded yet"}</option>
       <option value="${NO_SCORER}" ${p.scorer === NO_SCORER ? "selected" : ""}>No goalscorer (0–0)</option>
       <optgroup label="${m.homeTeam.shortName}">${squadOptions(m.homeTeam, p.scorer)}</optgroup>
       <optgroup label="${m.awayTeam.shortName}">${squadOptions(m.awayTeam, p.scorer)}</optgroup>
     </select>
 
-    <p class="status" aria-live="polite">${!pick ? "" : pick.unsynced ? "saved here, not online yet" : "✓ saved"}</p>
+    <p class="status" aria-live="polite">${!pick ? "" : pick.unsynced ? "Saved on this device only" : "Saved"}</p>
     <p class="warn"></p>
   </article>`;
 }
@@ -74,9 +73,9 @@ function readCard(card) {
 function checkWarnings(card, pick) {
   const warns = [];
   const fromScore = resultOf(pick.home, pick.away);
-  if (fromScore && pick.winner && fromScore !== pick.winner) warns.push("your score and your winner don't match.");
-  if (pick.home === 0 && pick.away === 0 && pick.scorer && pick.scorer !== NO_SCORER) warns.push("0–0 but someone scores? pick one.");
-  if (pick.scorer === NO_SCORER && (pick.home > 0 || pick.away > 0)) warns.push("no goalscorer, but your score has goals.");
+  if (fromScore && pick.winner && fromScore !== pick.winner) warns.push("Your score and result don't match.");
+  if (pick.home === 0 && pick.away === 0 && pick.scorer && pick.scorer !== NO_SCORER) warns.push("You've gone 0–0 but picked a goalscorer.");
+  if (pick.scorer === NO_SCORER && (pick.home > 0 || pick.away > 0)) warns.push("You picked no goalscorer but your score has goals in it.");
   card.querySelector(".warn").textContent = warns.join(" ");
 }
 
@@ -90,17 +89,17 @@ function wireCard(card) {
     checkWarnings(card, pick);
     renderSummary();
     if (!onlineEnabled() || !getAccount()) {
-      status.textContent = "✓ saved";
+      status.textContent = "Saved";
       return;
     }
-    status.textContent = "saving…";
+    status.textContent = "Saving…";
     clearTimeout(timer);
     // Wait for typing to stop, and send one save at a time so they arrive in order.
     timer = setTimeout(() => {
       const latest = readCard(card);
       queue = queue.then(() => pushPick(id, latest)).then(
-        () => { status.textContent = "✓ saved to the league"; },
-        (err) => { status.textContent = `didn't save online (${err.message}). it's kept here and will try again.`; }
+        () => { status.textContent = "Saved"; },
+        (err) => { status.textContent = `Couldn't save online (${err.message}). It's kept on this device and I'll try again next time.`; }
       );
     }, 500);
   };
@@ -136,8 +135,8 @@ function renderSummary() {
   const done = list.filter((m) => picks[m.id]).length;
   const rel = releaseTime(list);
   document.getElementById("summary").innerHTML =
-    `<strong>${done}/${list.length}</strong> picked · up to <strong>${list.length * 40}</strong> pts this week` +
-    (rel ? ` · graded <strong>${fmtDate(rel, { weekday: "long", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</strong>` : "");
+    `${done} of ${list.length} picked` +
+    (rel ? ` · scored <strong>${fmtDate(rel, { weekday: "long", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</strong>` : "");
 }
 
 function render(md) {
@@ -156,11 +155,10 @@ function renderAccount() {
   box.hidden = false;
   const acc = getAccount();
   if (acc) {
-    box.innerHTML = `playing as <strong></strong> · your picks save to the league
-      · <button type="button" id="logout">log out</button>`;
+    box.innerHTML = `Signed in as <strong></strong> <button type="button" id="logout">Log out</button>`;
     box.querySelector("strong").textContent = acc.name;
     box.querySelector("#logout").onclick = () => {
-      if (!confirm("Log out on this device? Your picks stay saved in the league.")) return;
+      if (!confirm("Log out on this device? Your picks are still saved.")) return;
       leaveLeague();
       renderAccount();
       render(currentMd);
@@ -169,13 +167,13 @@ function renderAccount() {
   }
   box.innerHTML = `
     <form id="join">
-      <strong>join the league</strong>
-      <input name="name" placeholder="name (or nickname)" maxlength="20" required autocomplete="nickname">
-      <input name="pin" type="password" placeholder="PIN, 4+ characters" minlength="4" required autocomplete="current-password">
-      <button type="submit">join / log in</button>
+      <strong>Join the league</strong>
+      <input name="name" placeholder="Name" maxlength="20" required autocomplete="nickname">
+      <input name="pin" type="password" placeholder="PIN" minlength="4" required autocomplete="current-password">
+      <button type="submit">Go</button>
       <span class="err" aria-live="polite"></span>
     </form>
-    <small>new name = new player. same name + PIN works on any phone or laptop. your name shows on the table.</small>`;
+    <small>First time? Pick a name and a PIN (at least 4 characters). Use the same ones to sign in on your phone or laptop. Your name will show on the league table.</small>`;
   const form = box.querySelector("form");
   form.onsubmit = async (e) => {
     e.preventDefault();
@@ -207,6 +205,6 @@ function renderAccount() {
     await syncPicks(DATA);
     render(currentMd);
   } catch (err) {
-    document.getElementById("summary").insertAdjacentText("beforeend", ` · couldn't reach the league (${err.message})`);
+    document.getElementById("summary").insertAdjacentText("beforeend", ` · Couldn't connect to the league (${err.message})`);
   }
 })();
