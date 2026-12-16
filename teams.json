@@ -1,1 +1,2955 @@
-{ "teams": [] }
+{
+  "updated": "2026-12-16T05:20:24.352Z",
+  "teams": [
+    {
+      "id": 57,
+      "name": "Arsenal FC",
+      "shortName": "Arsenal",
+      "tla": "ARS",
+      "crest": "https://crests.football-data.org/57.png",
+      "squad": [
+        {
+          "id": 3189,
+          "name": "Kepa Arrizabalaga",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 4832,
+          "name": "David Raya",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 74831,
+          "name": "Illan Meslier",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 6154,
+          "name": "Ben White",
+          "position": "Defence"
+        },
+        {
+          "id": 6317,
+          "name": "Ezri Konsa",
+          "position": "Defence"
+        },
+        {
+          "id": 23128,
+          "name": "Gabriel Magalhães",
+          "position": "Defence"
+        },
+        {
+          "id": 80171,
+          "name": "William Saliba",
+          "position": "Defence"
+        },
+        {
+          "id": 98816,
+          "name": "Jurrien Timber",
+          "position": "Defence"
+        },
+        {
+          "id": 125674,
+          "name": "Piero Hincapié",
+          "position": "Defence"
+        },
+        {
+          "id": 133512,
+          "name": "Riccardo Calafiori",
+          "position": "Defence"
+        },
+        {
+          "id": 172839,
+          "name": "Cristhian Mosquera",
+          "position": "Defence"
+        },
+        {
+          "id": 1684,
+          "name": "Bruno Guimarães",
+          "position": "Midfield"
+        },
+        {
+          "id": 4032,
+          "name": "Eberechi Eze",
+          "position": "Midfield"
+        },
+        {
+          "id": 7427,
+          "name": "Martin Ødegaard",
+          "position": "Midfield"
+        },
+        {
+          "id": 7935,
+          "name": "Mikel Merino",
+          "position": "Midfield"
+        },
+        {
+          "id": 8215,
+          "name": "Declan Rice",
+          "position": "Midfield"
+        },
+        {
+          "id": 115035,
+          "name": "Martín Zubimendi",
+          "position": "Midfield"
+        },
+        {
+          "id": 244120,
+          "name": "Myles Lewis-Skelly",
+          "position": "Midfield"
+        },
+        {
+          "id": 171,
+          "name": "Kai Havertz",
+          "position": "Offence"
+        },
+        {
+          "id": 8279,
+          "name": "Viktor Gyökeres",
+          "position": "Offence"
+        },
+        {
+          "id": 99813,
+          "name": "Bukayo Saka",
+          "position": "Offence"
+        },
+        {
+          "id": 144434,
+          "name": "Christos Tzolis",
+          "position": "Offence"
+        },
+        {
+          "id": 167720,
+          "name": "Noni Madueke",
+          "position": "Offence"
+        },
+        {
+          "id": 285128,
+          "name": "Max Dowman",
+          "position": "Offence"
+        },
+        {
+          "id": 302255,
+          "name": "Maalik Hashi",
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "name": "Aston Villa FC",
+      "shortName": "Aston Villa",
+      "tla": "AVL",
+      "crest": "https://crests.football-data.org/58.png",
+      "squad": [
+        {
+          "id": 7675,
+          "name": "Marco Bizot",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 118920,
+          "name": "Zion Suzuki",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 204460,
+          "name": "James Wright",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 3492,
+          "name": "Victor Nilsson-Lindelöf",
+          "position": "Defence"
+        },
+        {
+          "id": 8158,
+          "name": "Aaron Wan-Bissaka",
+          "position": "Defence"
+        },
+        {
+          "id": 8235,
+          "name": "Tyrone Mings",
+          "position": "Defence"
+        },
+        {
+          "id": 11644,
+          "name": "Matty Cash",
+          "position": "Defence"
+        },
+        {
+          "id": 33109,
+          "name": "Pau Torres",
+          "position": "Defence"
+        },
+        {
+          "id": 131035,
+          "name": "Taylor Harwood-Bellis",
+          "position": "Defence"
+        },
+        {
+          "id": 131120,
+          "name": "Ian Maatsen",
+          "position": "Defence"
+        },
+        {
+          "id": 151241,
+          "name": "Matteo Ruggeri",
+          "position": "Defence"
+        },
+        {
+          "id": 276000,
+          "name": "Modou Keba Cisse",
+          "position": "Defence"
+        },
+        {
+          "id": 3181,
+          "name": "Leon Goretzka",
+          "position": "Midfield"
+        },
+        {
+          "id": 7817,
+          "name": "Ross Barkley",
+          "position": "Midfield"
+        },
+        {
+          "id": 8346,
+          "name": "Boubacar Kamara",
+          "position": "Midfield"
+        },
+        {
+          "id": 31941,
+          "name": "Emiliano Buendía",
+          "position": "Midfield"
+        },
+        {
+          "id": 34646,
+          "name": "John McGinn",
+          "position": "Midfield"
+        },
+        {
+          "id": 114024,
+          "name": "Amadou Onana",
+          "position": "Midfield"
+        },
+        {
+          "id": 138034,
+          "name": "João Gomes",
+          "position": "Midfield"
+        },
+        {
+          "id": 172899,
+          "name": "Lamare Bogarde",
+          "position": "Midfield"
+        },
+        {
+          "id": 212309,
+          "name": "Johan Manzambi",
+          "position": "Midfield"
+        },
+        {
+          "id": 7985,
+          "name": "Tammy Abraham",
+          "position": "Offence"
+        },
+        {
+          "id": 152515,
+          "name": "Nicolas Jackson",
+          "position": "Offence"
+        },
+        {
+          "id": 181901,
+          "name": "Alejandro Garnacho",
+          "position": "Offence"
+        },
+        {
+          "id": 260718,
+          "name": "Alysson",
+          "position": "Offence"
+        },
+        {
+          "id": 265040,
+          "name": "Ibrahim M'Baye",
+          "position": "Offence"
+        },
+        {
+          "id": 280446,
+          "name": "Brian Madjo",
+          "position": "Offence"
+        },
+        {
+          "id": 289528,
+          "name": "George Hemmings",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "name": "Chelsea FC",
+      "shortName": "Chelsea",
+      "tla": "CHE",
+      "crest": "https://crests.football-data.org/61.png",
+      "squad": [
+        {
+          "id": 3141,
+          "name": "Emiliano Martínez",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 137544,
+          "name": "Gabriel Slonina",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 175910,
+          "name": "Teddy Sharman-Lowe",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 191068,
+          "name": "Mike Penders",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 8545,
+          "name": "Wesley Fofana",
+          "position": "Defence"
+        },
+        {
+          "id": 56628,
+          "name": "Reece James",
+          "position": "Defence"
+        },
+        {
+          "id": 82351,
+          "name": "Maxence Lacroix",
+          "position": "Defence"
+        },
+        {
+          "id": 151251,
+          "name": "Pep Chavarría",
+          "position": "Defence"
+        },
+        {
+          "id": 152498,
+          "name": "Malo Gusto",
+          "position": "Defence"
+        },
+        {
+          "id": 170440,
+          "name": "Levi Colwill",
+          "position": "Defence"
+        },
+        {
+          "id": 189477,
+          "name": "Jorrel Hato",
+          "position": "Defence"
+        },
+        {
+          "id": 206136,
+          "name": "Marco Palestra",
+          "position": "Defence"
+        },
+        {
+          "id": 209148,
+          "name": "Aaron Anselmino",
+          "position": "Defence"
+        },
+        {
+          "id": 249320,
+          "name": "Josh Acheampong",
+          "position": "Defence"
+        },
+        {
+          "id": 3320,
+          "name": "Jordan Henderson",
+          "position": "Midfield"
+        },
+        {
+          "id": 82140,
+          "name": "Morgan Rogers",
+          "position": "Midfield"
+        },
+        {
+          "id": 121103,
+          "name": "Moisés Caicedo",
+          "position": "Midfield"
+        },
+        {
+          "id": 144892,
+          "name": "Cole Palmer",
+          "position": "Midfield"
+        },
+        {
+          "id": 170261,
+          "name": "Valentin Barco",
+          "position": "Midfield"
+        },
+        {
+          "id": 172738,
+          "name": "Romeo Lavia",
+          "position": "Midfield"
+        },
+        {
+          "id": 301113,
+          "name": "Mahdi Nicoll-Jazuli",
+          "position": "Midfield"
+        },
+        {
+          "id": 2074,
+          "name": "Pedro Neto",
+          "position": "Offence"
+        },
+        {
+          "id": 3328,
+          "name": "Danny Welbeck",
+          "position": "Offence"
+        },
+        {
+          "id": 103125,
+          "name": "João Pedro",
+          "position": "Offence"
+        },
+        {
+          "id": 150599,
+          "name": "Emanuel Emegha",
+          "position": "Offence"
+        },
+        {
+          "id": 179460,
+          "name": "Jamie Bynoe-Gittens",
+          "position": "Offence"
+        },
+        {
+          "id": 229421,
+          "name": "Geovany Quenda",
+          "position": "Offence"
+        },
+        {
+          "id": 244778,
+          "name": "Estevao",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "name": "Everton FC",
+      "shortName": "Everton",
+      "tla": "EVE",
+      "crest": "https://crests.football-data.org/62.png",
+      "squad": [
+        {
+          "id": 3309,
+          "name": "Jordan Pickford",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 6180,
+          "name": "Thomas King",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 82135,
+          "name": "Mark Travers",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 3316,
+          "name": "James Tarkowski",
+          "position": "Defence"
+        },
+        {
+          "id": 7792,
+          "name": "Ainsley Maitland-Niles",
+          "position": "Defence"
+        },
+        {
+          "id": 7829,
+          "name": "Michael Keane",
+          "position": "Defence"
+        },
+        {
+          "id": 16165,
+          "name": "Vitalii Mykolenko",
+          "position": "Defence"
+        },
+        {
+          "id": 114120,
+          "name": "Jarrad Branthwaite",
+          "position": "Defence"
+        },
+        {
+          "id": 131569,
+          "name": "Jake O'Brien",
+          "position": "Defence"
+        },
+        {
+          "id": 24102,
+          "name": "Christian Nørgaard",
+          "position": "Midfield"
+        },
+        {
+          "id": 101076,
+          "name": "James Garner",
+          "position": "Midfield"
+        },
+        {
+          "id": 136284,
+          "name": "Hayden Hackney",
+          "position": "Midfield"
+        },
+        {
+          "id": 140194,
+          "name": "Kiernan Dewsbury Hall",
+          "position": "Midfield"
+        },
+        {
+          "id": 140269,
+          "name": "Carlos Alcaraz",
+          "position": "Midfield"
+        },
+        {
+          "id": 156552,
+          "name": "Merlin Röhl",
+          "position": "Midfield"
+        },
+        {
+          "id": 264281,
+          "name": "Harrison Armstrong",
+          "position": "Midfield"
+        },
+        {
+          "id": 3895,
+          "name": "Jack Grealish",
+          "position": "Offence"
+        },
+        {
+          "id": 124694,
+          "name": "Brennan Johnson",
+          "position": "Offence"
+        },
+        {
+          "id": 171995,
+          "name": "Thierno Barry",
+          "position": "Offence"
+        },
+        {
+          "id": 218525,
+          "name": "Tyler Dibling",
+          "position": "Offence"
+        },
+        {
+          "id": 244747,
+          "name": "Briaden Graham",
+          "position": "Offence"
+        },
+        {
+          "id": 250436,
+          "name": "Tyrique George",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "name": "Fulham FC",
+      "shortName": "Fulham",
+      "tla": "FUL",
+      "crest": "https://crests.football-data.org/63.png",
+      "squad": [
+        {
+          "id": 3174,
+          "name": "Bernd Leno",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 8366,
+          "name": "Benjamin Lecomte",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 300279,
+          "name": "Alex Borto",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 1836,
+          "name": "Timothy Castagne",
+          "position": "Defence"
+        },
+        {
+          "id": 2253,
+          "name": "Joachim Andersen",
+          "position": "Defence"
+        },
+        {
+          "id": 3927,
+          "name": "Antonee Robinson",
+          "position": "Defence"
+        },
+        {
+          "id": 3959,
+          "name": "Ryan Sessegnon",
+          "position": "Defence"
+        },
+        {
+          "id": 8460,
+          "name": "Kenny Tete",
+          "position": "Defence"
+        },
+        {
+          "id": 98750,
+          "name": "Jorge Cuenca",
+          "position": "Defence"
+        },
+        {
+          "id": 123212,
+          "name": "David Affengruber",
+          "position": "Defence"
+        },
+        {
+          "id": 146154,
+          "name": "Calvin Bassey",
+          "position": "Defence"
+        },
+        {
+          "id": 3392,
+          "name": "Alex Iwobi",
+          "position": "Midfield"
+        },
+        {
+          "id": 3965,
+          "name": "Tom Cairney",
+          "position": "Midfield"
+        },
+        {
+          "id": 3995,
+          "name": "Harrison Reed",
+          "position": "Midfield"
+        },
+        {
+          "id": 8973,
+          "name": "Sander Berge",
+          "position": "Midfield"
+        },
+        {
+          "id": 85570,
+          "name": "Emile Smith Rowe",
+          "position": "Midfield"
+        },
+        {
+          "id": 180563,
+          "name": "Hugo Larsson",
+          "position": "Midfield"
+        },
+        {
+          "id": 192108,
+          "name": "Shea Charles",
+          "position": "Midfield"
+        },
+        {
+          "id": 246418,
+          "name": "Joshua King",
+          "position": "Midfield"
+        },
+        {
+          "id": 290848,
+          "name": "César Palacios",
+          "position": "Midfield"
+        },
+        {
+          "id": 291727,
+          "name": "Manuel Angel",
+          "position": "Midfield"
+        },
+        {
+          "id": 138036,
+          "name": "Rodrigo Muniz",
+          "position": "Offence"
+        },
+        {
+          "id": 179122,
+          "name": "Kevin Santos",
+          "position": "Offence"
+        },
+        {
+          "id": 179716,
+          "name": "Oscar Bobb",
+          "position": "Offence"
+        },
+        {
+          "id": 217577,
+          "name": "Jonah Kusi-Asare",
+          "position": "Offence"
+        },
+        {
+          "id": 217658,
+          "name": "Gonzalo García",
+          "position": "Offence"
+        },
+        {
+          "id": 304751,
+          "name": "Dan Casey",
+          "position": null
+        },
+        {
+          "id": 304210,
+          "name": "Dino Kaiser",
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "name": "Liverpool FC",
+      "shortName": "Liverpool",
+      "tla": "LIV",
+      "crest": "https://crests.football-data.org/64.png",
+      "squad": [
+        {
+          "id": 1795,
+          "name": "Alisson Becker",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 11629,
+          "name": "Freddie Woodman",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 84506,
+          "name": "Giorgi Mamardashvili",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 152579,
+          "name": "Vítězslav Jaroš",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 165154,
+          "name": "Harvey Davies",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 7383,
+          "name": "Kostas Tsimikas",
+          "position": "Defence"
+        },
+        {
+          "id": 7862,
+          "name": "Joe Gomez",
+          "position": "Defence"
+        },
+        {
+          "id": 7869,
+          "name": "Virgil van Dijk",
+          "position": "Defence"
+        },
+        {
+          "id": 28292,
+          "name": "Ronald Araújo",
+          "position": "Defence"
+        },
+        {
+          "id": 128954,
+          "name": "Jeremie Frimpong",
+          "position": "Defence"
+        },
+        {
+          "id": 171141,
+          "name": "Milos Kerkez",
+          "position": "Defence"
+        },
+        {
+          "id": 175865,
+          "name": "Conor Bradley",
+          "position": "Defence"
+        },
+        {
+          "id": 192563,
+          "name": "Giovanni Leoni",
+          "position": "Defence"
+        },
+        {
+          "id": 206127,
+          "name": "Jeremy Jacquet",
+          "position": "Defence"
+        },
+        {
+          "id": 3269,
+          "name": "Wataru Endō",
+          "position": "Midfield"
+        },
+        {
+          "id": 16347,
+          "name": "Dominik Szoboszlai",
+          "position": "Midfield"
+        },
+        {
+          "id": 19334,
+          "name": "Florian Wirtz",
+          "position": "Midfield"
+        },
+        {
+          "id": 45681,
+          "name": "Alexis Mac Allister",
+          "position": "Midfield"
+        },
+        {
+          "id": 81793,
+          "name": "Ryan Gravenberch",
+          "position": "Midfield"
+        },
+        {
+          "id": 214502,
+          "name": "James McConnell",
+          "position": "Midfield"
+        },
+        {
+          "id": 230517,
+          "name": "Trey Nyoni",
+          "position": "Midfield"
+        },
+        {
+          "id": 1780,
+          "name": "Federico Chiesa",
+          "position": "Offence"
+        },
+        {
+          "id": 6486,
+          "name": "Alexander Isak",
+          "position": "Offence"
+        },
+        {
+          "id": 7459,
+          "name": "Cody Gakpo",
+          "position": "Offence"
+        },
+        {
+          "id": 152454,
+          "name": "Hugo Ekitike",
+          "position": "Offence"
+        },
+        {
+          "id": 172762,
+          "name": "Bradley Barcola",
+          "position": "Offence"
+        },
+        {
+          "id": 244989,
+          "name": "Lewis Koumas",
+          "position": "Offence"
+        },
+        {
+          "id": 273423,
+          "name": "Víctor Muñoz",
+          "position": "Offence"
+        },
+        {
+          "id": 273453,
+          "name": "Rio Ngumoha",
+          "position": "Offence"
+        },
+        {
+          "id": 302268,
+          "name": "Joshua Sonni-Lambie",
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "name": "Manchester City FC",
+      "shortName": "Man City",
+      "tla": "MCI",
+      "crest": "https://crests.football-data.org/65.png",
+      "squad": [
+        {
+          "id": 6,
+          "name": "Géronimo Rulli",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 1731,
+          "name": "Gianluigi Donnarumma",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 3953,
+          "name": "Marcus Bettinelli",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 8642,
+          "name": "Rayan Aït Nouri",
+          "position": "Defence"
+        },
+        {
+          "id": 10183,
+          "name": "Rúben Dias",
+          "position": "Defence"
+        },
+        {
+          "id": 91512,
+          "name": "Matheus Nunes",
+          "position": "Defence"
+        },
+        {
+          "id": 118489,
+          "name": "Marc Guéhi",
+          "position": "Defence"
+        },
+        {
+          "id": 122266,
+          "name": "Joško Gvardiol",
+          "position": "Defence"
+        },
+        {
+          "id": 187202,
+          "name": "Rico Lewis",
+          "position": "Defence"
+        },
+        {
+          "id": 206743,
+          "name": "Nico O'Reilly",
+          "position": "Defence"
+        },
+        {
+          "id": 212868,
+          "name": "Abdukodir Khusanov",
+          "position": "Defence"
+        },
+        {
+          "id": 249196,
+          "name": "Vitor Reis",
+          "position": "Defence"
+        },
+        {
+          "id": 65,
+          "name": "Mateo Kovačić",
+          "position": "Midfield"
+        },
+        {
+          "id": 7888,
+          "name": "Phil Foden",
+          "position": "Midfield"
+        },
+        {
+          "id": 102603,
+          "name": "Enzo Fernández",
+          "position": "Midfield"
+        },
+        {
+          "id": 107330,
+          "name": "Elliot Anderson",
+          "position": "Midfield"
+        },
+        {
+          "id": 133242,
+          "name": "Rayan Cherki",
+          "position": "Midfield"
+        },
+        {
+          "id": 221819,
+          "name": "Ayyoub Bouaddi",
+          "position": "Midfield"
+        },
+        {
+          "id": 4417,
+          "name": "Antoine Semenyo",
+          "position": "Offence"
+        },
+        {
+          "id": 38101,
+          "name": "Erling Haaland",
+          "position": "Offence"
+        },
+        {
+          "id": 94091,
+          "name": "Iliman Ndiaye",
+          "position": "Offence"
+        },
+        {
+          "id": 99775,
+          "name": "Jeremy Doku",
+          "position": "Offence"
+        },
+        {
+          "id": 274216,
+          "name": "Allan",
+          "position": "Offence"
+        },
+        {
+          "id": 286950,
+          "name": "Ryan McAidoo",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "name": "Manchester United FC",
+      "shortName": "Man United",
+      "tla": "MUN",
+      "crest": "https://crests.football-data.org/66.png",
+      "squad": [
+        {
+          "id": 7913,
+          "name": "Karl Darlow",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 8035,
+          "name": "Tom Heaton",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 129946,
+          "name": "Senne Lammens",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 210730,
+          "name": "Dermot Mee",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 3326,
+          "name": "Harry Maguire",
+          "position": "Defence"
+        },
+        {
+          "id": 7549,
+          "name": "Matthijs de Ligt",
+          "position": "Defence"
+        },
+        {
+          "id": 7553,
+          "name": "Noussair Mazraoui",
+          "position": "Defence"
+        },
+        {
+          "id": 7898,
+          "name": "Luke Shaw",
+          "position": "Defence"
+        },
+        {
+          "id": 15905,
+          "name": "Diogo Dalot",
+          "position": "Defence"
+        },
+        {
+          "id": 46451,
+          "name": "Lisandro Martínez",
+          "position": "Defence"
+        },
+        {
+          "id": 181933,
+          "name": "Leny Yoro",
+          "position": "Defence"
+        },
+        {
+          "id": 210150,
+          "name": "Harry Amass",
+          "position": "Defence"
+        },
+        {
+          "id": 247644,
+          "name": "Ayden Heaven",
+          "position": "Defence"
+        },
+        {
+          "id": 3257,
+          "name": "Bruno Fernandes",
+          "position": "Midfield"
+        },
+        {
+          "id": 3658,
+          "name": "Youri Tielemans",
+          "position": "Midfield"
+        },
+        {
+          "id": 7599,
+          "name": "Mason Mount",
+          "position": "Midfield"
+        },
+        {
+          "id": 28549,
+          "name": "Manuel Ugarte",
+          "position": "Midfield"
+        },
+        {
+          "id": 166366,
+          "name": "Andrey Santos",
+          "position": "Midfield"
+        },
+        {
+          "id": 178604,
+          "name": "Carlos Baleba",
+          "position": "Midfield"
+        },
+        {
+          "id": 190797,
+          "name": "Kobbie Mainoo",
+          "position": "Midfield"
+        },
+        {
+          "id": 290139,
+          "name": "Tyler Fletcher",
+          "position": "Midfield"
+        },
+        {
+          "id": 3331,
+          "name": "Marcus Rashford",
+          "position": "Offence"
+        },
+        {
+          "id": 8626,
+          "name": "Bryan Mbeumo",
+          "position": "Offence"
+        },
+        {
+          "id": 30842,
+          "name": "Matheus Cunha",
+          "position": "Offence"
+        },
+        {
+          "id": 99731,
+          "name": "Joshua Zirkzee",
+          "position": "Offence"
+        },
+        {
+          "id": 124244,
+          "name": "Benjamin Šeško",
+          "position": "Offence"
+        },
+        {
+          "id": 133584,
+          "name": "Amad Diallo",
+          "position": "Offence"
+        },
+        {
+          "id": 211559,
+          "name": "Patrick Dorgu",
+          "position": "Offence"
+        },
+        {
+          "id": 289557,
+          "name": "Shea Lacey",
+          "position": "Offence"
+        },
+        {
+          "id": 302252,
+          "name": "Daniel Armer",
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "name": "Newcastle United FC",
+      "shortName": "Newcastle",
+      "tla": "NEW",
+      "crest": "https://crests.football-data.org/67.png",
+      "squad": [
+        {
+          "id": 3310,
+          "name": "Nick Pope",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 5048,
+          "name": "Mark Gillespie",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 146753,
+          "name": "Lukáš Horníček",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 191388,
+          "name": "Ewen Jaouen",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 88,
+          "name": "Fabian Schär",
+          "position": "Defence"
+        },
+        {
+          "id": 4870,
+          "name": "Dan Burn",
+          "position": "Defence"
+        },
+        {
+          "id": 81082,
+          "name": "Sven Botman",
+          "position": "Defence"
+        },
+        {
+          "id": 81816,
+          "name": "Amar Dedić",
+          "position": "Defence"
+        },
+        {
+          "id": 142732,
+          "name": "Malick Thiaw",
+          "position": "Defence"
+        },
+        {
+          "id": 168712,
+          "name": "Valentino Livramento",
+          "position": "Defence"
+        },
+        {
+          "id": 191140,
+          "name": "Lewis Hall",
+          "position": "Defence"
+        },
+        {
+          "id": 7798,
+          "name": "Joe Willock",
+          "position": "Midfield"
+        },
+        {
+          "id": 10653,
+          "name": "Joelinton",
+          "position": "Midfield"
+        },
+        {
+          "id": 111437,
+          "name": "Jacob Ramsey",
+          "position": "Midfield"
+        },
+        {
+          "id": 171986,
+          "name": "Nico Gonzalez",
+          "position": "Midfield"
+        },
+        {
+          "id": 191939,
+          "name": "Lewis Miley",
+          "position": "Midfield"
+        },
+        {
+          "id": 251265,
+          "name": "Sean Steur",
+          "position": "Midfield"
+        },
+        {
+          "id": 272943,
+          "name": "Aladji Bamba",
+          "position": "Midfield"
+        },
+        {
+          "id": 612,
+          "name": "Yoane Wissa",
+          "position": "Offence"
+        },
+        {
+          "id": 7934,
+          "name": "Jacob Murphy",
+          "position": "Offence"
+        },
+        {
+          "id": 8076,
+          "name": "Harvey Barnes",
+          "position": "Offence"
+        },
+        {
+          "id": 166376,
+          "name": "Anthony Elanga",
+          "position": "Offence"
+        },
+        {
+          "id": 169324,
+          "name": "William Osula",
+          "position": "Offence"
+        },
+        {
+          "id": 213511,
+          "name": "Matias Fernandez-Pardo",
+          "position": "Offence"
+        },
+        {
+          "id": 249312,
+          "name": "Bazoumana Touré",
+          "position": "Offence"
+        },
+        {
+          "id": 304753,
+          "name": "Afner Cá",
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "name": "Sunderland AFC",
+      "shortName": "Sunderland",
+      "tla": "SUN",
+      "crest": "https://crests.football-data.org/71.png",
+      "squad": [
+        {
+          "id": 4292,
+          "name": "Simon Moore",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 137691,
+          "name": "Robin Roefs",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 150893,
+          "name": "Melker Ellborg",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 3650,
+          "name": "Thomas Meunier",
+          "position": "Defence"
+        },
+        {
+          "id": 6259,
+          "name": "Luke O'Nien",
+          "position": "Defence"
+        },
+        {
+          "id": 6655,
+          "name": "Kevin Danso",
+          "position": "Defence"
+        },
+        {
+          "id": 8371,
+          "name": "Nordi Mukiele",
+          "position": "Defence"
+        },
+        {
+          "id": 37094,
+          "name": "Reinildo",
+          "position": "Defence"
+        },
+        {
+          "id": 46491,
+          "name": "Omar Alderete",
+          "position": "Defence"
+        },
+        {
+          "id": 117687,
+          "name": "Trai Hume",
+          "position": "Defence"
+        },
+        {
+          "id": 121109,
+          "name": "Daniel Ballard",
+          "position": "Defence"
+        },
+        {
+          "id": 161270,
+          "name": "Aji Alese",
+          "position": "Defence"
+        },
+        {
+          "id": 264401,
+          "name": "Dayann Methalie",
+          "position": "Defence"
+        },
+        {
+          "id": 3477,
+          "name": "Granit Xhaka",
+          "position": "Midfield"
+        },
+        {
+          "id": 11362,
+          "name": "Alan Browne",
+          "position": "Midfield"
+        },
+        {
+          "id": 99664,
+          "name": "Enzo Le Fée",
+          "position": "Midfield"
+        },
+        {
+          "id": 171876,
+          "name": "Habib Diarra",
+          "position": "Midfield"
+        },
+        {
+          "id": 182273,
+          "name": "Noah Sadiki",
+          "position": "Midfield"
+        },
+        {
+          "id": 190817,
+          "name": "Chris Rigg",
+          "position": "Midfield"
+        },
+        {
+          "id": 286011,
+          "name": "Jules Ahoka",
+          "position": "Midfield"
+        },
+        {
+          "id": 83599,
+          "name": "Wilson Isidor",
+          "position": "Offence"
+        },
+        {
+          "id": 97535,
+          "name": "Brian Brobbey",
+          "position": "Offence"
+        },
+        {
+          "id": 165311,
+          "name": "Abdoullah Ba",
+          "position": "Offence"
+        },
+        {
+          "id": 172275,
+          "name": "Romaine Mundle",
+          "position": "Offence"
+        },
+        {
+          "id": 187065,
+          "name": "Malick Fofana",
+          "position": "Offence"
+        },
+        {
+          "id": 187375,
+          "name": "Nilson Angulo",
+          "position": "Offence"
+        },
+        {
+          "id": 192313,
+          "name": "Chemsdine Talbi",
+          "position": "Offence"
+        },
+        {
+          "id": 290809,
+          "name": "Jocelin Bi",
+          "position": "Offence"
+        },
+        {
+          "id": 304718,
+          "name": "Archie Lightfoot",
+          "position": null
+        },
+        {
+          "id": 304337,
+          "name": "Joe Cowan",
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "name": "Tottenham Hotspur FC",
+      "shortName": "Tottenham",
+      "tla": "TOT",
+      "crest": "https://crests.football-data.org/73.png",
+      "squad": [
+        {
+          "id": 7914,
+          "name": "Martin Dúbravka",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 133229,
+          "name": "Brandon Austin",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 255239,
+          "name": "Antonín Kinský",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 7868,
+          "name": "Andrew Robertson",
+          "position": "Defence"
+        },
+        {
+          "id": 7880,
+          "name": "Tosin Adarabioyo",
+          "position": "Defence"
+        },
+        {
+          "id": 7994,
+          "name": "Ben Davies",
+          "position": "Defence"
+        },
+        {
+          "id": 46046,
+          "name": "Marcos Senesi",
+          "position": "Defence"
+        },
+        {
+          "id": 81037,
+          "name": "Pedro Porro",
+          "position": "Defence"
+        },
+        {
+          "id": 98566,
+          "name": "Jan Paul van Hecke",
+          "position": "Defence"
+        },
+        {
+          "id": 131177,
+          "name": "Mickey van de Ven",
+          "position": "Defence"
+        },
+        {
+          "id": 170378,
+          "name": "Destiny Udogie",
+          "position": "Defence"
+        },
+        {
+          "id": 177040,
+          "name": "Archie Gray",
+          "position": "Defence"
+        },
+        {
+          "id": 1859,
+          "name": "Dejan Kulusevski",
+          "position": "Midfield"
+        },
+        {
+          "id": 2041,
+          "name": "Rodrigo Bentancur",
+          "position": "Midfield"
+        },
+        {
+          "id": 2563,
+          "name": "Sandro Tonali",
+          "position": "Midfield"
+        },
+        {
+          "id": 3992,
+          "name": "James Maddison",
+          "position": "Midfield"
+        },
+        {
+          "id": 119265,
+          "name": "Conor Gallagher",
+          "position": "Midfield"
+        },
+        {
+          "id": 148289,
+          "name": "Xavi Simons",
+          "position": "Midfield"
+        },
+        {
+          "id": 187216,
+          "name": "Mateus Fernandes",
+          "position": "Midfield"
+        },
+        {
+          "id": 193622,
+          "name": "Lucas Bergvall",
+          "position": "Midfield"
+        },
+        {
+          "id": 272687,
+          "name": "Luca Williams-Barnett",
+          "position": "Midfield"
+        },
+        {
+          "id": 7878,
+          "name": "Dominic Solanke",
+          "position": "Offence"
+        },
+        {
+          "id": 8133,
+          "name": "Richarlison",
+          "position": "Offence"
+        },
+        {
+          "id": 66896,
+          "name": "Omar Marmoush",
+          "position": "Offence"
+        },
+        {
+          "id": 77399,
+          "name": "Mohammed Kudus",
+          "position": "Offence"
+        },
+        {
+          "id": 98978,
+          "name": "Mykhailo Mudryk",
+          "position": "Offence"
+        },
+        {
+          "id": 146352,
+          "name": "Sávio",
+          "position": "Offence"
+        },
+        {
+          "id": 171977,
+          "name": "Mathys Tel",
+          "position": "Offence"
+        },
+        {
+          "id": 184999,
+          "name": "Wilson Odobert",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 322,
+      "name": "Hull City AFC",
+      "shortName": "Hull City",
+      "tla": "HUL",
+      "crest": "https://crests.football-data.org/322.png",
+      "squad": [
+        {
+          "id": 3308,
+          "name": "Jack Butland",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 6300,
+          "name": "Dillon Phillips",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 170812,
+          "name": "Konstantinos Tzolakis",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 3962,
+          "name": "Matt Targett",
+          "position": "Defence"
+        },
+        {
+          "id": 4058,
+          "name": "Paddy McNair",
+          "position": "Defence"
+        },
+        {
+          "id": 4425,
+          "name": "John Egan",
+          "position": "Defence"
+        },
+        {
+          "id": 5322,
+          "name": "Lewie Coyle",
+          "position": "Defence"
+        },
+        {
+          "id": 6451,
+          "name": "Semi Ajayi",
+          "position": "Defence"
+        },
+        {
+          "id": 82148,
+          "name": "Ryan John Giles",
+          "position": "Defence"
+        },
+        {
+          "id": 177169,
+          "name": "Brooke Norton-Cuffy",
+          "position": "Defence"
+        },
+        {
+          "id": 189278,
+          "name": "Charlie Hughes",
+          "position": "Defence"
+        },
+        {
+          "id": 190558,
+          "name": "Nobel Mendy",
+          "position": "Defence"
+        },
+        {
+          "id": 270733,
+          "name": "Lucas Herrington",
+          "position": "Defence"
+        },
+        {
+          "id": 4309,
+          "name": "Regan Slater",
+          "position": "Midfield"
+        },
+        {
+          "id": 11306,
+          "name": "Kieran Dowell",
+          "position": "Midfield"
+        },
+        {
+          "id": 49092,
+          "name": "Hidemasa Morita",
+          "position": "Midfield"
+        },
+        {
+          "id": 147914,
+          "name": "Eliot Matazo",
+          "position": "Midfield"
+        },
+        {
+          "id": 169326,
+          "name": "Tim Iroegbunam",
+          "position": "Midfield"
+        },
+        {
+          "id": 179603,
+          "name": "Lucas Gourna-Douath",
+          "position": "Midfield"
+        },
+        {
+          "id": 184963,
+          "name": "Darko Gyabi",
+          "position": "Midfield"
+        },
+        {
+          "id": 193627,
+          "name": "Jens Hjertö-Dahl",
+          "position": "Midfield"
+        },
+        {
+          "id": 230388,
+          "name": "Óscar Zambrano",
+          "position": "Midfield"
+        },
+        {
+          "id": 264301,
+          "name": "Christos Mouzakitis",
+          "position": "Midfield"
+        },
+        {
+          "id": 4359,
+          "name": "Oliver McBurnie",
+          "position": "Offence"
+        },
+        {
+          "id": 26444,
+          "name": "Sorba Thomas",
+          "position": "Offence"
+        },
+        {
+          "id": 30298,
+          "name": "Abdülkadir Ömür",
+          "position": "Offence"
+        },
+        {
+          "id": 80761,
+          "name": "Joe Gelhardt",
+          "position": "Offence"
+        },
+        {
+          "id": 149129,
+          "name": "Mohamed Ali Cho",
+          "position": "Offence"
+        },
+        {
+          "id": 192811,
+          "name": "Elliot Stroud",
+          "position": "Offence"
+        },
+        {
+          "id": 211740,
+          "name": "Ilyas Ansah",
+          "position": "Offence"
+        },
+        {
+          "id": 213033,
+          "name": "Robinio Vaz",
+          "position": "Offence"
+        },
+        {
+          "id": 213072,
+          "name": "Mohamed Belloumi",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 341,
+      "name": "Leeds United FC",
+      "shortName": "Leeds United",
+      "tla": "LEE",
+      "crest": "https://crests.football-data.org/341.png",
+      "squad": [
+        {
+          "id": 5315,
+          "name": "Alex Cairns",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 9438,
+          "name": "Michael Zetterer",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 153874,
+          "name": "James Trafford",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 3475,
+          "name": "Nico Elvedi",
+          "position": "Defence"
+        },
+        {
+          "id": 4184,
+          "name": "Jayden Bogle",
+          "position": "Defence"
+        },
+        {
+          "id": 5613,
+          "name": "James Justin",
+          "position": "Defence"
+        },
+        {
+          "id": 5714,
+          "name": "Joe Rodon",
+          "position": "Defence"
+        },
+        {
+          "id": 31531,
+          "name": "Gabriel Gudmundsson",
+          "position": "Defence"
+        },
+        {
+          "id": 74688,
+          "name": "Jaka Bijol",
+          "position": "Defence"
+        },
+        {
+          "id": 136721,
+          "name": "Melvin Bard",
+          "position": "Defence"
+        },
+        {
+          "id": 189153,
+          "name": "Tarik Muharemović",
+          "position": "Defence"
+        },
+        {
+          "id": 4955,
+          "name": "Sean Longstaff",
+          "position": "Midfield"
+        },
+        {
+          "id": 7815,
+          "name": "Ethan Ampadu",
+          "position": "Midfield"
+        },
+        {
+          "id": 49105,
+          "name": "Ao Tanaka",
+          "position": "Midfield"
+        },
+        {
+          "id": 65843,
+          "name": "Anton Stach",
+          "position": "Midfield"
+        },
+        {
+          "id": 75284,
+          "name": "Ilia Gruev",
+          "position": "Midfield"
+        },
+        {
+          "id": 113262,
+          "name": "Brenden Aaronson",
+          "position": "Midfield"
+        },
+        {
+          "id": 7839,
+          "name": "Dominic Calvert-Lewin",
+          "position": "Offence"
+        },
+        {
+          "id": 7892,
+          "name": "Lukas Nmecha",
+          "position": "Offence"
+        },
+        {
+          "id": 7974,
+          "name": "Daniel James",
+          "position": "Offence"
+        },
+        {
+          "id": 11777,
+          "name": "Harry Wilson",
+          "position": "Offence"
+        },
+        {
+          "id": 16058,
+          "name": "Noah Okafor",
+          "position": "Offence"
+        },
+        {
+          "id": 185178,
+          "name": "Mateo Fernandez",
+          "position": "Offence"
+        },
+        {
+          "id": 185882,
+          "name": "Jean Bahoya",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 349,
+      "name": "Ipswich Town FC",
+      "shortName": "Ipswich Town",
+      "tla": "IPS",
+      "crest": "https://crests.football-data.org/349.png",
+      "squad": [
+        {
+          "id": 3954,
+          "name": "David Button",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 4867,
+          "name": "Christian Walton",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 8011,
+          "name": "Alex Palmer",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 9814,
+          "name": "Kjell Scherpen",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 4017,
+          "name": "Darnell Furlong",
+          "position": "Defence"
+        },
+        {
+          "id": 8296,
+          "name": "Issa Diop",
+          "position": "Defence"
+        },
+        {
+          "id": 25650,
+          "name": "Dara O'Shea",
+          "position": "Defence"
+        },
+        {
+          "id": 34871,
+          "name": "Cédric Kipré",
+          "position": "Defence"
+        },
+        {
+          "id": 99120,
+          "name": "Leif Davis",
+          "position": "Defence"
+        },
+        {
+          "id": 125651,
+          "name": "Jacob Greaves",
+          "position": "Defence"
+        },
+        {
+          "id": 270889,
+          "name": "Abdoul Ouattara",
+          "position": "Defence"
+        },
+        {
+          "id": 5999,
+          "name": "Jack Taylor",
+          "position": "Midfield"
+        },
+        {
+          "id": 7566,
+          "name": "Azor Matusiwa",
+          "position": "Midfield"
+        },
+        {
+          "id": 11720,
+          "name": "Exequiel Palacios",
+          "position": "Midfield"
+        },
+        {
+          "id": 32938,
+          "name": "Saša Lukić",
+          "position": "Midfield"
+        },
+        {
+          "id": 37560,
+          "name": "Florentino",
+          "position": "Midfield"
+        },
+        {
+          "id": 140245,
+          "name": "Marcelino Núñez",
+          "position": "Midfield"
+        },
+        {
+          "id": 152437,
+          "name": "Anis Mehmeti",
+          "position": "Midfield"
+        },
+        {
+          "id": 168949,
+          "name": "Julio Enciso",
+          "position": "Midfield"
+        },
+        {
+          "id": 4158,
+          "name": "Jack Clarke",
+          "position": "Offence"
+        },
+        {
+          "id": 9053,
+          "name": "Chuba Akpom",
+          "position": "Offence"
+        },
+        {
+          "id": 44017,
+          "name": "Daizen Maeda",
+          "position": "Offence"
+        },
+        {
+          "id": 67893,
+          "name": "Zian Flemming",
+          "position": "Offence"
+        },
+        {
+          "id": 172632,
+          "name": "Jaden Philogene-Bidace",
+          "position": "Offence"
+        },
+        {
+          "id": 176628,
+          "name": "Emersonn",
+          "position": "Offence"
+        },
+        {
+          "id": 176777,
+          "name": "Kasey McAteer",
+          "position": "Offence"
+        },
+        {
+          "id": 187162,
+          "name": "Abdul Issahaku",
+          "position": "Offence"
+        },
+        {
+          "id": 230057,
+          "name": "Sindre Egeli",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 351,
+      "name": "Nottingham Forest FC",
+      "shortName": "Nottingham",
+      "tla": "NOT",
+      "crest": "https://crests.football-data.org/351.png",
+      "squad": [
+        {
+          "id": 1299,
+          "name": "John",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 3643,
+          "name": "Matz Sels",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 81055,
+          "name": "Steven Benda",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 1775,
+          "name": "Nikola Milenković",
+          "position": "Defence"
+        },
+        {
+          "id": 3386,
+          "name": "Ola Aina",
+          "position": "Defence"
+        },
+        {
+          "id": 22010,
+          "name": "Daniel Muñoz",
+          "position": "Defence"
+        },
+        {
+          "id": 133765,
+          "name": "Neco Williams",
+          "position": "Defence"
+        },
+        {
+          "id": 144361,
+          "name": "Luca Netz",
+          "position": "Defence"
+        },
+        {
+          "id": 179782,
+          "name": "Jair Paula",
+          "position": "Defence"
+        },
+        {
+          "id": 191730,
+          "name": "Nicolò Savona",
+          "position": "Defence"
+        },
+        {
+          "id": 192637,
+          "name": "Murillo",
+          "position": "Defence"
+        },
+        {
+          "id": 4091,
+          "name": "Morgan Gibbs-White",
+          "position": "Midfield"
+        },
+        {
+          "id": 5435,
+          "name": "Ryan Yates",
+          "position": "Midfield"
+        },
+        {
+          "id": 8307,
+          "name": "Ibrahim Sangaré",
+          "position": "Midfield"
+        },
+        {
+          "id": 16344,
+          "name": "Xaver Schlager",
+          "position": "Midfield"
+        },
+        {
+          "id": 46346,
+          "name": "Nicolás Domínguez",
+          "position": "Midfield"
+        },
+        {
+          "id": 172956,
+          "name": "James McAtee",
+          "position": "Midfield"
+        },
+        {
+          "id": 7816,
+          "name": "Callum Hudson-Odoi",
+          "position": "Offence"
+        },
+        {
+          "id": 8057,
+          "name": "Chris Wood",
+          "position": "Offence"
+        },
+        {
+          "id": 77641,
+          "name": "Dan Ndoye",
+          "position": "Offence"
+        },
+        {
+          "id": 130668,
+          "name": "Arnaud Kalimuendo",
+          "position": "Offence"
+        },
+        {
+          "id": 151095,
+          "name": "Liam Delap",
+          "position": "Offence"
+        },
+        {
+          "id": 256339,
+          "name": "Igor Jesus",
+          "position": "Offence"
+        },
+        {
+          "id": 304641,
+          "name": "Grady McDonnell",
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": 354,
+      "name": "Crystal Palace FC",
+      "shortName": "Crystal Palace",
+      "tla": "CRY",
+      "crest": "https://crests.football-data.org/354.png",
+      "squad": [
+        {
+          "id": 5457,
+          "name": "Dean Henderson",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 6413,
+          "name": "Remi Matthews",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 8420,
+          "name": "Walter Benítez",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 813,
+          "name": "Axel Disasi",
+          "position": "Defence"
+        },
+        {
+          "id": 8065,
+          "name": "Ben Chilwell",
+          "position": "Defence"
+        },
+        {
+          "id": 9034,
+          "name": "Takehiro Tomiyasu",
+          "position": "Defence"
+        },
+        {
+          "id": 99856,
+          "name": "Chris Richards",
+          "position": "Defence"
+        },
+        {
+          "id": 137068,
+          "name": "Tyrick Mitchell",
+          "position": "Defence"
+        },
+        {
+          "id": 146986,
+          "name": "Óscar Mingueza",
+          "position": "Defence"
+        },
+        {
+          "id": 150948,
+          "name": "Chadi Riad",
+          "position": "Defence"
+        },
+        {
+          "id": 213425,
+          "name": "Anan Khalaili",
+          "position": "Defence"
+        },
+        {
+          "id": 260271,
+          "name": "Jaydee Canvot",
+          "position": "Defence"
+        },
+        {
+          "id": 263661,
+          "name": "Honest Ahanor",
+          "position": "Defence"
+        },
+        {
+          "id": 3737,
+          "name": "Jefferson Lerma",
+          "position": "Midfield"
+        },
+        {
+          "id": 6716,
+          "name": "Daichi Kamada",
+          "position": "Midfield"
+        },
+        {
+          "id": 8124,
+          "name": "Will Hughes",
+          "position": "Midfield"
+        },
+        {
+          "id": 74677,
+          "name": "Cheick Doucouré",
+          "position": "Midfield"
+        },
+        {
+          "id": 97536,
+          "name": "Quinten Timber",
+          "position": "Midfield"
+        },
+        {
+          "id": 191396,
+          "name": "Adam Wharton",
+          "position": "Midfield"
+        },
+        {
+          "id": 303053,
+          "name": "Nathanael Kalembo",
+          "position": "Midfield"
+        },
+        {
+          "id": 641,
+          "name": "Jean-Philippe Mateta",
+          "position": "Offence"
+        },
+        {
+          "id": 3638,
+          "name": "Ismaïla Sarr",
+          "position": "Offence"
+        },
+        {
+          "id": 7800,
+          "name": "Eddie Nketiah",
+          "position": "Offence"
+        },
+        {
+          "id": 11623,
+          "name": "Dwight McNeil",
+          "position": "Offence"
+        },
+        {
+          "id": 128710,
+          "name": "Evann Guessand",
+          "position": "Offence"
+        },
+        {
+          "id": 152505,
+          "name": "Yeremi Pino",
+          "position": "Offence"
+        },
+        {
+          "id": 179319,
+          "name": "Darío Osorio",
+          "position": "Offence"
+        },
+        {
+          "id": 213269,
+          "name": "Jørgen Strand Larsen",
+          "position": "Offence"
+        },
+        {
+          "id": 224618,
+          "name": "Zavier Gozo",
+          "position": "Offence"
+        },
+        {
+          "id": 304343,
+          "name": "Charlie Walker-Smith",
+          "position": null
+        }
+      ]
+    },
+    {
+      "id": 397,
+      "name": "Brighton & Hove Albion FC",
+      "shortName": "Brighton Hove",
+      "tla": "BHA",
+      "crest": "https://crests.football-data.org/397.png",
+      "squad": [
+        {
+          "id": 4040,
+          "name": "Jason Steele",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 126870,
+          "name": "Bart Verbruggen",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 140203,
+          "name": "Thomas McGill",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 846,
+          "name": "Olivier Boscagli",
+          "position": "Defence"
+        },
+        {
+          "id": 4146,
+          "name": "Pascal Struijk",
+          "position": "Defence"
+        },
+        {
+          "id": 8259,
+          "name": "Lewis Dunk",
+          "position": "Defence"
+        },
+        {
+          "id": 9869,
+          "name": "Ferdi Kadıoğlu",
+          "position": "Defence"
+        },
+        {
+          "id": 61968,
+          "name": "Michael Svoboda",
+          "position": "Defence"
+        },
+        {
+          "id": 97505,
+          "name": "Mats Wieffer",
+          "position": "Defence"
+        },
+        {
+          "id": 142075,
+          "name": "Maxim De Cuyper",
+          "position": "Defence"
+        },
+        {
+          "id": 147891,
+          "name": "Jaouen Hadjam",
+          "position": "Defence"
+        },
+        {
+          "id": 185116,
+          "name": "Costinha",
+          "position": "Defence"
+        },
+        {
+          "id": 216835,
+          "name": "Luka Vušković",
+          "position": "Defence"
+        },
+        {
+          "id": 3974,
+          "name": "Matt O'Riley",
+          "position": "Midfield"
+        },
+        {
+          "id": 8273,
+          "name": "Pascal Groß",
+          "position": "Midfield"
+        },
+        {
+          "id": 145613,
+          "name": "Yasin Ayari",
+          "position": "Midfield"
+        },
+        {
+          "id": 178951,
+          "name": "Diego Gómez",
+          "position": "Midfield"
+        },
+        {
+          "id": 190851,
+          "name": "Jack Hinshelwood",
+          "position": "Midfield"
+        },
+        {
+          "id": 246670,
+          "name": "Malick Yalcouyé",
+          "position": "Midfield"
+        },
+        {
+          "id": 270273,
+          "name": "Chema Andrés",
+          "position": "Midfield"
+        },
+        {
+          "id": 29319,
+          "name": "Femi Azeez",
+          "position": "Offence"
+        },
+        {
+          "id": 81189,
+          "name": "Georginio Rutter",
+          "position": "Offence"
+        },
+        {
+          "id": 130809,
+          "name": "Evan Ferguson",
+          "position": "Offence"
+        },
+        {
+          "id": 132707,
+          "name": "Kaoru Mitoma",
+          "position": "Offence"
+        },
+        {
+          "id": 187482,
+          "name": "Yankubah Minteh",
+          "position": "Offence"
+        },
+        {
+          "id": 205531,
+          "name": "Ibrahim Osman",
+          "position": "Offence"
+        },
+        {
+          "id": 209504,
+          "name": "Stefanos Tzimas",
+          "position": "Offence"
+        },
+        {
+          "id": 260992,
+          "name": "Promise Akinpelu",
+          "position": "Offence"
+        },
+        {
+          "id": 264300,
+          "name": "Charalampos Kostoulas",
+          "position": "Offence"
+        },
+        {
+          "id": 279784,
+          "name": "Zadok Yohanna",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 402,
+      "name": "Brentford FC",
+      "shortName": "Brentford",
+      "tla": "BRE",
+      "crest": "https://crests.football-data.org/402.png",
+      "squad": [
+        {
+          "id": 4419,
+          "name": "Ellery Balcombe",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 102046,
+          "name": "Caoimhin Kelleher",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 144530,
+          "name": "Hákon Rafn Valdimarsson",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 4426,
+          "name": "Rico Henry",
+          "position": "Defence"
+        },
+        {
+          "id": 7720,
+          "name": "Sepp van den Berg",
+          "position": "Defence"
+        },
+        {
+          "id": 16068,
+          "name": "Kristoffer Ajer",
+          "position": "Defence"
+        },
+        {
+          "id": 101111,
+          "name": "Aaron Hickey",
+          "position": "Defence"
+        },
+        {
+          "id": 101910,
+          "name": "Keane Lewis-Potter",
+          "position": "Defence"
+        },
+        {
+          "id": 115642,
+          "name": "Nathan Collins",
+          "position": "Defence"
+        },
+        {
+          "id": 193633,
+          "name": "El Hadji Malick Diouf",
+          "position": "Defence"
+        },
+        {
+          "id": 204348,
+          "name": "Michael Kayode",
+          "position": "Defence"
+        },
+        {
+          "id": 221783,
+          "name": "Ji-soo Kim",
+          "position": "Defence"
+        },
+        {
+          "id": 227064,
+          "name": "Jannik Schuster",
+          "position": "Defence"
+        },
+        {
+          "id": 245364,
+          "name": "Benjamin Fredrick",
+          "position": "Defence"
+        },
+        {
+          "id": 7796,
+          "name": "Josh Dasilva",
+          "position": "Midfield"
+        },
+        {
+          "id": 10000,
+          "name": "Vitaly Janelt",
+          "position": "Midfield"
+        },
+        {
+          "id": 10194,
+          "name": "Mathias Jensen",
+          "position": "Midfield"
+        },
+        {
+          "id": 24238,
+          "name": "Mikkel Damsgaard",
+          "position": "Midfield"
+        },
+        {
+          "id": 150964,
+          "name": "Mamadou Sangare",
+          "position": "Midfield"
+        },
+        {
+          "id": 151119,
+          "name": "Fabio Carvalho",
+          "position": "Midfield"
+        },
+        {
+          "id": 171965,
+          "name": "Antoni Milambo",
+          "position": "Midfield"
+        },
+        {
+          "id": 204421,
+          "name": "Yegor Yarmolyuk",
+          "position": "Midfield"
+        },
+        {
+          "id": 8251,
+          "name": "Callum Wilson",
+          "position": "Offence"
+        },
+        {
+          "id": 123286,
+          "name": "Kevin Schade",
+          "position": "Offence"
+        },
+        {
+          "id": 138230,
+          "name": "Thiago",
+          "position": "Offence"
+        },
+        {
+          "id": 150778,
+          "name": "Jaidon Anthony",
+          "position": "Offence"
+        },
+        {
+          "id": 177305,
+          "name": "Dango Ouattara",
+          "position": "Offence"
+        },
+        {
+          "id": 213296,
+          "name": "Gustavo Gomes",
+          "position": "Offence"
+        },
+        {
+          "id": 213518,
+          "name": "Kaye Furo",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 1044,
+      "name": "AFC Bournemouth",
+      "shortName": "Bournemouth",
+      "tla": "BOU",
+      "crest": "https://crests.football-data.org/bournemouth.png",
+      "squad": [
+        {
+          "id": 8079,
+          "name": "Fraser Forster",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 41381,
+          "name": "Michele Di Gregorio",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 121765,
+          "name": "Đorđe Petrović",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 8231,
+          "name": "Adam Smith",
+          "position": "Defence"
+        },
+        {
+          "id": 80765,
+          "name": "Max Aarons",
+          "position": "Defence"
+        },
+        {
+          "id": 82145,
+          "name": "James Hill",
+          "position": "Defence"
+        },
+        {
+          "id": 98745,
+          "name": "Bafodé Diakité",
+          "position": "Defence"
+        },
+        {
+          "id": 113335,
+          "name": "Julian Araujo",
+          "position": "Defence"
+        },
+        {
+          "id": 135482,
+          "name": "Adrien Truffert",
+          "position": "Defence"
+        },
+        {
+          "id": 180038,
+          "name": "Juanlu",
+          "position": "Defence"
+        },
+        {
+          "id": 183583,
+          "name": "Julio Soler",
+          "position": "Defence"
+        },
+        {
+          "id": 185610,
+          "name": "Antonio Silva",
+          "position": "Defence"
+        },
+        {
+          "id": 227046,
+          "name": "Veljko Milosavljević",
+          "position": "Defence"
+        },
+        {
+          "id": 3327,
+          "name": "Lewis Cook",
+          "position": "Midfield"
+        },
+        {
+          "id": 7561,
+          "name": "Justin Kluivert",
+          "position": "Midfield"
+        },
+        {
+          "id": 34495,
+          "name": "Ryan Christie",
+          "position": "Midfield"
+        },
+        {
+          "id": 77596,
+          "name": "Tyler Adams",
+          "position": "Midfield"
+        },
+        {
+          "id": 161088,
+          "name": "Alex Scott",
+          "position": "Midfield"
+        },
+        {
+          "id": 192316,
+          "name": "Alex Toth",
+          "position": "Midfield"
+        },
+        {
+          "id": 4321,
+          "name": "David Brooks",
+          "position": "Offence"
+        },
+        {
+          "id": 6396,
+          "name": "Marcus Tavernier",
+          "position": "Offence"
+        },
+        {
+          "id": 131260,
+          "name": "Evanilson",
+          "position": "Offence"
+        },
+        {
+          "id": 137047,
+          "name": "Amine Adli",
+          "position": "Offence"
+        },
+        {
+          "id": 169191,
+          "name": "Daniel Jebbison",
+          "position": "Offence"
+        },
+        {
+          "id": 176789,
+          "name": "Ben Doak",
+          "position": "Offence"
+        },
+        {
+          "id": 189369,
+          "name": "Alvaro Rodriguez",
+          "position": "Offence"
+        },
+        {
+          "id": 203356,
+          "name": "Rayan",
+          "position": "Offence"
+        },
+        {
+          "id": 204241,
+          "name": "Eli Kroupi",
+          "position": "Offence"
+        }
+      ]
+    },
+    {
+      "id": 1076,
+      "name": "Coventry City FC",
+      "shortName": "Coventry City",
+      "tla": "COV",
+      "crest": "https://crests.football-data.org/1076.png",
+      "squad": [
+        {
+          "id": 4418,
+          "name": "Daniel Bentley",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 5347,
+          "name": "Ben Wilson",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 171498,
+          "name": "Carl Rushworth",
+          "position": "Goalkeeper"
+        },
+        {
+          "id": 4015,
+          "name": "Jake Bidwell",
+          "position": "Defence"
+        },
+        {
+          "id": 4235,
+          "name": "Luke Woolfenden",
+          "position": "Defence"
+        },
+        {
+          "id": 4334,
+          "name": "Ethan Pinnock",
+          "position": "Defence"
+        },
+        {
+          "id": 6308,
+          "name": "Jay Dasilva",
+          "position": "Defence"
+        },
+        {
+          "id": 55048,
+          "name": "Milan van Ewijk",
+          "position": "Defence"
+        },
+        {
+          "id": 130044,
+          "name": "Joel Latibeaudiere",
+          "position": "Defence"
+        },
+        {
+          "id": 144782,
+          "name": "Bobby Thomas",
+          "position": "Defence"
+        },
+        {
+          "id": 169297,
+          "name": "Aurele Amenda",
+          "position": "Defence"
+        },
+        {
+          "id": 171509,
+          "name": "Kaine Kesler",
+          "position": "Defence"
+        },
+        {
+          "id": 286320,
+          "name": "Stephen Mfuni",
+          "position": "Defence"
+        },
+        {
+          "id": 6358,
+          "name": "Matt Grimes",
+          "position": "Midfield"
+        },
+        {
+          "id": 9623,
+          "name": "Gustavo Hamer",
+          "position": "Midfield"
+        },
+        {
+          "id": 24207,
+          "name": "Victor Torp",
+          "position": "Midfield"
+        },
+        {
+          "id": 24210,
+          "name": "Frank Onyeka",
+          "position": "Midfield"
+        },
+        {
+          "id": 83372,
+          "name": "Josh Eccles",
+          "position": "Midfield"
+        },
+        {
+          "id": 114123,
+          "name": "Jack Rudoni",
+          "position": "Midfield"
+        },
+        {
+          "id": 262187,
+          "name": "Caleb Yirenkyi",
+          "position": "Midfield"
+        },
+        {
+          "id": 6009,
+          "name": "Ephron Mason-Clark",
+          "position": "Offence"
+        },
+        {
+          "id": 6389,
+          "name": "Brandon Thomas-Asante",
+          "position": "Offence"
+        },
+        {
+          "id": 9218,
+          "name": "Taiwo Awoniyi",
+          "position": "Offence"
+        },
+        {
+          "id": 10076,
+          "name": "Haji Wright",
+          "position": "Offence"
+        },
+        {
+          "id": 80175,
+          "name": "Yann Gboho",
+          "position": "Offence"
+        },
+        {
+          "id": 113632,
+          "name": "Tatsuhiro Sakamoto",
+          "position": "Offence"
+        },
+        {
+          "id": 146122,
+          "name": "Ellis Simms",
+          "position": "Offence"
+        },
+        {
+          "id": 170394,
+          "name": "Loum Tchaouna",
+          "position": "Offence"
+        },
+        {
+          "id": 213712,
+          "name": "Sidiki Cherif",
+          "position": "Offence"
+        }
+      ]
+    }
+  ]
+}
