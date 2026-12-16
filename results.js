@@ -4,8 +4,8 @@ let DATA;
 const LABEL = { HOME_TEAM: "Home", AWAY_TEAM: "Away", DRAW: "Draw" };
 
 function pts(v) {
-  if (v == null) return `<span class="pts na" title="Couldn't check scorers this week">n/a</span>`;
-  return `<span class="pts ${v ? "hit" : "miss"}">${v ? "+" + v : "0"}</span>`;
+  if (v == null) return `<span class="pts na" title="couldn't check scorers this week">n/a</span>`;
+  return v ? `<span class="pts hit" aria-label="right, plus ${v}">✓ +${v}</span>` : `<span class="pts miss" aria-label="wrong">✗</span>`;
 }
 
 function teamLabel(m, r) {
@@ -16,14 +16,14 @@ function gameRow({ match: m, pick, grade }) {
   const p = pick || {};
   const ft = m.score.fullTime, ht = m.score.halfTime;
   if (grade.status === "void") {
-    return `<tr><td>${teamBadge(m.homeTeam)} v ${teamBadge(m.awayTeam)}</td><td colspan="5" class="muted">${m.status.toLowerCase()} – not counted</td></tr>`;
+    return `<tr><td>${teamBadge(m.homeTeam)} v ${teamBadge(m.awayTeam)}</td><td colspan="5" class="muted">${m.status.toLowerCase()}, doesn't count</td></tr>`;
   }
   const scorerNames = grade.actual.scorers
     ? grade.actual.scorers.map((s) => `${s.name}${s.goals > 1 ? ` (${s.goals})` : ""}`).join(", ") ||
       (ft.home + ft.away ? "own goals only" : "none")
     : ft.home + ft.away === 0 ? "none" : "not available";
   return `<tr>
-    <td>${teamBadge(m.homeTeam)} <b>${ft.home}–${ft.away}</b> ${teamBadge(m.awayTeam)}<br><small class="muted">HT ${ht.home}–${ht.away} · Scorers: ${scorerNames}</small></td>
+    <td>${teamBadge(m.homeTeam)} <b>${ft.home}–${ft.away}</b> ${teamBadge(m.awayTeam)}<br><small class="muted">HT ${ht.home}–${ht.away} · scored: ${scorerNames}</small></td>
     <td>${teamLabel(m, p.winner)} ${pts(grade.parts.winner)}</td>
     <td>${p.home != null ? `${p.home}–${p.away}` : "—"} ${pts(grade.parts.score)}</td>
     <td>${teamLabel(m, p.halftime)} ${pts(grade.parts.halftime)}</td>
@@ -39,16 +39,20 @@ function render(md) {
 
   if (!g.released) {
     const when = g.release ? fmtDate(g.release, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" }) : "TBC";
-    root.innerHTML = `<div class="notice">⏳ Matchday ${md} will be graded on <strong>${when}</strong>${
-      g.release && NOW >= g.release && !g.allDone ? " — waiting for the last results to come in." : "."
+    root.innerHTML = `<div class="notice pending"><span class="hand">not graded yet</span>
+      Matchday ${md} gets marked on <strong>${when}</strong>${
+      g.release && NOW >= g.release && !g.allDone ? ", once the last results are in." : "."
     }</div>`;
     return;
   }
 
   root.innerHTML = `
-    <div class="notice big">Matchday ${md}: <strong>${g.total}</strong> / ${g.max} points ${g.total === g.max && g.max ? "🏆 Perfect week!" : ""}</div>
+    <div class="graded">
+      <span class="grade-circle"><b>${g.total}</b><small>/${g.max}</small></span>
+      <span class="graded-label">Matchday ${md}${g.total === g.max && g.max ? `<span class="sticker">perfect week!</span>` : ""}</span>
+    </div>
     <div class="table-wrap"><table>
-      <thead><tr><th>Match</th><th>Winner</th><th>Score</th><th>Half-time</th><th>Scorer</th><th>Pts</th></tr></thead>
+      <thead><tr><th>match</th><th>winner</th><th>score</th><th>half-time</th><th>scorer</th><th>pts</th></tr></thead>
       <tbody>${g.games.map(gameRow).join("")}</tbody>
     </table></div>`;
 }
@@ -61,9 +65,9 @@ function renderSeason() {
   const total = rows.reduce((a, g) => a + g.total, 0);
   const max = rows.reduce((a, g) => a + g.max, 0);
   document.getElementById("season").innerHTML = rows.length
-    ? `Season total: <strong>${total}</strong> / ${max} pts over ${rows.length} matchday${rows.length > 1 ? "s" : ""} · ` +
+    ? `season so far: <strong>${total}</strong> / ${max} over ${rows.length} week${rows.length > 1 ? "s" : ""} · ` +
       rows.map((g) => `<a href="#" data-md="${g.md}">MD${g.md}: ${g.total}</a>`).join(" · ")
-    : "No graded matchdays yet — make some picks!";
+    : "nothing graded yet. go make some picks.";
   document.querySelectorAll("#season a").forEach((a) =>
     a.addEventListener("click", (e) => {
       e.preventDefault();
