@@ -11,8 +11,10 @@
     <strong>⚽ PL Predictor</strong>
     <a href="index.html" class="active">Make picks</a>
     <a href="results.html">Results &amp; grades</a>
+    <a href="leaderboard.html">Leaderboard</a>
   </nav>
   <main>
+    <section id="account" class="account" hidden></section>
     <div class="toolbar">
       <select id="matchday" aria-label="Matchday"></select>
       <span id="summary"></span>
@@ -26,10 +28,11 @@
         <li><b>10</b> – your goalscorer scores at any time (own goals don't count)</li>
       </ul>
       <p>Picks lock at kick-off. Grades appear at 10:00 UTC on the Monday after the matchday,
-        or Tuesday if there's a Monday night game. Picks are saved in this browser.</p>
+        or Tuesday if there's a Monday night game. Once you join the league your picks are saved online; otherwise they stay in this browser.</p>
     </details>
     <section id="matches">Loading…</section>
   </main>
+  <script src="scoring.js"></script>
   <script src="app.js"></script>
   <script src="predict.js"></script>
 </body>

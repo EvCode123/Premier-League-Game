@@ -1,11 +1,11 @@
 name: Update API Data
 on:
   schedule:
-    # Every 6 hours (03:17, 09:17, 15:17, 21:17 UTC). Running often makes sure
+    # Every 6 hours (04:17, 10:17, 16:17, 22:17 UTC). Running often makes sure
     # a scorer snapshot is taken between the end of one matchday and the start
-    # of the next. The 09:17 run lands results before grades open at 10:00 UTC
-    # on Monday/Tuesday.
-    - cron: "17 3,9,15,21 * * *"
+    # of the next. The 10:17 run builds the leaderboard just after grades open
+    # at 10:00 UTC on Monday/Tuesday.
+    - cron: "17 4,10,16,22 * * *"
   workflow_dispatch:       # adds a manual Run button
 permissions:
   contents: write
@@ -20,9 +20,13 @@ jobs:
       - run : node fetch-matches.js
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN}}
+      - run: node build-leaderboard.js
+        continue-on-error: true   # a league problem shouldn't stop match data updating
+        env:
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add matches.json teams.json scorer-history.json
+          git add matches.json teams.json scorer-history.json leaderboard.json
           git diff --cached --quiet || git commit -m "Update standings"
           git push

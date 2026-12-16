@@ -34,7 +34,7 @@ function gameRow({ match: m, pick, grade }) {
 
 function render(md) {
   const picks = loadPicks();
-  const g = gradeMatchday(DATA, md, picks);
+  const g = gradeMatchday(DATA, md, picks, NOW);
   const root = document.getElementById("detail");
 
   if (!g.released) {
@@ -56,7 +56,7 @@ function render(md) {
 function renderSeason() {
   const picks = loadPicks();
   const rows = Object.keys(DATA.byMatchday).map(Number).sort((a, b) => a - b)
-    .map((md) => gradeMatchday(DATA, md, picks))
+    .map((md) => gradeMatchday(DATA, md, picks, NOW))
     .filter((g) => g.released && g.picked);
   const total = rows.reduce((a, g) => a + g.total, 0);
   const max = rows.reduce((a, g) => a + g.max, 0);
@@ -74,10 +74,12 @@ function renderSeason() {
 }
 
 (async () => {
+  await loadConfig();
   DATA = await loadData();
+  try { await syncPicks(DATA); } catch { /* offline: show what's on this device */ }
   // Default to the most recent matchday that has been graded (or would be next).
   const mds = Object.keys(DATA.byMatchday).map(Number).sort((a, b) => a - b);
-  const graded = mds.filter((md) => gradeMatchday(DATA, md, {}).released);
+  const graded = mds.filter((md) => gradeMatchday(DATA, md, {}, NOW).released);
   const md = graded.length ? graded[graded.length - 1] : currentMatchday(DATA);
   matchdaySelect(DATA, md, render);
   renderSeason();

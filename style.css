@@ -60,3 +60,16 @@ td.total { font-weight: 700; font-size: 1.1rem; }
 .pts.hit { background: #00ff85; color: #38003c; }
 .pts.miss { background: #553; color: #ccc; }
 .pts.na { background: #444; color: #aaa; }
+
+/* shared league */
+.account { background: #2a2a2a; border-left: 4px solid #00ff85; border-radius: 8px; padding: .7rem 1rem; margin-bottom: 1rem; }
+.account form { display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; margin-bottom: .3rem; }
+.account input { background: #3a3a3a; color: #eee; border: 1px solid #555; border-radius: 6px; padding: .4rem .5rem; width: 11rem; }
+.account button { background: #00ff85; color: #38003c; border: 0; border-radius: 6px; padding: .4rem .8rem; font-weight: 700; cursor: pointer; }
+.account small { color: #999; }
+.account .err { color: #ffb347; }
+h1 { font-size: 1.4rem; margin: .5rem 0; }
+.num { text-align: right; }
+table.league td.total { font-size: 1.1rem; font-weight: 700; color: #00ff85; }
+table.league tr.me { background: #38003c; }
+table.league { max-width: 720px; }

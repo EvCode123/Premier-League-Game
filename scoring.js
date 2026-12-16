@@ -1,0 +1,110 @@
+// ===== Scoring rules =====
+// Shared by the website (app.js, results.js) and the GitHub Action (leaderboard.js),
+// so the leaderboard is graded exactly the same way as the results page.
+(function (root) {
+  const VOID = ["POSTPONED", "CANCELLED", "SUSPENDED"];
+  const POINTS = { winner: 10, score: 10, scorer: 10, halftime: 10 }; // 40 max per match
+  const NO_SCORER = "NONE";
+
+
+  function resultOf(home, away) {
+    if (home == null || away == null || home === "" || away === "") return null;
+    return +home > +away ? "HOME_TEAM" : +home < +away ? "AWAY_TEAM" : "DRAW";
+  }
+
+
+  // Grades open at 10:00 UTC on the first Monday or Tuesday after the matchday's
+  // last game ends. Weekend round -> Monday; round ending with a Monday night game -> Tuesday.
+  function releaseTime(list) {
+    const played = list.filter((m) => !VOID.includes(m.status));
+    if (!played.length) return null;
+    const lastEnd = Math.max(...played.map((m) => Date.parse(m.utcDate))) + 2.5 * 3600e3;
+    const d = new Date(lastEnd);
+    d.setUTCHours(10, 0, 0, 0);
+    if (d.getTime() <= lastEnd) d.setUTCDate(d.getUTCDate() + 1);
+    while (d.getUTCDay() !== 1 && d.getUTCDay() !== 2) d.setUTCDate(d.getUTCDate() + 1);
+    return d.getTime();
+  }
+
+  // Who scored in a matchday? (playerId -> goals), worked out from two scorer snapshots.
+  // Returns null if we don't have the snapshots needed.
+  function scorersForMatchday(history, md) {
+    const after = history.snapshots?.[md];
+    const before = md === 1 ? { goals: {} } : history.snapshots?.[md - 1];
+    if (!after || !before) return null;
+    const out = {};
+    for (const [id, p] of Object.entries(after.goals)) {
+      const diff = p.goals - (before.goals[id]?.goals || 0);
+      if (diff > 0) out[id] = { ...p, goals: diff };
+    }
+    return out;
+  }
+
+  // ---------- grading ----------
+  // status: "graded" | "void" (postponed) | "pending"
+  function gradeMatch(m, pick, scorers) {
+    if (VOID.includes(m.status)) return { status: "void", total: 0, max: 0, parts: {} };
+    if (m.status !== "FINISHED" && m.status !== "AWARDED") return { status: "pending", total: 0, max: 0, parts: {} };
+
+    const ft = m.score.fullTime, ht = m.score.halfTime;
+    const actual = {
+      winner: m.score.winner,
+      halftime: resultOf(ht.home, ht.away),
+      scorers: scorers
+        ? Object.entries(scorers)
+            .filter(([, p]) => p.team === m.homeTeam.id || p.team === m.awayTeam.id)
+            .map(([id, p]) => ({ id, ...p }))
+        : null,
+    };
+    const parts = {};
+    pick = pick || {};
+
+    parts.winner = pick.winner && pick.winner === actual.winner ? POINTS.winner : 0;
+    parts.score = pick.home != null && +pick.home === ft.home && +pick.away === ft.away ? POINTS.score : 0;
+    parts.halftime = pick.halftime && pick.halftime === actual.halftime ? POINTS.halftime : 0;
+
+    let max = POINTS.winner + POINTS.score + POINTS.halftime;
+    const totalGoals = ft.home + ft.away;
+    if (pick.scorer === NO_SCORER) {
+      parts.scorer = totalGoals === 0 ? POINTS.scorer : 0; // 0-0 is gradable without snapshots
+      max += POINTS.scorer;
+    } else if (actual.scorers) {
+      parts.scorer = pick.scorer && actual.scorers.some((s) => String(s.id) === String(pick.scorer)) ? POINTS.scorer : 0;
+      max += POINTS.scorer;
+    } else {
+      parts.scorer = null; // couldn't check this week -> not counted against you
+    }
+
+    const total = Object.values(parts).reduce((a, b) => a + (b || 0), 0);
+    return { status: "graded", total, max, parts, actual };
+  }
+
+  function gradeMatchday(data, md, picks, now = Date.now()) {
+    const list = data.byMatchday[md];
+    const release = releaseTime(list);
+    const scorers = scorersForMatchday(data.history, md);
+    // A pick only counts if it was saved before kick-off.
+    const valid = (m) => {
+      const p = picks[m.id];
+      return p && !(p.savedAt && Date.parse(p.savedAt) >= Date.parse(m.utcDate)) ? p : undefined;
+    };
+    const games = list.map((m) => ({ match: m, pick: valid(m), grade: gradeMatch(m, valid(m), scorers) }));
+    const allDone = games.every((g) => g.grade.status !== "pending");
+    const released = release != null && now >= release && allDone;
+    const total = games.reduce((a, g) => a + g.grade.total, 0);
+    const max = games.reduce((a, g) => a + g.grade.max, 0);
+    return { md, release, released, allDone, games, total, max, picked: games.some((g) => g.pick) };
+  }
+
+  // Group matches.json's list into { matchday: [matches sorted by kick-off] }.
+  function groupByMatchday(matches) {
+    const byMatchday = {};
+    for (const m of matches) (byMatchday[m.matchday] ||= []).push(m);
+    for (const list of Object.values(byMatchday)) list.sort((a, b) => a.utcDate.localeCompare(b.utcDate));
+    return byMatchday;
+  }
+
+  const api = { VOID, POINTS, NO_SCORER, resultOf, releaseTime, scorersForMatchday, gradeMatch, gradeMatchday, groupByMatchday };
+  if (typeof module !== "undefined" && module.exports) module.exports = api;
+  else Object.assign(root, api);
+})(this);

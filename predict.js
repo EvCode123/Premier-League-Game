@@ -58,7 +58,7 @@ function matchCard(m, pick) {
       <optgroup label="${m.awayTeam.shortName}">${squadOptions(m.awayTeam, p.scorer)}</optgroup>
     </select>
 
-    <p class="status" aria-live="polite">${pick ? "✓ Saved" : ""}</p>
+    <p class="status" aria-live="polite">${!pick ? "" : pick.unsynced ? "⚠ Saved on this device, not yet online" : "✓ Saved"}</p>
     <p class="warn"></p>
   </article>`;
 }
@@ -81,12 +81,27 @@ function checkWarnings(card, pick) {
 
 function wireCard(card) {
   const id = card.dataset.id;
+  const status = card.querySelector(".status");
+  let timer, queue = Promise.resolve();
   const save = () => {
     const pick = readCard(card);
     savePick(id, pick);
-    card.querySelector(".status").textContent = "✓ Saved";
     checkWarnings(card, pick);
     renderSummary();
+    if (!onlineEnabled() || !getAccount()) {
+      status.textContent = "✓ Saved on this device";
+      return;
+    }
+    status.textContent = "Saving…";
+    clearTimeout(timer);
+    // Wait for typing to stop, and send one save at a time so they arrive in order.
+    timer = setTimeout(() => {
+      const latest = readCard(card);
+      queue = queue.then(() => pushPick(id, latest)).then(
+        () => { status.textContent = "✓ Saved to the league"; },
+        (err) => { status.textContent = `⚠ Not saved online: ${err.message}. It's kept on this device and will retry.`; }
+      );
+    }, 500);
   };
 
   card.querySelectorAll(".choices").forEach((group) => {
@@ -133,7 +148,51 @@ function render(md) {
   renderSummary();
 }
 
+// ---------- league account bar ----------
+function renderAccount() {
+  const box = document.getElementById("account");
+  if (!onlineEnabled()) { box.hidden = true; return; }
+  box.hidden = false;
+  const acc = getAccount();
+  if (acc) {
+    box.innerHTML = `Playing as <strong></strong> · picks are saved to the league
+      · <a href="leaderboard.html">Leaderboard</a> · <button type="button" id="logout">Log out</button>`;
+    box.querySelector("strong").textContent = acc.name;
+    box.querySelector("#logout").onclick = () => {
+      if (!confirm("Log out on this device? Your picks stay saved in the league.")) return;
+      leaveLeague();
+      renderAccount();
+      render(currentMd);
+    };
+    return;
+  }
+  box.innerHTML = `
+    <form id="join">
+      <strong>Join the league</strong>
+      <input name="name" placeholder="Your name" maxlength="20" required autocomplete="nickname">
+      <input name="pin" type="password" placeholder="PIN (4+ characters)" minlength="4" required autocomplete="current-password">
+      <button type="submit">Join / log in</button>
+      <span class="err" aria-live="polite"></span>
+    </form>
+    <small>New name = new player. Use the same name and PIN on any phone or computer. Your name shows on the leaderboard.</small>`;
+  const form = box.querySelector("form");
+  form.onsubmit = async (e) => {
+    e.preventDefault();
+    const err = form.querySelector(".err");
+    err.textContent = "…";
+    try {
+      await joinLeague(form.name.value, form.pin.value);
+      await syncPicks(DATA);
+      renderAccount();
+      render(currentMd);
+    } catch (ex) {
+      err.textContent = ex.message;
+    }
+  };
+}
+
 (async () => {
+  await loadConfig();
   DATA = await loadData();
   if (!DATA.matches.length) {
     document.getElementById("matches").textContent = "Couldn't load matches.json.";
@@ -141,5 +200,12 @@ function render(md) {
   }
   const md = currentMatchday(DATA);
   matchdaySelect(DATA, md, render);
+  renderAccount();
   render(md);
+  try {
+    await syncPicks(DATA);
+    render(currentMd);
+  } catch (err) {
+    document.getElementById("summary").insertAdjacentText("beforeend", ` · ⚠ Couldn't reach the league: ${err.message}`);
+  }
 })();
