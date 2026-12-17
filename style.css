@@ -169,3 +169,40 @@ table.league tr.me td { background: var(--gold-soft); }
   nav { gap: 1rem; }
   nav .brand { width: 100%; }
 }
+
+/* Table page */
+.table-page { display: grid; grid-template-columns: minmax(0, 3fr) minmax(280px, 2fr); gap: 1.5rem; align-items: start; }
+.table-page h2 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.4rem; text-transform: uppercase; margin: 0 0 .5rem; }
+.table-page h2:not(:first-child) { margin-top: 1.5rem; }
+table.standings td { vertical-align: middle; padding: .45rem .5rem; }
+table.standings .team { font-size: 1.1rem; }
+table.standings td.pos { color: var(--muted); font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.1rem; }
+table.standings tr.zone-top td.pos { color: var(--olive); font-weight: 700; }
+table.standings tr.zone-bottom td.pos { color: var(--terracotta); font-weight: 700; }
+table.standings td.total { font-size: 1.2rem; }
+.form { white-space: nowrap; }
+.form span {
+  display: inline-block; width: 1.35rem; line-height: 1.35rem; margin-right: 2px;
+  text-align: center; font-size: .72rem; font-weight: 700; border-radius: 3px; color: #fff;
+}
+.form .f-W { background: var(--olive); }
+.form .f-D { background: #a99a8b; }
+.form .f-L { background: var(--terracotta); }
+
+ul.results { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: 8px; }
+ul.results li { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: .5rem; padding: .5rem .7rem; border-bottom: 1px solid var(--line); }
+ul.results li:last-child { border-bottom: 0; }
+ul.results .home { justify-self: end; text-align: right; }
+ul.results .home .team { flex-direction: row-reverse; }
+ul.results .mid { display: flex; flex-direction: column; align-items: center; min-width: 4.5rem; }
+ul.results .ft { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.35rem; }
+ul.results small { color: var(--muted); font-size: .72rem; }
+ul.results .team { font-size: 1.05rem; }
+
+@media (max-width: 860px) {
+  .table-page { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  table.standings .wide { display: none; }
+  table.standings .team img { display: none; }
+}
