@@ -43,9 +43,10 @@ Send them the site link. Each person types a name and a PIN on the **Make picks*
 - PINs are stored scrambled (hashed), but this is a game for friends, not a bank: don't reuse a real password.
 
 ## How the leaderboard updates
-Each run of the workflow grades every matchday whose grading time has passed (10:00 UTC on the
-Monday after the round, or Tuesday if there's a Monday night game) and writes `leaderboard.json`.
-The 10:17 UTC run makes the new week's scores appear shortly after grading opens.
+Each run of the workflow grades every matchday whose grading time has passed and writes
+`leaderboard.json`. Rounds are scored at 10:00 UTC: on the Monday after the round (Tuesday if
+there's a Monday night game), or on the Friday after a midweek round. The 10:17 UTC run makes
+the new scores appear shortly after grading opens.
 
 ## Good to know
 - Free Supabase projects pause after a week with no activity. The workflow talks to it every 6 hours, which keeps it awake.
