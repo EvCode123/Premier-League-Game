@@ -79,7 +79,7 @@ One copy of the rules means the results page and the leaderboard can never disag
   - **Goalscorer:**
     - "No goalscorer" is right if the game ended 0–0. That can be checked without snapshots.
     - Otherwise it's right if the player is in that week's scorers **and** plays for one of the two teams. The team check stops a player's goal in another game counting.
-    - If the snapshots are missing, the scorer part gives `null` ("n/a"). It isn't held against you, and it doesn't count towards the maximum.
+    - If the snapshots are missing, the scorer part gives `null`, shown as "later" during a gameweek or "n/a" once it's scored. It scores nothing, but the game is still out of 40.
 - **`gradeMatchday(data, md, picks, now)`** grades a whole round. It also enforces **"a pick only counts if it was saved before kick-off"** by comparing the pick's `savedAt` with the match's `utcDate`. A round is `released` once `now` is past the scoring time **and** every game is finished or void.
 
 ## 6. The browser pages
@@ -115,7 +115,7 @@ Each page loads `scoring.js`, then `app.js`, then its own script.
 
 ### `results.js`: Results
 
-It opens on the latest matchday with a finished game. There are three states:
+It opens on the latest matchday you made picks for that has a finished game, or else the upcoming one. A finished matchday you didn't pick for just says so. Otherwise there are three states:
 - **Nothing played yet:** "gets scored on …".
 - **Gameweek in progress:** your **points so far** from the finished games, with a note that they aren't final. Unplayed games show their kick-off time. Goalscorer picks show "later", because the scorer snapshot can only be taken once the whole round is over. (A "No goalscorer" pick on a 0–0 is the exception and scores straight away.) Nothing goes on the leaderboard yet.
 - **Scored:** the final total, with goalscorer points included.

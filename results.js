@@ -42,7 +42,7 @@ function gameRow({ match: m, pick, grade }) {
     <td>${p.home != null ? `${p.home}–${p.away}` : "—"} ${pts(grade.parts.score)}</td>
     <td>${teamLabel(m, p.halftime)} ${pts(grade.parts.halftime)}</td>
     <td>${p.scorer ? playerName(DATA, m, p.scorer) : "—"} ${pts(grade.parts.scorer)}</td>
-    <td class="total">${grade.total}<small>/${PROVISIONAL && grade.parts.scorer == null ? grade.max + POINTS.scorer : grade.max}</small></td>
+    <td class="total">${grade.total}<small>/${grade.max}</small></td>
   </tr>`;
 }
 
@@ -51,6 +51,12 @@ function render(md) {
   const g = gradeMatchday(DATA, md, picks, NOW);
   const root = document.getElementById("detail");
   PROVISIONAL = !g.released;
+  const finishedGames = g.games.filter((x) => x.grade.status === "graded").length;
+  if (finishedGames && !g.picked) {
+    root.innerHTML = `<div class="notice">You didn't make any picks for matchday ${md}.
+      You can see how those games went on the <a href="table.html">Table</a> page.</div>`;
+    return;
+  }
   const table = `<div class="table-wrap"><table>
       <thead><tr><th>Match</th><th>Result</th><th>Score</th><th>Half-time</th><th>Scorer</th><th>Pts</th></tr></thead>
       <tbody>${g.games.map(gameRow).join("")}</tbody>
@@ -108,10 +114,14 @@ function renderSeason() {
   await loadConfig();
   DATA = await loadData();
   try { await syncPicks(DATA); } catch { /* offline: show what's on this device */ }
-  // Open on the latest matchday with at least one finished game (so a gameweek in
-  // progress shows your points so far), or else the one coming up.
+  // Open on the latest matchday you made picks for that has a finished game (so a
+  // gameweek in progress shows your points so far), or else the one coming up.
+  const picks = loadPicks();
   const mds = Object.keys(DATA.byMatchday).map(Number).sort((a, b) => a - b);
-  const started = mds.filter((md) => gradeMatchday(DATA, md, {}, NOW).games.some((x) => x.grade.status === "graded"));
+  const started = mds.filter((md) => {
+    const g = gradeMatchday(DATA, md, picks, NOW);
+    return g.picked && g.games.some((x) => x.grade.status === "graded");
+  });
   const md = started.length ? started[started.length - 1] : currentMatchday(DATA);
   matchdaySelect(DATA, md, render);
   renderSeason();
