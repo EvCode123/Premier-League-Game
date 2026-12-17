@@ -35,7 +35,9 @@ function matchCard(m, pick) {
       <span class="vs">${locked && m.score.fullTime.home != null ? `${m.score.fullTime.home}–${m.score.fullTime.away}` : "v"}</span>
       ${teamBadge(m.awayTeam)}
     </header>
-    <p class="kickoff">${fmtDate(Date.parse(m.utcDate))}${locked ? ` <span class="tag">Locked</span>` : ""}</p>
+    <p class="kickoff">${fmtDate(Date.parse(m.utcDate))}${locked
+      ? ` <span class="tag">Locked</span>`
+      : ` · <span class="countdown" data-kickoff="${Date.parse(m.utcDate)}"></span>`}</p>
 
     <label>Result <span class="worth">${POINTS.winner}</span></label>
     ${choiceButtons("winner", m, p.winner, locked)}
@@ -134,10 +136,26 @@ function renderSummary() {
   const picks = loadPicks();
   const done = list.filter((m) => picks[m.id]).length;
   const rel = releaseTime(list);
+  const next = list.find((m) => !isLocked(m));
   document.getElementById("summary").innerHTML =
     `${done} of ${list.length} picked` +
+    (next ? ` · next pick locks in <strong class="countdown" data-kickoff="${Date.parse(next.utcDate)}" data-plain></strong>` : "") +
     (rel ? ` · scored <strong>${fmtDate(rel, { weekday: "long", day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" })}</strong>` : "");
+  tick();
 }
+
+// Update every countdown once a second. When a game kicks off, redraw so its card locks.
+function tick() {
+  let kickedOff = false;
+  document.querySelectorAll(".countdown").forEach((el) => {
+    const left = +el.dataset.kickoff - nowMs();
+    if (left <= 0) kickedOff = true;
+    el.textContent = "plain" in el.dataset ? timeLeft(left) : `Locks in ${timeLeft(left)}`;
+    el.classList.toggle("soon", left < 3600e3);
+  });
+  if (kickedOff) render(currentMd);
+}
+setInterval(tick, 1000);
 
 function render(md) {
   currentMd = md;

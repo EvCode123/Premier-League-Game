@@ -206,3 +206,9 @@ ul.results .team { font-size: 1.05rem; }
   table.standings .wide { display: none; }
   table.standings .team img { display: none; }
 }
+
+/* countdowns and points-so-far */
+.countdown { color: var(--olive); font-weight: 600; }
+.countdown.soon { color: var(--terracotta); }
+.big-score.provisional { color: var(--text); }
+tr.pending td { color: var(--muted); }

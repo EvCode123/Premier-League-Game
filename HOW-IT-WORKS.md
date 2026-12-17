@@ -87,7 +87,7 @@ Each page loads `scoring.js`, then `app.js`, then its own script.
 
 ### `app.js`: shared helpers
 
-- **`NOW`** is the current time, but `?now=2026-12-22T12:00:00Z` in the address bar overrides it. **This is the main debugging tool:** it shows what the site looks like on grading day, or after kick-off, without waiting.
+- **`NOW`** is the current time, but `?now=2026-12-22T12:00:00Z` in the address bar overrides it. `nowMs()` is the same clock but keeps ticking forward, which the countdowns use. **This is the main debugging tool:** it shows what the site looks like on grading day, or after kick-off, without waiting.
 - **`loadData()`** fetches the three JSON files in parallel and builds lookup tables: matches by matchday, teams by id.
 - **Picks in the browser** (`loadPicks`, `savePick`) live in `localStorage` under `pl-predictor-picks-v1`. That's a JSON object keyed by match id, like `{ "560695": { winner, home, away, halftime, scorer, savedAt } }`.
 - **`isLocked(m)`:** a match is locked once its kick-off has passed or its status isn't `SCHEDULED`/`TIMED`.
@@ -108,12 +108,18 @@ Each page loads `scoring.js`, then `app.js`, then its own script.
   - Every change saves to `localStorage` immediately.
   - If you're signed in, it waits until you stop typing for half a second, then sends one save to Supabase. Saves go one at a time, so they can't arrive out of order.
   - If a save fails, the pick stays flagged `unsynced` and retries on the next visit.
+- **Countdowns:** each open match shows "Locks in …", and the top line shows when the next pick locks. `tick()` updates them every second, turning red in the last hour. When a game kicks off, it redraws the page so that card locks without a refresh.
 - **`checkWarnings()`** shows warnings like "your score and result don't match". They're just warnings; it still saves.
 - **`renderAccount()`** shows either the join form or "Signed in as…".
 
 ### `results.js`: Results
 
-For the chosen matchday, it either shows "gets scored on …" or, once released, the big score and a row per game, each part marked "+10" or "0". The line at the top adds up every released matchday.
+It opens on the latest matchday with a finished game. There are three states:
+- **Nothing played yet:** "gets scored on …".
+- **Gameweek in progress:** your **points so far** from the finished games, with a note that they aren't final. Unplayed games show their kick-off time. Goalscorer picks show "later", because the scorer snapshot can only be taken once the whole round is over. (A "No goalscorer" pick on a 0–0 is the exception and scores straight away.) Nothing goes on the leaderboard yet.
+- **Scored:** the final total, with goalscorer points included.
+
+The line at the top adds up only the scored matchdays.
 
 ### `table-view.js`: Table
 
