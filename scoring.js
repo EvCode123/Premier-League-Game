@@ -4,6 +4,7 @@
 (function (root) {
   const VOID = ["POSTPONED", "CANCELLED", "SUSPENDED"];
   const POINTS = { winner: 10, score: 10, scorer: 10, halftime: 10 }; // 40 max per match
+  const CLOSE_SCORE = 5; // score one goal away from the real one (e.g. said 3-1, it ended 2-1)
   const NO_SCORER = "NONE";
 
 
@@ -67,7 +68,12 @@
     pick = pick || {};
 
     parts.winner = pick.winner && pick.winner === actual.winner ? POINTS.winner : 0;
-    parts.score = pick.home != null && +pick.home === ft.home && +pick.away === ft.away ? POINTS.score : 0;
+    if (pick.home != null && pick.away != null) {
+      const goalsOff = Math.abs(+pick.home - ft.home) + Math.abs(+pick.away - ft.away);
+      parts.score = goalsOff === 0 ? POINTS.score : goalsOff === 1 ? CLOSE_SCORE : 0;
+    } else {
+      parts.score = 0;
+    }
     parts.halftime = pick.halftime && pick.halftime === actual.halftime ? POINTS.halftime : 0;
 
     let max = POINTS.winner + POINTS.score + POINTS.halftime;
@@ -111,7 +117,7 @@
     return byMatchday;
   }
 
-  const api = { VOID, POINTS, NO_SCORER, resultOf, releaseTime, scorersForMatchday, gradeMatch, gradeMatchday, groupByMatchday };
+  const api = { VOID, POINTS, CLOSE_SCORE, NO_SCORER, resultOf, releaseTime, scorersForMatchday, gradeMatch, gradeMatchday, groupByMatchday };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else Object.assign(root, api);
 })(this);

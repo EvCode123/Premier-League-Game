@@ -61,7 +61,7 @@ The changes from the original:
 
 One copy of the rules means the results page and the leaderboard can never disagree. The trick that lets one file work in both places is at the bottom: under Node it sets `module.exports`, and in a browser it attaches the functions to `window`.
 
-- **`POINTS`:** 10 each for result, exact score, goalscorer and half-time, so 40 per match. Change the numbers here and both pages follow.
+- **`POINTS`:** 10 each for result, exact score, goalscorer and half-time, so 40 per match. **`CLOSE_SCORE`** is the 5 points for a score that's one goal away. Change the numbers here and both pages follow.
 - **`resultOf(home, away)`:** turns two numbers into `"HOME_TEAM"`, `"AWAY_TEAM"` or `"DRAW"`. These match the words football-data.org uses in `score.winner`, so picks and results can be compared directly.
 - **`releaseTime(list)`** decides when a matchday gets scored:
   1. Take the last kick-off of the round and add 2.5 hours for the game to finish.
@@ -74,7 +74,8 @@ One copy of the rules means the results page and the leaderboard can never disag
 - **`gradeMatch(m, pick, scorers)`** scores one game:
   - **Postponed or cancelled:** `void`. Worth nothing, and doesn't count towards the maximum.
   - **Not finished:** `pending`.
-  - **Result, score and half-time:** straight comparisons with `score.winner`, `score.fullTime` and `score.halfTime`.
+  - **Result and half-time:** straight comparisons with `score.winner` and `score.halfTime`.
+  - **Score:** adds up how many goals your pick is off by, for both teams together. 0 off gets 10 points, 1 off gets 5, and anything more gets 0. So 3–1 against a real 2–1 is one goal off (5 points), but 3–2 against 2–1 is two off (0).
   - **Goalscorer:**
     - "No goalscorer" is right if the game ended 0–0. That can be checked without snapshots.
     - Otherwise it's right if the player is in that week's scorers **and** plays for one of the two teams. The team check stops a player's goal in another game counting.

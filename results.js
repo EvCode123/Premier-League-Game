@@ -42,7 +42,7 @@ function gameRow({ match: m, pick, grade }) {
     <td>${p.home != null ? `${p.home}–${p.away}` : "—"} ${pts(grade.parts.score)}</td>
     <td>${teamLabel(m, p.halftime)} ${pts(grade.parts.halftime)}</td>
     <td>${p.scorer ? playerName(DATA, m, p.scorer) : "—"} ${pts(grade.parts.scorer)}</td>
-    <td class="total">${grade.total}<small>/${grade.max}</small></td>
+    <td class="total">${grade.total}<small>/${PROVISIONAL && grade.parts.scorer == null ? grade.max + POINTS.scorer : grade.max}</small></td>
   </tr>`;
 }
 
