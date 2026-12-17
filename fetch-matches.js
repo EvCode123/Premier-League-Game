@@ -8,7 +8,7 @@ const DONE = ["FINISHED", "AWARDED", "POSTPONED", "CANCELLED"];
 const NOT_STARTED = ["SCHEDULED", "TIMED", "POSTPONED", "CANCELLED"];
 
 async function get(path) {
-  const res = await fetch(BASE + path, { headers: HEADERS });
+  const res = await fetch(BASE + path, { headers: HEADERS });   
   if (!res.ok) throw new Error(`API error ${res.status} on ${path}`);
   return res.json();
 }
