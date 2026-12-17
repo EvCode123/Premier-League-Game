@@ -26,7 +26,28 @@ async function main() {
   const data = await get("/matches");
   fs.writeFileSync("matches.json", JSON.stringify(data, null, 2));
 
-  // 2. Squads, so people can pick a goalscorer (free tier)
+  // 2. The official Premier League table (free tier), for the Table page.
+  try {
+    const st = await get("/standings");
+    const total = (st.standings || []).find((s) => s.type === "TOTAL") || { table: [] };
+    const table = total.table.map((r) => ({
+      position: r.position,
+      team: { id: r.team.id, shortName: r.team.shortName, tla: r.team.tla, crest: r.team.crest },
+      playedGames: r.playedGames,
+      won: r.won,
+      draw: r.draw,
+      lost: r.lost,
+      goalsFor: r.goalsFor,
+      goalsAgainst: r.goalsAgainst,
+      goalDifference: r.goalDifference,
+      points: r.points,
+    }));
+    fs.writeFileSync("standings.json", JSON.stringify({ updated: new Date().toISOString(), table }, null, 2));
+  } catch (err) {
+    console.warn("Could not update standings.json:", err.message);
+  }
+
+  // 3. Squads, so people can pick a goalscorer (free tier)
   try {
     const teams = await get("/teams");
     const slim = teams.teams.map((t) => ({
@@ -42,7 +63,7 @@ async function main() {
     console.warn("Could not update teams.json:", err.message);
   }
 
-  // 3. Top scorers snapshot. Goal-by-goal data is a paid feature, but the
+  // 4. Top scorers snapshot. Goal-by-goal data is a paid feature, but the
   //    scorers table is free. We save a snapshot once each matchday is
   //    finished; the difference between two snapshots tells us who scored.
   const scorers = await get("/scorers?limit=500");
