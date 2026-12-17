@@ -76,16 +76,16 @@
     }
     parts.halftime = pick.halftime && pick.halftime === actual.halftime ? POINTS.halftime : 0;
 
-    let max = POINTS.winner + POINTS.score + POINTS.halftime;
+    // Every finished game is out of 40, even when the goalscorer can't be checked
+    // (that part then shows as n/a / "later" and scores nothing).
+    const max = POINTS.winner + POINTS.score + POINTS.halftime + POINTS.scorer;
     const totalGoals = ft.home + ft.away;
     if (pick.scorer === NO_SCORER) {
       parts.scorer = totalGoals === 0 ? POINTS.scorer : 0; // 0-0 is gradable without snapshots
-      max += POINTS.scorer;
     } else if (actual.scorers) {
       parts.scorer = pick.scorer && actual.scorers.some((s) => String(s.id) === String(pick.scorer)) ? POINTS.scorer : 0;
-      max += POINTS.scorer;
     } else {
-      parts.scorer = null; // couldn't check this week -> not counted against you
+      parts.scorer = null; // couldn't check yet (gameweek still on) or the data was missing
     }
 
     const total = Object.values(parts).reduce((a, b) => a + (b || 0), 0);
