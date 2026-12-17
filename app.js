@@ -7,6 +7,9 @@ const NOW = (() => {
   const p = new URLSearchParams(location.search).get("now");
   return p ? Date.parse(p) : Date.now();
 })();
+// The time right now, ticking forward from NOW (so ?now= still works with countdowns).
+const LOADED_AT = Date.now();
+const nowMs = () => NOW + (Date.now() - LOADED_AT);
 
 // ---------- data loading ----------
 async function loadJson(url, fallback) {
@@ -42,7 +45,16 @@ function savePick(matchId, pick) {
 }
 
 // ---------- helpers ----------
-const isLocked = (m) => NOW >= Date.parse(m.utcDate) || !["SCHEDULED", "TIMED"].includes(m.status);
+const isLocked = (m) => nowMs() >= Date.parse(m.utcDate) || !["SCHEDULED", "TIMED"].includes(m.status);
+
+// "2d 4h", "4h 12m", "12m 30s"
+function timeLeft(ms) {
+  const s = Math.max(0, Math.floor(ms / 1000));
+  const d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60);
+  if (d) return `${d}d ${h}h`;
+  if (h) return `${h}h ${m}m`;
+  return `${m}m ${s % 60}s`;
+}
 
 function fmtDate(ms, opts) {
   return new Date(ms).toLocaleString(undefined, opts || {
