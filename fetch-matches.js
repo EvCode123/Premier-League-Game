@@ -1,4 +1,4 @@
-const fs = require("fs");
+const fs = require("fs"); 
 
 const BASE = "https://api.football-data.org/v4/competitions/PL";
 const HEADERS = { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN };
