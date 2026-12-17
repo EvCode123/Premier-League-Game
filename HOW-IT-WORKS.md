@@ -18,26 +18,28 @@ The empty `sketch.js` and the p5.js link were deleted and the pages replaced. Ev
 
 ```
 GitHub Action (every 6 hours)
- ├─ fetch-matches.js     → football-data.org → matches.json, teams.json, scorer-history.json
+ ├─ fetch-matches.js     → football-data.org → matches.json, standings.json, teams.json, scorer-history.json
  └─ build-leaderboard.js → Supabase (everyone's picks) → leaderboard.json
         ↓ committed to the repo, served by GitHub Pages
-Browser pages: index.html, results.html, leaderboard.html
+Browser pages: index.html, results.html, leaderboard.html, table.html
  ├─ read those JSON files
  └─ save picks: localStorage (always) + Supabase (if the league is set up)
 ```
 
 There are two kinds of code:
 - **Node scripts** that only run inside the GitHub Action: `fetch-matches.js` and `build-leaderboard.js`.
-- **Browser scripts** that only run on the website: `app.js`, `predict.js`, `results.js` and `leaderboard-view.js`.
+- **Browser scripts** that only run on the website: `app.js`, `predict.js`, `results.js`, `leaderboard-view.js` and `table-view.js`.
 - **`scoring.js`** is the one file used by both.
 
 ## 3. `fetch-matches.js`: the original script, extended
 
 **Part 1 is the original code**, tidied into a `get()` helper. It downloads `/matches` and writes `matches.json`.
 
-**Part 2: squads.** It calls `/competitions/PL/teams` and keeps only each team's id, name, crest and squad (id, name, position). That goes into `teams.json` and fills the goalscorer dropdowns. It's wrapped in `try/catch`, so a failure here only prints a warning.
+**Part 2: the Premier League table.** It calls `/competitions/PL/standings` (free) and saves the overall table (position, played, won, drawn, lost, goals and points) to `standings.json`. It's in `try/catch` too.
 
-**Part 3: the scorer snapshots.** This is the trickiest part. Goal-by-goal data costs money on football-data.org, but the season top-scorer table (`/scorers?limit=500`) is free. So the script saves a copy of that table each time a matchday finishes:
+**Part 3: squads.** It calls `/competitions/PL/teams` and keeps only each team's id, name, crest and squad (id, name, position). That goes into `teams.json` and fills the goalscorer dropdowns. It's wrapped in `try/catch`, so a failure here only prints a warning.
+
+**Part 4: the scorer snapshots.** This is the trickiest part. Goal-by-goal data costs money on football-data.org, but the season top-scorer table (`/scorers?limit=500`) is free. So the script saves a copy of that table each time a matchday finishes:
 
 - It groups matches by matchday.
 - A matchday gets a snapshot only if **all** its games are done (finished, postponed or cancelled) and **no game from a later round has kicked off yet**. That second check matters: if the next round had already started, the table would include goals from the wrong week.
@@ -113,6 +115,14 @@ Each page loads `scoring.js`, then `app.js`, then its own script.
 
 For the chosen matchday, it either shows "gets scored on …" or, once released, the big score and a row per game, each part marked "+10" or "0". The line at the top adds up every released matchday.
 
+### `table-view.js`: Table
+
+The real Premier League table, plus every result from the last two gameweeks.
+- **The table** comes from `standings.json`. If that's empty (before the workflow has saved it), `computeTable()` works it out from the finished games in `matches.json`: 3 points for a win, 1 for a draw, sorted by points, then goal difference, then goals scored. The official version is better because it includes things like point deductions.
+- **The coloured position numbers:** green for the top 4, red for the bottom 3 (relegation).
+- **"Last 5"** comes from `formByTeam()`, which reads each team's last five finished games in `matches.json`, oldest on the left.
+- **The two gameweeks:** the latest gameweek with at least one finished game, and the one before it. Games not played yet show their kick-off time, and live games show "Playing now".
+
 ### `leaderboard-view.js`: Leaderboard
 
 This page just displays `leaderboard.json`. Ties share a rank, and your own row is highlighted. Player names go through `esc()`, because friends type them, and someone could otherwise type HTML into their name and break the page.
@@ -146,6 +156,7 @@ Setup steps are in [`LEAGUE-SETUP.md`](LEAGUE-SETUP.md).
 
 - **No new results:** the Actions tab → Update API Data. A red "fetch-matches" step usually means the football-data.org token or its rate limit.
 - **Goalscorer always "n/a":** `scorer-history.json` is missing matchday N or N−1 (section 3).
+- **Table page shows no "Updated" date:** `standings.json` is still empty, so it's using the worked-out table. Look for "Could not update standings.json" in the workflow log.
 - **"Squads aren't loaded yet":** `teams.json` is empty or the squads call failed. Look for "Could not update teams.json" in the workflow log.
 - **"Couldn't save online" on the picks page:**
   - "Wrong name or PIN": a typo, or someone else already has that name.
