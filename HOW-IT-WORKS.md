@@ -177,3 +177,7 @@ Setup steps are in [`LEAGUE-SETUP.md`](LEAGUE-SETUP.md).
 - **Testing locally:** open the pages through a local server (`python3 -m http.server`), not by double-clicking the file, or the JSON files won't load.
 
 There's also a leftover in `results.js`: the `LABEL` constant near the top isn't used anywhere, and it's safe to delete.
+
+## Browser caching (`?v=8`)
+
+Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=8`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=9`). That makes everyone's browser download the new file instead of using the old one.
