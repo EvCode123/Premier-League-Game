@@ -13,16 +13,23 @@
   }
 
 
-  // Grades open at 10:00 UTC on the first Monday or Tuesday after the matchday's
-  // last game ends. Weekend round -> Monday; round ending with a Monday night game -> Tuesday.
+  // When a matchday gets scored (10:00 UTC):
+  // - Midweek round (last game on a Tuesday, Wednesday or Thursday) -> the Friday after.
+  // - Any other round -> the first Monday or Tuesday after its last game ends:
+  //   weekend round -> Monday; round ending with a Monday night game -> Tuesday.
   function releaseTime(list) {
     const played = list.filter((m) => !VOID.includes(m.status));
     if (!played.length) return null;
-    const lastEnd = Math.max(...played.map((m) => Date.parse(m.utcDate))) + 2.5 * 3600e3;
+    const lastKickoff = Math.max(...played.map((m) => Date.parse(m.utcDate)));
+    const lastEnd = lastKickoff + 2.5 * 3600e3;
+    // Days are 0 = Sunday ... 6 = Saturday. Uses the kick-off day, so a late game
+    // running past midnight still counts as the day it started.
+    const midweek = [2, 3, 4].includes(new Date(lastKickoff).getUTCDay());
+    const scoreDays = midweek ? [5] : [1, 2];
     const d = new Date(lastEnd);
     d.setUTCHours(10, 0, 0, 0);
     if (d.getTime() <= lastEnd) d.setUTCDate(d.getUTCDate() + 1);
-    while (d.getUTCDay() !== 1 && d.getUTCDay() !== 2) d.setUTCDate(d.getUTCDate() + 1);
+    while (!scoreDays.includes(d.getUTCDay())) d.setUTCDate(d.getUTCDate() + 1);
     return d.getTime();
   }
 

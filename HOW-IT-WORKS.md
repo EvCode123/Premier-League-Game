@@ -63,10 +63,11 @@ One copy of the rules means the results page and the leaderboard can never disag
 - **`resultOf(home, away)`:** turns two numbers into `"HOME_TEAM"`, `"AWAY_TEAM"` or `"DRAW"`. These match the words football-data.org uses in `score.winner`, so picks and results can be compared directly.
 - **`releaseTime(list)`** decides when a matchday gets scored:
   1. Take the last kick-off of the round and add 2.5 hours for the game to finish.
-  2. Jump to 10:00 UTC on that day, or the next day if that's already past.
-  3. Step forward a day at a time until it lands on a Monday or Tuesday.
+  2. If that last kick-off was on a Tuesday, Wednesday or Thursday, it's a **midweek round** and gets scored on Friday. Otherwise it gets scored on a Monday or Tuesday.
+  3. Jump to 10:00 UTC on the day the last game ends, or the next day if that's already past.
+  4. Step forward a day at a time until it lands on one of the allowed days.
 
-  So a weekend round is scored Monday, and a round ending with a Monday-night game is scored Tuesday. Postponed games are ignored.
+  So a midweek round is scored Friday, a weekend round Monday, and a round ending with a Monday-night game Tuesday. Postponed games are ignored.
 - **`scorersForMatchday(history, md)`:** subtracts the snapshot for `md − 1` from the snapshot for `md`. Anyone whose goals went up scored that week. It returns `null` if either snapshot is missing.
 - **`gradeMatch(m, pick, scorers)`** scores one game:
   - **Postponed or cancelled:** `void`. Worth nothing, and doesn't count towards the maximum.
