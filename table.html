@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PL Predictor | Premier League table</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="brand">PL Predictor</a>
+    <a href="index.html">Make picks</a>
+    <a href="results.html">Results</a>
+    <a href="leaderboard.html">Leaderboard</a>
+    <a href="table.html" class="active">Table</a>
+  </nav>
+  <main>
+    <h1>Premier League table</h1>
+    <p id="updated" class="muted"></p>
+    <div class="table-page">
+      <section id="standings">Loading…</section>
+      <section id="recent"></section>
+    </div>
+  </main>
+  <script src="scoring.js"></script>
+  <script src="app.js"></script>
+  <script src="table-view.js"></script>
+</body>
+</html>
