@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T04:39:15.015Z",
+  "updated": "2026-12-19T15:13:38.343Z",
   "teams": [
     {
       "id": 57,
@@ -127,11 +127,6 @@
           "id": 285128,
           "name": "Max Dowman",
           "position": "Offence"
-        },
-        {
-          "id": 302255,
-          "name": "Maalik Hashi",
-          "position": null
         }
       ]
     },
@@ -367,11 +362,6 @@
           "position": "Midfield"
         },
         {
-          "id": 82140,
-          "name": "Morgan Rogers",
-          "position": "Midfield"
-        },
-        {
           "id": 121103,
           "name": "Moisés Caicedo",
           "position": "Midfield"
@@ -404,6 +394,11 @@
         {
           "id": 3328,
           "name": "Danny Welbeck",
+          "position": "Offence"
+        },
+        {
+          "id": 82140,
+          "name": "Morgan Rogers",
           "position": "Offence"
         },
         {
@@ -688,16 +683,6 @@
           "id": 217658,
           "name": "Gonzalo García",
           "position": "Offence"
-        },
-        {
-          "id": 304751,
-          "name": "Dan Casey",
-          "position": null
-        },
-        {
-          "id": 304210,
-          "name": "Dino Kaiser",
-          "position": null
         }
       ]
     },
@@ -766,6 +751,11 @@
         {
           "id": 175865,
           "name": "Conor Bradley",
+          "position": "Defence"
+        },
+        {
+          "id": 187370,
+          "name": "Luke Chambers",
           "position": "Defence"
         },
         {
@@ -844,6 +834,11 @@
           "position": "Offence"
         },
         {
+          "id": 247657,
+          "name": "Jayden Danns",
+          "position": "Offence"
+        },
+        {
           "id": 273423,
           "name": "Víctor Muñoz",
           "position": "Offence"
@@ -852,11 +847,6 @@
           "id": 273453,
           "name": "Rio Ngumoha",
           "position": "Offence"
-        },
-        {
-          "id": 302268,
-          "name": "Joshua Sonni-Lambie",
-          "position": null
         }
       ]
     },
@@ -928,6 +918,11 @@
           "position": "Defence"
         },
         {
+          "id": 270613,
+          "name": "Kaden Braithwaite",
+          "position": "Defence"
+        },
+        {
           "id": 65,
           "name": "Mateo Kovačić",
           "position": "Midfield"
@@ -955,6 +950,11 @@
         {
           "id": 221819,
           "name": "Ayyoub Bouaddi",
+          "position": "Midfield"
+        },
+        {
+          "id": 292499,
+          "name": "Floyd Samba",
           "position": "Midfield"
         },
         {
@@ -1140,11 +1140,6 @@
           "id": 289557,
           "name": "Shea Lacey",
           "position": "Offence"
-        },
-        {
-          "id": 302252,
-          "name": "Daniel Armer",
-          "position": null
         }
       ]
     },
@@ -1279,11 +1274,6 @@
           "id": 249312,
           "name": "Bazoumana Touré",
           "position": "Offence"
-        },
-        {
-          "id": 304753,
-          "name": "Afner Cá",
-          "position": null
         }
       ]
     },
@@ -1425,6 +1415,11 @@
           "position": "Offence"
         },
         {
+          "id": 189892,
+          "name": "Timur Tuterov",
+          "position": "Offence"
+        },
+        {
           "id": 192313,
           "name": "Chemsdine Talbi",
           "position": "Offence"
@@ -1433,16 +1428,6 @@
           "id": 290809,
           "name": "Jocelin Bi",
           "position": "Offence"
-        },
-        {
-          "id": 304718,
-          "name": "Archie Lightfoot",
-          "position": null
-        },
-        {
-          "id": 304337,
-          "name": "Joe Cowan",
-          "position": null
         }
       ]
     },
@@ -1710,6 +1695,11 @@
         {
           "id": 193627,
           "name": "Jens Hjertö-Dahl",
+          "position": "Midfield"
+        },
+        {
+          "id": 213246,
+          "name": "Matt Crooks",
           "position": "Midfield"
         },
         {
@@ -2105,6 +2095,11 @@
           "position": "Defence"
         },
         {
+          "id": 191760,
+          "name": "Ousmane Diomande",
+          "position": "Defence"
+        },
+        {
           "id": 192637,
           "name": "Murillo",
           "position": "Defence"
@@ -2168,11 +2163,6 @@
           "id": 256339,
           "name": "Igor Jesus",
           "position": "Offence"
-        },
-        {
-          "id": 304641,
-          "name": "Grady McDonnell",
-          "position": null
         }
       ]
     },
@@ -2279,11 +2269,6 @@
           "position": "Midfield"
         },
         {
-          "id": 303053,
-          "name": "Nathanael Kalembo",
-          "position": "Midfield"
-        },
-        {
           "id": 641,
           "name": "Jean-Philippe Mateta",
           "position": "Offence"
@@ -2327,11 +2312,6 @@
           "id": 224618,
           "name": "Zavier Gozo",
           "position": "Offence"
-        },
-        {
-          "id": 304343,
-          "name": "Charlie Walker-Smith",
-          "position": null
         }
       ]
     },
@@ -2388,11 +2368,6 @@
           "position": "Defence"
         },
         {
-          "id": 142075,
-          "name": "Maxim De Cuyper",
-          "position": "Defence"
-        },
-        {
           "id": 147891,
           "name": "Jaouen Hadjam",
           "position": "Defence"
@@ -2415,6 +2390,11 @@
         {
           "id": 8273,
           "name": "Pascal Groß",
+          "position": "Midfield"
+        },
+        {
+          "id": 142075,
+          "name": "Maxim De Cuyper",
           "position": "Midfield"
         },
         {
