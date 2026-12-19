@@ -17,7 +17,7 @@ The empty `sketch.js` and the p5.js link were deleted and the pages replaced. Ev
 ## 2. The big picture 
 
 ```
-GitHub Action (every 6 hours)
+GitHub Action (every 6 hours, plus half-time and full-time of each game)
  ├─ fetch-matches.js     → football-data.org → matches.json, standings.json, teams.json, scorer-history.json
  └─ build-leaderboard.js → Supabase (everyone's picks) → leaderboard.json
         ↓ committed to the repo, served by GitHub Pages
@@ -53,6 +53,12 @@ Grading then compares two snapshots (section 5). If a player had 3 goals after m
 
 The changes from the original:
 - **Schedule:** `17 4,10,16,22 * * *`, so it runs every 6 hours instead of once a day. That makes it much more likely to catch the gap between rounds for snapshots. The 10:17 run lands just after scoring opens at 10:00 UTC.
+- **Half-time and full-time updates:** a second schedule, `*/15 * * * *`, starts a quick check every 15 minutes. `should-update.js` looks at the `matches.json` we already have and only lets the update go ahead when:
+  - **Half-time:** a game passed 50 minutes after kick-off since the last update. `fetch-matches.js` saves the time of each update as `fetchedAt` in `matches.json`.
+  - **Full-time:** a game is 115+ minutes past kick-off and we don't have it as finished yet. This keeps updating every 15 minutes until the result is in, for up to 4 hours after kick-off.
+
+  Otherwise the run stops after a few seconds without calling the API. The 6-hour runs and the Run button always update. GitHub often starts scheduled runs a few minutes late, so updates can land 5–20 minutes after half-time or full-time.
+- **`concurrency`:** only one update runs at a time, and each pulls before pushing, so two runs can't clash.
 - **New step:** `node build-leaderboard.js`, with `SUPABASE_SERVICE_KEY` from secrets. It's marked `continue-on-error: true`, so if Supabase breaks, the match data still gets committed.
 - **`git add`** now includes `teams.json`, `scorer-history.json` and `leaderboard.json`. Starter versions of each file are committed, because `git add` errors on files that don't exist.
 - The commit message, bot identity and "only commit if something changed" check are unchanged.

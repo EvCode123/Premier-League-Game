@@ -6,9 +6,15 @@ on:
     # of the next. The 10:17 run builds the leaderboard just after grades open
     # at 10:00 UTC (Monday/Tuesday, or Friday after a midweek round).
     - cron: "17 4,10,16,22 * * *"
+    # Every 15 minutes: a quick check (should-update.js) that only updates when a
+    # game has reached half-time or full-time. Otherwise it stops after a few seconds.
+    - cron: "*/15 * * * *"
   workflow_dispatch:       # adds a manual Run button
 permissions:
   contents: write
+concurrency:
+  group: update-data       # never run two updates at once (they'd both try to push)
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -17,16 +23,29 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run : node fetch-matches.js
+      # The 6-hour runs and the Run button always update. The 15-minute checks only
+      # update when a game is at half-time or full-time.
+      - id: check
+        run: |
+          if [ "${{ github.event.schedule }}" = "17 4,10,16,22 * * *" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            node should-update.js
+          fi
+      - if: steps.check.outputs.run == 'true'
+        run : node fetch-matches.js
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN}}
-      - run: node build-leaderboard.js
+      - if: steps.check.outputs.run == 'true'
+        run: node build-leaderboard.js
         continue-on-error: true   # a league problem shouldn't stop match data updating
         env:
           SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
-      - run: |
+      - if: steps.check.outputs.run == 'true'
+        run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add matches.json teams.json standings.json scorer-history.json leaderboard.json
           git diff --cached --quiet || git commit -m "Update standings"
+          git pull --rebase origin main   # in case someone pushed while this was running
           git push

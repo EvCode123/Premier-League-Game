@@ -24,6 +24,7 @@ function readJson(file, fallback) {
 async function main() {
   // 1. Fixtures + results (same as before)
   const data = await get("/matches");
+  data.fetchedAt = new Date().toISOString(); // should-update.js uses this to know when we last checked
   fs.writeFileSync("matches.json", JSON.stringify(data, null, 2));
 
   // 2. The official Premier League table (free tier), for the Table page.
