@@ -14,7 +14,7 @@ The project started with four working pieces:
 
 The empty `sketch.js` and the p5.js link were deleted and the pages replaced. Everything else grew out of the original fetch script and workflow.
 
-## 2. The big picture
+## 2. The big picture 
 
 ```
 GitHub Action (every 6 hours)
