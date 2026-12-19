@@ -6,7 +6,7 @@
     "count": 380,
     "first": "2026-08-21",
     "last": "2027-05-30",
-    "played": 153
+    "played": 154
   },
   "competition": {
     "id": 2021,
@@ -10005,11 +10005,11 @@
       },
       "id": 560692,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:06:28Z",
+      "lastUpdated": "2026-12-19T17:08:36Z",
       "homeTeam": {
         "id": 341,
         "name": "Leeds United FC",
@@ -10046,8 +10046,7 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ],
-      "checkedAt": "2026-12-19T17:07:26.543Z"
+      ]
     },
     {
       "area": {
@@ -23523,5 +23522,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-19T17:07:26.547Z"
+  "fetchedAt": "2026-12-19T17:15:02.883Z"
 }
