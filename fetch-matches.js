@@ -21,9 +21,34 @@ function readJson(file, fallback) {
   }
 }
 
+// football-data.org sometimes glitches and sends a game that has already been
+// played (or is being played) back as "not started" with no score. If we saved
+// that, the results and leaderboard would lose the game. So if the new data says
+// a game went backwards (same kick-off time, already kicked off), keep the copy
+// we already had. A real postponement comes through as POSTPONED or a new
+// kick-off time, so it isn't affected.
+function keepFinishedResults(data) {
+  let old;
+  try { old = JSON.parse(fs.readFileSync("matches.json", "utf8")); } catch { return; }
+  const before = new Map((old.matches || []).map((m) => [m.id, m]));
+  const rank = (s) => (["FINISHED", "AWARDED"].includes(s) ? 2 : ["IN_PLAY", "PAUSED"].includes(s) ? 1 : 0);
+  let kept = 0;
+  data.matches = data.matches.map((m) => {
+    const prev = before.get(m.id);
+    const wentBack = prev && prev.utcDate === m.utcDate && Date.parse(m.utcDate) < Date.now() &&
+      ["SCHEDULED", "TIMED", "IN_PLAY", "PAUSED"].includes(m.status) && rank(m.status) < rank(prev.status);
+    if (!wentBack) return m;
+    kept++;
+    console.warn(`API sent ${m.homeTeam.shortName} v ${m.awayTeam.shortName} as ${m.status}; keeping our ${prev.status} copy.`);
+    return prev;
+  });
+  if (kept) console.warn(`Kept ${kept} game(s) from the last update because the API data went backwards.`);
+}
+
 async function main() {
   // 1. Fixtures + results (same as before)
   const data = await get("/matches");
+  keepFinishedResults(data);
   data.fetchedAt = new Date().toISOString(); // should-update.js uses this to know when we last checked
   fs.writeFileSync("matches.json", JSON.stringify(data, null, 2));
 
