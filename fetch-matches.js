@@ -28,8 +28,9 @@ function readJson(file, fallback) {
 // we already had. A real postponement comes through as POSTPONED or a new
 // kick-off time, so it isn't affected.
 function keepFinishedResults(data) {
+  const now = new Date().toISOString();
   let old;
-  try { old = JSON.parse(fs.readFileSync("matches.json", "utf8")); } catch { return; }
+  try { old = JSON.parse(fs.readFileSync("matches.json", "utf8")); } catch { old = { matches: [] }; }
   const before = new Map((old.matches || []).map((m) => [m.id, m]));
   const rank = (s) => (["FINISHED", "AWARDED"].includes(s) ? 2 : ["IN_PLAY", "PAUSED"].includes(s) ? 1 : 0);
   let kept = 0;
@@ -37,10 +38,10 @@ function keepFinishedResults(data) {
     const prev = before.get(m.id);
     const wentBack = prev && prev.utcDate === m.utcDate && Date.parse(m.utcDate) < Date.now() &&
       ["SCHEDULED", "TIMED", "IN_PLAY", "PAUSED"].includes(m.status) && rank(m.status) < rank(prev.status);
-    if (!wentBack) return m;
+    if (!wentBack) return ["IN_PLAY", "PAUSED"].includes(m.status) ? { ...m, checkedAt: now } : m;
     kept++;
     console.warn(`API sent ${m.homeTeam.shortName} v ${m.awayTeam.shortName} as ${m.status}; keeping our ${prev.status} copy.`);
-    return prev;
+    return { ...prev, checkedAt: prev.checkedAt || old.fetchedAt }; // as of when we last got it right
   });
   if (kept) console.warn(`Kept ${kept} game(s) from the last update because the API data went backwards.`);
 }

@@ -51,6 +51,8 @@ Grading then compares two snapshots (section 5). If a player had 3 goals after m
 
 **Guard against bad API data:** football-data.org sometimes glitches and sends games that were already played back as "not started" with no score. `keepFinishedResults()` compares the new data with the `matches.json` we already have. If a game has already kicked off, has the same kick-off time, and its status went backwards (finished → in play → not started), we keep our old copy. The workflow log shows an "API sent … keeping our … copy" warning when this happens. Real postponements come through as `POSTPONED` or with a new kick-off time, so they still update.
 
+**"Updated … ago" on live games:** each game being played gets a `checkedAt` time when we save it. A game the guard kept keeps its older time, so the label stays honest. On the Make picks, Results and Table pages, live games show "Playing now · Updated 12 min ago". `updatedAgo()` in `app.js` writes that label, and a timer refreshes it every 30 seconds. Older `matches.json` files only have `fetchedAt`, the time of the whole update, so the pages fall back to that.
+
 ## 4. `data.yml`: the original workflow, extended
 
 The changes from the original:
@@ -194,6 +196,6 @@ Setup steps are in [`LEAGUE-SETUP.md`](LEAGUE-SETUP.md).
 
 There's also a leftover in `results.js`: the `LABEL` constant near the top isn't used anywhere, and it's safe to delete.
 
-## Browser caching (`?v=10`)
+## Browser caching (`?v=11`)
 
-Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=10`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=11`). That makes everyone's browser download the new file instead of using the old one.
+Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=11`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=12`). That makes everyone's browser download the new file instead of using the old one.
