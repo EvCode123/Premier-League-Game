@@ -920,5 +920,473 @@
         }
       }
     }
-  }
+  },
+  "before": {
+    "560693": {
+      "takenAt": "2026-12-19T16:55:33.353Z",
+      "goals": {
+        "4158": {
+          "goals": 2,
+          "team": 349,
+          "name": "Jack Clarke"
+        },
+        "8259": {
+          "goals": 1,
+          "team": 397,
+          "name": "Lewis Dunk"
+        },
+        "8273": {
+          "goals": 5,
+          "team": 397,
+          "name": "Pascal Groß"
+        },
+        "9053": {
+          "goals": 1,
+          "team": 349,
+          "name": "Chuba Akpom"
+        },
+        "25650": {
+          "goals": 1,
+          "team": 349,
+          "name": "Dara O'Shea"
+        },
+        "37560": {
+          "goals": 2,
+          "team": 349,
+          "name": "Florentino"
+        },
+        "44017": {
+          "goals": 1,
+          "team": 349,
+          "name": "Daizen Maeda"
+        },
+        "67893": {
+          "goals": 2,
+          "team": 349,
+          "name": "Zian Flemming"
+        },
+        "99120": {
+          "goals": 3,
+          "team": 349,
+          "name": "Leif Davis"
+        },
+        "142075": {
+          "goals": 2,
+          "team": 397,
+          "name": "Maxim De Cuyper"
+        },
+        "145613": {
+          "goals": 3,
+          "team": 397,
+          "name": "Yasin Ayari"
+        },
+        "147891": {
+          "goals": 1,
+          "team": 397,
+          "name": "Jaouen Hadjam"
+        },
+        "168949": {
+          "goals": 2,
+          "team": 349,
+          "name": "Julio Enciso"
+        },
+        "176628": {
+          "goals": 3,
+          "team": 349,
+          "name": "Emersonn"
+        },
+        "178951": {
+          "goals": 2,
+          "team": 397,
+          "name": "Diego Gómez"
+        },
+        "190851": {
+          "goals": 3,
+          "team": 397,
+          "name": "Jack Hinshelwood"
+        },
+        "216835": {
+          "goals": 1,
+          "team": 397,
+          "name": "Luka Vušković"
+        },
+        "246670": {
+          "goals": 2,
+          "team": 397,
+          "name": "Malick Yalcouyé"
+        },
+        "264300": {
+          "goals": 4,
+          "team": 397,
+          "name": "Charalampos Kostoulas"
+        },
+        "270273": {
+          "goals": 1,
+          "team": 397,
+          "name": "Chema Andrés"
+        },
+        "270889": {
+          "goals": 1,
+          "team": 349,
+          "name": "Abdoul Ouattara"
+        }
+      }
+    },
+    "560694": {
+      "takenAt": "2026-12-19T16:55:33.353Z",
+      "goals": {
+        "3316": {
+          "goals": 1,
+          "team": 62,
+          "name": "James Tarkowski"
+        },
+        "4091": {
+          "goals": 3,
+          "team": 351,
+          "name": "Morgan Gibbs-White"
+        },
+        "5435": {
+          "goals": 1,
+          "team": 351,
+          "name": "Ryan Yates"
+        },
+        "7792": {
+          "goals": 1,
+          "team": 62,
+          "name": "Ainsley Maitland-Niles"
+        },
+        "77641": {
+          "goals": 3,
+          "team": 351,
+          "name": "Dan Ndoye"
+        },
+        "131569": {
+          "goals": 1,
+          "team": 62,
+          "name": "Jake O'Brien"
+        },
+        "133765": {
+          "goals": 1,
+          "team": 351,
+          "name": "Neco Williams"
+        },
+        "140194": {
+          "goals": 4,
+          "team": 62,
+          "name": "Kiernan Dewsbury Hall"
+        },
+        "151095": {
+          "goals": 4,
+          "team": 351,
+          "name": "Liam Delap"
+        },
+        "171995": {
+          "goals": 7,
+          "team": 62,
+          "name": "Thierno Barry"
+        },
+        "179782": {
+          "goals": 1,
+          "team": 351,
+          "name": "Jair Paula"
+        },
+        "218525": {
+          "goals": 1,
+          "team": 62,
+          "name": "Tyler Dibling"
+        },
+        "250436": {
+          "goals": 1,
+          "team": 62,
+          "name": "Tyrique George"
+        },
+        "256339": {
+          "goals": 2,
+          "team": 351,
+          "name": "Igor Jesus"
+        }
+      }
+    },
+    "560697": {
+      "takenAt": "2026-12-19T16:55:33.353Z",
+      "goals": {
+        "641": {
+          "goals": 5,
+          "team": 354,
+          "name": "Jean-Philippe Mateta"
+        },
+        "3737": {
+          "goals": 1,
+          "team": 354,
+          "name": "Jefferson Lerma"
+        },
+        "6259": {
+          "goals": 1,
+          "team": 71,
+          "name": "Luke O'Nien"
+        },
+        "6716": {
+          "goals": 1,
+          "team": 354,
+          "name": "Daichi Kamada"
+        },
+        "7800": {
+          "goals": 1,
+          "team": 354,
+          "name": "Eddie Nketiah"
+        },
+        "8065": {
+          "goals": 1,
+          "team": 354,
+          "name": "Ben Chilwell"
+        },
+        "83599": {
+          "goals": 3,
+          "team": 71,
+          "name": "Wilson Isidor"
+        },
+        "97535": {
+          "goals": 3,
+          "team": 71,
+          "name": "Brian Brobbey"
+        },
+        "99664": {
+          "goals": 3,
+          "team": 71,
+          "name": "Enzo Le Fée"
+        },
+        "117687": {
+          "goals": 1,
+          "team": 71,
+          "name": "Trai Hume"
+        },
+        "137068": {
+          "goals": 2,
+          "team": 354,
+          "name": "Tyrick Mitchell"
+        },
+        "152505": {
+          "goals": 3,
+          "team": 354,
+          "name": "Yeremi Pino"
+        },
+        "187375": {
+          "goals": 1,
+          "team": 71,
+          "name": "Nilson Angulo"
+        },
+        "191396": {
+          "goals": 1,
+          "team": 354,
+          "name": "Adam Wharton"
+        },
+        "213269": {
+          "goals": 3,
+          "team": 354,
+          "name": "Jørgen Strand Larsen"
+        },
+        "213425": {
+          "goals": 1,
+          "team": 354,
+          "name": "Anan Khalaili"
+        }
+      }
+    },
+    "560699": {
+      "takenAt": "2026-12-19T16:55:33.353Z",
+      "goals": {
+        "171": {
+          "goals": 5,
+          "team": 57,
+          "name": "Kai Havertz"
+        },
+        "1684": {
+          "goals": 3,
+          "team": 57,
+          "name": "Bruno Guimarães"
+        },
+        "3257": {
+          "goals": 5,
+          "team": 66,
+          "name": "Bruno Fernandes"
+        },
+        "3658": {
+          "goals": 1,
+          "team": 66,
+          "name": "Youri Tielemans"
+        },
+        "4032": {
+          "goals": 2,
+          "team": 57,
+          "name": "Eberechi Eze"
+        },
+        "6317": {
+          "goals": 1,
+          "team": 57,
+          "name": "Ezri Konsa"
+        },
+        "7427": {
+          "goals": 5,
+          "team": 57,
+          "name": "Martin Ødegaard"
+        },
+        "7898": {
+          "goals": 1,
+          "team": 66,
+          "name": "Luke Shaw"
+        },
+        "8626": {
+          "goals": 5,
+          "team": 66,
+          "name": "Bryan Mbeumo"
+        },
+        "23128": {
+          "goals": 2,
+          "team": 57,
+          "name": "Gabriel Magalhães"
+        },
+        "30842": {
+          "goals": 3,
+          "team": 66,
+          "name": "Matheus Cunha"
+        },
+        "98816": {
+          "goals": 1,
+          "team": 57,
+          "name": "Jurrien Timber"
+        },
+        "99731": {
+          "goals": 1,
+          "team": 66,
+          "name": "Joshua Zirkzee"
+        },
+        "99813": {
+          "goals": 3,
+          "team": 57,
+          "name": "Bukayo Saka"
+        },
+        "124244": {
+          "goals": 1,
+          "team": 66,
+          "name": "Benjamin Šeško"
+        },
+        "133512": {
+          "goals": 1,
+          "team": 57,
+          "name": "Riccardo Calafiori"
+        },
+        "167720": {
+          "goals": 2,
+          "team": 57,
+          "name": "Noni Madueke"
+        },
+        "211559": {
+          "goals": 1,
+          "team": 66,
+          "name": "Patrick Dorgu"
+        }
+      }
+    },
+    "560700": {
+      "takenAt": "2026-12-19T16:55:33.353Z",
+      "goals": {
+        "3992": {
+          "goals": 3,
+          "team": 73,
+          "name": "James Maddison"
+        },
+        "6486": {
+          "goals": 7,
+          "team": 64,
+          "name": "Alexander Isak"
+        },
+        "7459": {
+          "goals": 1,
+          "team": 64,
+          "name": "Cody Gakpo"
+        },
+        "7878": {
+          "goals": 2,
+          "team": 73,
+          "name": "Dominic Solanke"
+        },
+        "7994": {
+          "goals": 1,
+          "team": 73,
+          "name": "Ben Davies"
+        },
+        "16347": {
+          "goals": 3,
+          "team": 64,
+          "name": "Dominik Szoboszlai"
+        },
+        "19334": {
+          "goals": 3,
+          "team": 64,
+          "name": "Florian Wirtz"
+        },
+        "45681": {
+          "goals": 1,
+          "team": 64,
+          "name": "Alexis Mac Allister"
+        },
+        "66896": {
+          "goals": 1,
+          "team": 73,
+          "name": "Omar Marmoush"
+        },
+        "77399": {
+          "goals": 1,
+          "team": 73,
+          "name": "Mohammed Kudus"
+        },
+        "98566": {
+          "goals": 2,
+          "team": 73,
+          "name": "Jan Paul van Hecke"
+        },
+        "119265": {
+          "goals": 1,
+          "team": 73,
+          "name": "Conor Gallagher"
+        },
+        "171977": {
+          "goals": 1,
+          "team": 73,
+          "name": "Mathys Tel"
+        },
+        "172762": {
+          "goals": 1,
+          "team": 64,
+          "name": "Bradley Barcola"
+        },
+        "177040": {
+          "goals": 1,
+          "team": 73,
+          "name": "Archie Gray"
+        },
+        "193622": {
+          "goals": 1,
+          "team": 73,
+          "name": "Lucas Bergvall"
+        },
+        "272687": {
+          "goals": 1,
+          "team": 73,
+          "name": "Luca Williams-Barnett"
+        },
+        "273423": {
+          "goals": 3,
+          "team": 64,
+          "name": "Víctor Muñoz"
+        },
+        "273453": {
+          "goals": 1,
+          "team": 64,
+          "name": "Rio Ngumoha"
+        }
+      }
+    }
+  },
+  "games": {}
 }

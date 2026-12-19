@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:45:14.101Z",
+  "updated": "2026-12-19T16:55:30.337Z",
   "table": [
     {
       "position": 1,
@@ -31,8 +31,8 @@
       "draw": 4,
       "lost": 3,
       "goalsFor": 32,
-      "goalsAgainst": 20,
-      "goalDifference": 12,
+      "goalsAgainst": 21,
+      "goalDifference": 11,
       "points": 31
     },
     {
@@ -55,6 +55,23 @@
     {
       "position": 4,
       "team": {
+        "id": 341,
+        "shortName": "Leeds United",
+        "tla": "LEE",
+        "crest": "https://crests.football-data.org/341.png"
+      },
+      "playedGames": 16,
+      "won": 7,
+      "draw": 6,
+      "lost": 3,
+      "goalsFor": 20,
+      "goalsAgainst": 12,
+      "goalDifference": 8,
+      "points": 27
+    },
+    {
+      "position": 5,
+      "team": {
         "id": 64,
         "shortName": "Liverpool",
         "tla": "LIV",
@@ -70,7 +87,7 @@
       "points": 26
     },
     {
-      "position": 5,
+      "position": 6,
       "team": {
         "id": 402,
         "shortName": "Brentford",
@@ -84,23 +101,6 @@
       "goalsFor": 29,
       "goalsAgainst": 17,
       "goalDifference": 12,
-      "points": 25
-    },
-    {
-      "position": 6,
-      "team": {
-        "id": 341,
-        "shortName": "Leeds United",
-        "tla": "LEE",
-        "crest": "https://crests.football-data.org/341.png"
-      },
-      "playedGames": 16,
-      "won": 6,
-      "draw": 7,
-      "lost": 3,
-      "goalsFor": 19,
-      "goalsAgainst": 12,
-      "goalDifference": 7,
       "points": 25
     },
     {
@@ -123,23 +123,6 @@
     {
       "position": 8,
       "team": {
-        "id": 1044,
-        "shortName": "Bournemouth",
-        "tla": "BOU",
-        "crest": "https://crests.football-data.org/bournemouth.png"
-      },
-      "playedGames": 16,
-      "won": 7,
-      "draw": 4,
-      "lost": 5,
-      "goalsFor": 22,
-      "goalsAgainst": 21,
-      "goalDifference": 1,
-      "points": 25
-    },
-    {
-      "position": 9,
-      "team": {
         "id": 322,
         "shortName": "Hull City",
         "tla": "HUL",
@@ -149,13 +132,13 @@
       "won": 6,
       "draw": 6,
       "lost": 4,
-      "goalsFor": 21,
+      "goalsFor": 22,
       "goalsAgainst": 16,
-      "goalDifference": 5,
+      "goalDifference": 6,
       "points": 24
     },
     {
-      "position": 10,
+      "position": 9,
       "team": {
         "id": 61,
         "shortName": "Chelsea",
@@ -169,6 +152,23 @@
       "goalsFor": 30,
       "goalsAgainst": 27,
       "goalDifference": 3,
+      "points": 23
+    },
+    {
+      "position": 10,
+      "team": {
+        "id": 1044,
+        "shortName": "Bournemouth",
+        "tla": "BOU",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "playedGames": 16,
+      "won": 6,
+      "draw": 5,
+      "lost": 5,
+      "goalsFor": 22,
+      "goalsAgainst": 22,
+      "goalDifference": 0,
       "points": 23
     },
     {
@@ -225,6 +225,23 @@
     {
       "position": 14,
       "team": {
+        "id": 1076,
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "playedGames": 16,
+      "won": 5,
+      "draw": 1,
+      "lost": 10,
+      "goalsFor": 17,
+      "goalsAgainst": 34,
+      "goalDifference": -17,
+      "points": 16
+    },
+    {
+      "position": 15,
+      "team": {
         "id": 351,
         "shortName": "Nottingham",
         "tla": "NOT",
@@ -240,23 +257,6 @@
       "points": 15
     },
     {
-      "position": 15,
-      "team": {
-        "id": 1076,
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "playedGames": 16,
-      "won": 5,
-      "draw": 0,
-      "lost": 11,
-      "goalsFor": 16,
-      "goalsAgainst": 34,
-      "goalDifference": -18,
-      "points": 15
-    },
-    {
       "position": 16,
       "team": {
         "id": 63,
@@ -266,12 +266,12 @@
       },
       "playedGames": 16,
       "won": 2,
-      "draw": 8,
-      "lost": 6,
+      "draw": 7,
+      "lost": 7,
       "goalsFor": 15,
-      "goalsAgainst": 20,
-      "goalDifference": -5,
-      "points": 14
+      "goalsAgainst": 21,
+      "goalDifference": -6,
+      "points": 13
     },
     {
       "position": 17,
