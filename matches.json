@@ -6,7 +6,7 @@
     "count": 380,
     "first": "2026-08-21",
     "last": "2027-05-30",
-    "played": 152
+    "played": 153
   },
   "competition": {
     "id": 2021,
@@ -10009,7 +10009,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:03:16Z",
+      "lastUpdated": "2026-12-19T17:06:28Z",
       "homeTeam": {
         "id": 341,
         "name": "Leeds United FC",
@@ -10047,7 +10047,7 @@
           "nationality": "England"
         }
       ],
-      "checkedAt": "2026-12-19T17:03:40.885Z"
+      "checkedAt": "2026-12-19T17:07:26.543Z"
     },
     {
       "area": {
@@ -10072,11 +10072,11 @@
       },
       "id": 560696,
       "utcDate": "2026-12-19T15:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:02:44Z",
+      "lastUpdated": "2026-12-19T17:05:56Z",
       "homeTeam": {
         "id": 65,
         "name": "Manchester City FC",
@@ -10113,8 +10113,7 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ],
-      "checkedAt": "2026-12-19T17:03:40.885Z"
+      ]
     },
     {
       "area": {
@@ -23524,5 +23523,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-19T17:03:40.888Z"
+  "fetchedAt": "2026-12-19T17:07:26.547Z"
 }
