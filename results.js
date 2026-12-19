@@ -53,7 +53,10 @@ function render(md) {
   PROVISIONAL = !g.released;
   const finishedGames = g.games.filter((x) => x.grade.status === "graded").length;
   if (finishedGames && !g.picked) {
-    root.innerHTML = `<div class="notice">You didn't make any picks for matchday ${md}.
+    const signIn = onlineEnabled() && !getAccount()
+      ? ` If you made picks on another phone or computer, join the league with the same name and PIN on the <a href="index.html">Make picks</a> page to see them here.`
+      : "";
+    root.innerHTML = `<div class="notice">There are no picks on this device for matchday ${md}.${signIn}
       You can see how those games went on the <a href="table.html">Table</a> page.</div>`;
     return;
   }
@@ -114,13 +117,14 @@ function renderSeason() {
   await loadConfig();
   DATA = await loadData();
   try { await syncPicks(DATA); } catch { /* offline: show what's on this device */ }
-  // Open on the latest matchday you made picks for that has a finished game (so a
-  // gameweek in progress shows your points so far), or else the one coming up.
+  // Open on the latest matchday that has a finished game and is either still in
+  // progress or one you picked for (so a gameweek in progress shows your points so
+  // far), or else the one coming up.
   const picks = loadPicks();
   const mds = Object.keys(DATA.byMatchday).map(Number).sort((a, b) => a - b);
   const started = mds.filter((md) => {
     const g = gradeMatchday(DATA, md, picks, NOW);
-    return g.picked && g.games.some((x) => x.grade.status === "graded");
+    return (g.picked || !g.released) && g.games.some((x) => x.grade.status === "graded");
   });
   const md = started.length ? started[started.length - 1] : currentMatchday(DATA);
   matchdaySelect(DATA, md, render);

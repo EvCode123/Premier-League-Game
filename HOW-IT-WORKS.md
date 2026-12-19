@@ -115,7 +115,7 @@ Each page loads `scoring.js`, then `app.js`, then its own script.
 
 ### `results.js`: Results
 
-It opens on the latest matchday you made picks for that has a finished game, or else the upcoming one. A finished matchday you didn't pick for just says so. Otherwise there are three states:
+It opens on the latest matchday that has a finished game and is still in progress or that you picked for, or else the upcoming one. A finished matchday with no picks on this device says so, and suggests joining the league to load picks made on another device. Otherwise there are three states:
 - **Nothing played yet:** "gets scored on …".
 - **Gameweek in progress:** your **points so far** from the finished games, with a note that they aren't final. Unplayed games show their kick-off time. Goalscorer picks show "later", because the scorer snapshot can only be taken once the whole round is over. (A "No goalscorer" pick on a 0–0 is the exception and scores straight away.) Nothing goes on the leaderboard yet.
 - **Scored:** the final total, with goalscorer points included.
