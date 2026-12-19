@@ -6,7 +6,7 @@
     "count": 380,
     "first": "2026-08-21",
     "last": "2027-05-30",
-    "played": 151
+    "played": 150
   },
   "competition": {
     "id": 2021,
@@ -9980,7 +9980,8 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-19T16:45:13.912Z"
     },
     {
       "area": {
@@ -23525,5 +23526,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-19T16:45:13.912Z"
+  "fetchedAt": "2026-12-19T16:55:30.193Z"
 }
