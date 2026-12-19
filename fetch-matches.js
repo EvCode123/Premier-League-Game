@@ -46,6 +46,77 @@ function keepFinishedResults(data) {
   if (kept) console.warn(`Kept ${kept} game(s) from the last update because the API data went backwards.`);
 }
 
+// ---------- Who scored in each game (per-game snapshots) ----------
+// The same idea as the matchday snapshots, but for one game at a time:
+//   "before": the two teams' players' goal totals, saved before kick-off
+//             (refreshed on every update in the 48 hours before the game)
+//   "after":  the totals once the game has finished
+// Any player from those two teams whose total went up scored in that game.
+// The result goes in history.games[matchId] and the website grades with it
+// straight away. If there's no "before" for a game, the website falls back
+// to the matchday snapshots.
+const HOUR = 3600e3;
+const BEFORE_WINDOW = 48 * HOUR;  // start saving "before" 48 hours ahead
+const TABLE_CATCH_UP = 3 * HOUR;  // give the scorers table 3 hours to count a team's last game
+const SCORER_DEADLINE = 5 * HOUR; // stop waiting for the table 5 hours after kick-off
+
+function teamGoals(goals, teamIds) {
+  const out = {};
+  for (const [id, p] of Object.entries(goals)) if (teamIds.includes(p.team)) out[id] = p;
+  return out;
+}
+
+function perGameScorers(matches, goals, history) {
+  history.before ||= {};
+  history.games ||= {};
+  const now = Date.now();
+  const kickoff = (m) => Date.parse(m.utcDate);
+  const teams = (m) => [m.homeTeam.id, m.awayTeam.id];
+
+  for (const m of matches) {
+    const id = String(m.id);
+    if (history.games[id]) continue;
+    const ko = kickoff(m);
+
+    // Before kick-off: save (or refresh) the two teams' goal totals, as long as
+    // each team's previous game finished long enough ago to be in the table.
+    if (now < ko && ko - now <= BEFORE_WINDOW && ["SCHEDULED", "TIMED"].includes(m.status)) {
+      const settled = teams(m).every((t) => {
+        const prev = matches
+          .filter((x) => teams(x).includes(t) && kickoff(x) < ko)
+          .sort((a, b) => kickoff(b) - kickoff(a))[0];
+        return !prev || (DONE.includes(prev.status) && now - kickoff(prev) >= TABLE_CATCH_UP);
+      });
+      if (settled) history.before[id] = { takenAt: new Date(now).toISOString(), goals: teamGoals(goals, teams(m)) };
+      continue;
+    }
+
+    // After the game: work out who scored. Wait until the goals found add up to
+    // the score (the table can lag a little), or give up waiting after a few
+    // hours (own goals don't count for anyone, so those games never add up).
+    const before = history.before[id];
+    if (!before || !["FINISHED", "AWARDED"].includes(m.status)) continue;
+    const scorers = {};
+    let found = 0;
+    for (const [pid, p] of Object.entries(teamGoals(goals, teams(m)))) {
+      const diff = p.goals - (before.goals[pid]?.goals || 0);
+      if (diff > 0) { scorers[pid] = { ...p, goals: diff }; found += diff; }
+    }
+    const total = (m.score.fullTime.home || 0) + (m.score.fullTime.away || 0);
+    if (found >= total || now - ko >= SCORER_DEADLINE) {
+      history.games[id] = { takenAt: new Date(now).toISOString(), complete: found >= total, scorers };
+      delete history.before[id];
+      console.log(`Goalscorers for ${m.homeTeam.shortName} v ${m.awayTeam.shortName}: ${Object.values(scorers).map((p) => p.name).join(", ") || "none found"}`);
+    }
+  }
+
+  // Tidy up "before" entries for games that moved or were called off.
+  for (const id of Object.keys(history.before)) {
+    const m = matches.find((x) => String(x.id) === id);
+    if (!m || now - kickoff(m) > 7 * 24 * HOUR) delete history.before[id];
+  }
+}
+
 async function main() {
   // 1. Fixtures + results (same as before)
   const data = await get("/matches");
@@ -117,6 +188,8 @@ async function main() {
     history.snapshots[md] = { takenAt: new Date().toISOString(), goals };
     console.log(`Saved scorer snapshot for matchday ${md}`);
   }
+
+  perGameScorers(data.matches, goals, history);
   fs.writeFileSync("scorer-history.json", JSON.stringify(history, null, 2));
 }
 
