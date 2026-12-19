@@ -134,6 +134,8 @@ The real Premier League table, plus every result from the last two gameweeks.
 
 This page just displays `leaderboard.json`. Ties share a rank, and your own row is highlighted.
 
+Only the **top 10** are listed in each table, so the page stays quick even with thousands of players. If you're signed in and outside the top 10, your own place and points show under the table, after a "…" row.
+
 It has two parts:
 - **Matchday N so far:** shown while a gameweek is in progress. One column per finished game shows each player's points and short pick. Tapping a cell shows their full pick: result, score, half-time and goalscorer. It loads `matches.json` and `teams.json` to show team and player names. These points don't count towards the season totals.
 - **Season:** final scores only, from matchdays that have been scored. Player names go through `esc()`, because friends type them, and someone could otherwise type HTML into their name and break the page.
@@ -160,7 +162,8 @@ Nobody can read anyone else's picks before games, because no function returns th
 2. It uploads every match's kick-off time to the `matches` table. **This is how the database knows when to lock picks**, and why the workflow has to run once before anyone can save.
 3. It downloads all players and picks using the secret service key, which can read everything. Supabase returns at most 1000 rows per request, so `getAll()` pages through.
 4. It grades every released matchday for every player using `scoring.js`, and writes `leaderboard.json`.
-5. For a gameweek in progress that has at least one finished game, it also writes `live`: each player's points so far and their picks for the finished games. Picks are locked at kick-off, so showing them gives nothing away.
+5. It only writes full rows for the top 10. Everyone else goes in `ranks`, a short list of each player's rank and total, so the page can show your own place.
+6. For a gameweek in progress that has at least one finished game, it also writes `live`: each player's points so far and their picks for the finished games. Picks are locked at kick-off, so showing them gives nothing away.
 
 Setup steps are in [`LEAGUE-SETUP.md`](LEAGUE-SETUP.md).
 
@@ -183,6 +186,6 @@ Setup steps are in [`LEAGUE-SETUP.md`](LEAGUE-SETUP.md).
 
 There's also a leftover in `results.js`: the `LABEL` constant near the top isn't used anywhere, and it's safe to delete.
 
-## Browser caching (`?v=9`)
+## Browser caching (`?v=10`)
 
-Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=9`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=10`). That makes everyone's browser download the new file instead of using the old one.
+Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=10`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=11`). That makes everyone's browser download the new file instead of using the old one.

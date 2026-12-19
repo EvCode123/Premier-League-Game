@@ -7,6 +7,23 @@
 const fs = require("fs");
 const S = require("./scoring.js");
 
+// Only the top 10 get their full row in leaderboard.json, so the file (and the
+// page) stays small even with thousands of players. Everyone else just gets
+// their rank and total in "ranks", so the page can still show your own place.
+const TOP = 10;
+
+// Adds rank to an already-sorted list, with ties sharing a place (1, 2, 2, 4).
+function addRanks(list) {
+  let rank = 0, prev = null;
+  return list.map((p, i) => {
+    if (p.total !== prev) { rank = i + 1; prev = p.total; }
+    return { ...p, rank };
+  });
+}
+
+// { "lowercase name": [rank, total] } for everyone.
+const rankMap = (list) => Object.fromEntries(list.map((p) => [p.name.toLowerCase(), [p.rank, p.total]]));
+
 const config = JSON.parse(fs.readFileSync("config.json", "utf8"));
 const URL = (config.supabaseUrl || "").replace(/\/$/, "");
 const KEY = process.env.SUPABASE_SERVICE_KEY;
@@ -100,16 +117,23 @@ async function main() {
       }
       return { name: pl.name, total: g.total, games };
     }).filter(Boolean).sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
-    return { md, release: blank.release ? new Date(blank.release).toISOString() : null, finished, players: rows };
+    const all = addRanks(rows);
+    return {
+      md, release: blank.release ? new Date(blank.release).toISOString() : null, finished,
+      count: all.length, players: all.slice(0, TOP), ranks: rankMap(all),
+    };
   }).filter((x) => x && x.players.length);
+  const season = addRanks(table);
   fs.writeFileSync("leaderboard.json", JSON.stringify(
     {
       updated: new Date(now).toISOString(),
       matchdays: shownMds,
       maxByMatchday: Object.fromEntries(shownMds.map((md) => [md, maxByMatchday[md]])),
-      players: table,
+      count: season.length,
+      players: season.slice(0, TOP),
+      ranks: rankMap(season),
       live,
-    }, null, 2));
+    }));
   console.log(`Leaderboard: ${table.length} players, ${shownMds.length} graded matchdays, ${live.length} in progress`);
 }
 
