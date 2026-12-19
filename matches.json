@@ -10009,7 +10009,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:02:12Z",
+      "lastUpdated": "2026-12-19T17:03:16Z",
       "homeTeam": {
         "id": 341,
         "name": "Leeds United FC",
@@ -10047,7 +10047,7 @@
           "nationality": "England"
         }
       ],
-      "checkedAt": "2026-12-19T17:02:23.829Z"
+      "checkedAt": "2026-12-19T17:03:40.885Z"
     },
     {
       "area": {
@@ -10076,7 +10076,7 @@
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T17:01:40Z",
+      "lastUpdated": "2026-12-19T17:02:44Z",
       "homeTeam": {
         "id": 65,
         "name": "Manchester City FC",
@@ -10114,7 +10114,7 @@
           "nationality": "England"
         }
       ],
-      "checkedAt": "2026-12-19T17:02:23.829Z"
+      "checkedAt": "2026-12-19T17:03:40.885Z"
     },
     {
       "area": {
@@ -23524,5 +23524,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-19T17:02:23.833Z"
+  "fetchedAt": "2026-12-19T17:03:40.888Z"
 }
