@@ -183,6 +183,6 @@ Setup steps are in [`LEAGUE-SETUP.md`](LEAGUE-SETUP.md).
 
 There's also a leftover in `results.js`: the `LABEL` constant near the top isn't used anywhere, and it's safe to delete.
 
-## Browser caching (`?v=8`)
+## Browser caching (`?v=9`)
 
-Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=8`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=9`). That makes everyone's browser download the new file instead of using the old one.
+Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=9`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=10`). That makes everyone's browser download the new file instead of using the old one.

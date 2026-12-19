@@ -223,3 +223,4 @@ table.league th.game { text-align: center; }
 table.league td.game small { white-space: nowrap; }
 #board h2 { margin-top: 1.5rem; }
 table.league td.game small.full { white-space: pre-line; display: block; text-align: left; min-width: 9rem; }
+.notice.not-final { border-left: 4px solid var(--terracotta); }

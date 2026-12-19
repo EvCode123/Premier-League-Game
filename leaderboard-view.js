@@ -58,8 +58,7 @@ function liveSection(data, live, me) {
   }).join("");
   return `
     <h2>Matchday ${live.md} so far</h2>
-    <div class="notice">Not final yet, and not added to the season totals. Matchday ${live.md} gets scored on
-      <strong>${when}</strong>, when goalscorer points get added. Tap a score to see that player's full pick.</div>
+    <p class="muted">Tap a score to see that player's full pick. Goalscorer points get added when the gameweek is scored.</p>
     <div class="table-wrap"><table class="league live">
       <thead><tr><th class="num">#</th><th>Player</th><th class="num">So far</th>${head}</tr></thead>
       <tbody>${rows}</tbody>
@@ -108,7 +107,16 @@ function seasonSection(lb, me) {
   document.getElementById("updated").textContent = `Updated ${fmtDate(Date.parse(lb.updated))}`;
   const me = getAccount()?.name?.toLowerCase();
   const data = live.length ? await loadData() : null;
-  board.innerHTML = live.map((l) => liveSection(data, l, me)).join("") + seasonSection(lb, me);
+  // Big banner at the top while a gameweek is in progress: these aren't final scores.
+  const banner = live.map((l) => {
+    const when = l.release
+      ? fmtDate(Date.parse(l.release), { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit" })
+      : "TBC";
+    return `<div class="notice not-final"><strong>The final results for matchday ${l.md} are not in yet.</strong>
+      Below is how everyone is doing so far, from the games that have finished. Final scores come in on
+      <strong>${when}</strong>, and only then are they added to the season totals.</div>`;
+  }).join("");
+  board.innerHTML = banner + live.map((l) => liveSection(data, l, me)).join("") + seasonSection(lb, me);
 
   // Tapping a game cell swaps the short pick for the full one (and back).
   board.querySelectorAll("td.game").forEach((td) => {

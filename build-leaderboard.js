@@ -20,7 +20,10 @@ const HEADERS = {
 async function api(path, opts = {}) {
   const res = await fetch(`${URL}/rest/v1/${path}`, { ...opts, headers: { ...HEADERS, ...opts.headers } });
   if (!res.ok) throw new Error(`Supabase ${res.status} on ${path}: ${await res.text()}`);
-  return res.status === 204 || res.status === 201 ? null : res.json();
+  // Writes can come back with an empty body (even with status 200), so only parse
+  // the response when there's something in it.
+  const text = await res.text();
+  return text ? JSON.parse(text) : null;
 }
 
 // Supabase returns at most 1000 rows per request, so page through.
