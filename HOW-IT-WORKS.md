@@ -49,6 +49,8 @@ Grading then compares two snapshots (section 5). If a player had 3 goals after m
 
 **Debugging:** if goalscorer picks show "n/a" on the results page, a snapshot is missing. Open `scorer-history.json` and check that both matchday N and N−1 are there. The usual cause is the workflow not running between the last game of one round and the first game of the next.
 
+**Guard against bad API data:** football-data.org sometimes glitches and sends games that were already played back as "not started" with no score. `keepFinishedResults()` compares the new data with the `matches.json` we already have. If a game has already kicked off, has the same kick-off time, and its status went backwards (finished → in play → not started), we keep our old copy. The workflow log shows an "API sent … keeping our … copy" warning when this happens. Real postponements come through as `POSTPONED` or with a new kick-off time, so they still update.
+
 ## 4. `data.yml`: the original workflow, extended
 
 The changes from the original:
