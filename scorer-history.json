@@ -923,7 +923,7 @@
   },
   "before": {
     "560693": {
-      "takenAt": "2026-12-19T19:28:53.765Z",
+      "takenAt": "2026-12-19T19:49:00.598Z",
       "goals": {
         "4158": {
           "goals": 2,
@@ -1033,7 +1033,7 @@
       }
     },
     "560694": {
-      "takenAt": "2026-12-19T19:28:53.765Z",
+      "takenAt": "2026-12-19T19:49:00.598Z",
       "goals": {
         "3316": {
           "goals": 1,
@@ -1108,7 +1108,7 @@
       }
     },
     "560697": {
-      "takenAt": "2026-12-19T19:28:53.765Z",
+      "takenAt": "2026-12-19T19:49:00.598Z",
       "goals": {
         "641": {
           "goals": 5,
@@ -1193,7 +1193,7 @@
       }
     },
     "560699": {
-      "takenAt": "2026-12-19T19:28:53.765Z",
+      "takenAt": "2026-12-19T19:49:00.598Z",
       "goals": {
         "171": {
           "goals": 5,
@@ -1286,108 +1286,25 @@
           "name": "Patrick Dorgu"
         }
       }
-    },
+    }
+  },
+  "games": {
     "560700": {
-      "takenAt": "2026-12-19T17:16:34.248Z",
-      "goals": {
+      "takenAt": "2026-12-19T19:49:00.598Z",
+      "complete": true,
+      "scorers": {
         "3992": {
-          "goals": 3,
+          "goals": 1,
           "team": 73,
           "name": "James Maddison"
         },
-        "6486": {
-          "goals": 7,
-          "team": 64,
-          "name": "Alexander Isak"
-        },
         "7459": {
-          "goals": 1,
+          "goals": 2,
           "team": 64,
           "name": "Cody Gakpo"
-        },
-        "7878": {
-          "goals": 2,
-          "team": 73,
-          "name": "Dominic Solanke"
-        },
-        "7994": {
-          "goals": 1,
-          "team": 73,
-          "name": "Ben Davies"
-        },
-        "16347": {
-          "goals": 3,
-          "team": 64,
-          "name": "Dominik Szoboszlai"
-        },
-        "19334": {
-          "goals": 3,
-          "team": 64,
-          "name": "Florian Wirtz"
-        },
-        "45681": {
-          "goals": 1,
-          "team": 64,
-          "name": "Alexis Mac Allister"
-        },
-        "66896": {
-          "goals": 1,
-          "team": 73,
-          "name": "Omar Marmoush"
-        },
-        "77399": {
-          "goals": 1,
-          "team": 73,
-          "name": "Mohammed Kudus"
-        },
-        "98566": {
-          "goals": 2,
-          "team": 73,
-          "name": "Jan Paul van Hecke"
-        },
-        "119265": {
-          "goals": 1,
-          "team": 73,
-          "name": "Conor Gallagher"
-        },
-        "171977": {
-          "goals": 1,
-          "team": 73,
-          "name": "Mathys Tel"
-        },
-        "172762": {
-          "goals": 1,
-          "team": 64,
-          "name": "Bradley Barcola"
-        },
-        "177040": {
-          "goals": 1,
-          "team": 73,
-          "name": "Archie Gray"
-        },
-        "193622": {
-          "goals": 1,
-          "team": 73,
-          "name": "Lucas Bergvall"
-        },
-        "272687": {
-          "goals": 1,
-          "team": 73,
-          "name": "Luca Williams-Barnett"
-        },
-        "273423": {
-          "goals": 3,
-          "team": 64,
-          "name": "Víctor Muñoz"
-        },
-        "273453": {
-          "goals": 1,
-          "team": 64,
-          "name": "Rio Ngumoha"
         }
       }
     }
   },
-  "games": {},
   "lastGoalCount": 417
 }

@@ -6,7 +6,7 @@
     "count": 380,
     "first": "2026-08-21",
     "last": "2027-05-30",
-    "played": 154
+    "played": 155
   },
   "competition": {
     "id": 2021,
@@ -10203,11 +10203,11 @@
       },
       "id": 560700,
       "utcDate": "2026-12-19T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-19T19:27:48Z",
+      "lastUpdated": "2026-12-19T19:29:56Z",
       "homeTeam": {
         "id": 64,
         "name": "Liverpool FC",
@@ -10244,8 +10244,7 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ],
-      "checkedAt": "2026-12-19T19:28:49.406Z"
+      ]
     },
     {
       "area": {
@@ -23523,5 +23522,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-19T19:28:49.409Z"
+  "fetchedAt": "2026-12-19T19:48:56.696Z"
 }
