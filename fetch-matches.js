@@ -1,7 +1,7 @@
 const fs = require("fs"); 
 
 const BASE = "https://api.football-data.org/v4/competitions/PL";
-const HEADERS = { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN };
+const HEADERS = { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN }; 
 
 // Statuses that mean a match is "done" for this matchday (played, or not happening).
 const DONE = ["FINISHED", "AWARDED", "POSTPONED", "CANCELLED"];
