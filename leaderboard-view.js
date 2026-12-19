@@ -5,13 +5,33 @@
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
-// Rank with ties sharing a place (1, 2, 2, 4).
+// leaderboard.json has ranks already; older files don't, so work them out then
+// (ties share a place: 1, 2, 2, 4).
 function ranked(players) {
   let rank = 0, prev = null;
   return players.map((p, i) => {
+    if (p.rank != null) return p;
     if (p.total !== prev) { rank = i + 1; prev = p.total; }
     return { ...p, rank };
   });
+}
+
+// Only the top 10 are listed. If you're signed in and not in the top 10, your own
+// place goes underneath, after a gap.
+function yourRow(ranks, me, shown, emptyCells) {
+  if (!me || !ranks || !ranks[me] || shown.some((p) => p.name.toLowerCase() === me)) return "";
+  const [rank, total] = ranks[me];
+  return `<tr class="gap"><td colspan="${3 + emptyCells}">…</td></tr>
+    <tr class="me">
+      <td class="num rank">${rank.toLocaleString()}</td>
+      <td>You</td>
+      <td class="num total">${total}</td>
+      ${"<td></td>".repeat(emptyCells)}
+    </tr>`;
+}
+
+function countLine(n, shown) {
+  return n > shown ? `Top ${shown} of ${n.toLocaleString()} players.` : `${n} player${n === 1 ? "" : "s"}.`;
 }
 
 function pickText(data, m, pick) {
@@ -55,10 +75,10 @@ function liveSection(data, live, me) {
       <td class="num total">${p.total}</td>
       ${cells}
     </tr>`;
-  }).join("");
+  }).join("") + yourRow(live.ranks, me, live.players, games.length);
   return `
     <h2>Matchday ${live.md} so far</h2>
-    <p class="muted">Tap a score to see that player's full pick. Goalscorer points get added when the gameweek is scored.</p>
+    <p class="muted">${countLine(live.count ?? live.players.length, live.players.length)} Tap a score to see that player's full pick. Goalscorer points get added when the gameweek is scored.</p>
     <div class="table-wrap"><table class="league live">
       <thead><tr><th class="num">#</th><th>Player</th><th class="num">So far</th>${head}</tr></thead>
       <tbody>${rows}</tbody>
@@ -79,10 +99,10 @@ function seasonSection(lb, me) {
       <td class="num total">${p.total}</td>
       ${cells}
     </tr>`;
-  }).join("");
+  }).join("") + yourRow(lb.ranks, me, lb.players, mds.length);
   return `
     <h2>Season</h2>
-    <p>${lb.players.length} players. Last scored: matchday ${latest} (out of ${lb.maxByMatchday[latest]}).</p>
+    <p>${countLine(lb.count ?? lb.players.length, lb.players.length)} Last scored: matchday ${latest} (out of ${lb.maxByMatchday[latest]}).</p>
     <div class="table-wrap"><table class="league">
       <thead><tr><th class="num">#</th><th>Player</th><th class="num">Total</th>${mds.map((md) => `<th class="num">MD${md}</th>`).join("")}</tr></thead>
       <tbody>${rows}</tbody>
