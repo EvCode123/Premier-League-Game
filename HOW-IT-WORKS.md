@@ -53,6 +53,11 @@ Grading then compares two snapshots (section 5). If a player had 3 goals after m
 
 **"Updated … ago" on live games:** each game being played gets a `checkedAt` time when we save it. A game the guard kept keeps its older time, so the label stays honest. On the Make picks, Results and Table pages, live games show "Playing now · Updated 12 min ago". `updatedAgo()` in `app.js` writes that label, and a timer refreshes it every 30 seconds. Older `matches.json` files only have `fetchedAt`, the time of the whole update, so the pages fall back to that.
 
+**Goalscorers game by game (`perGameScorers()`):** the free plan doesn't say who scored in each game, so we compare the top scorers table before and after each game:
+- **Before:** in the 48 hours before kick-off, every update saves the two teams' players' goal totals in `scorer-history.json` → `before[matchId]`. It only does this once each team's previous game finished at least 3 hours ago, so those goals are already counted in the table.
+- **After:** once the game is finished, any player from those two teams whose total went up scored. We wait until the goals found add up to the final score, because the table can lag a little. After 5 hours we give up waiting, because own goals never add up. The result goes in `games[matchId]`, and `should-update.js` keeps the 15-minute checks running until it's there.
+- **Grading:** `gradeMatchday()` in `scoring.js` uses `games[matchId]` when it exists. If a game has no "before" copy (for example the updates before kick-off were skipped), it falls back to the matchday snapshots, which are ready once the whole round is over.
+
 ## 4. `data.yml`: the original workflow, extended
 
 The changes from the original:
@@ -196,6 +201,6 @@ Setup steps are in [`LEAGUE-SETUP.md`](LEAGUE-SETUP.md).
 
 There's also a leftover in `results.js`: the `LABEL` constant near the top isn't used anywhere, and it's safe to delete.
 
-## Browser caching (`?v=11`)
+## Browser caching (`?v=12`)
 
-Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=11`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=12`). That makes everyone's browser download the new file instead of using the old one.
+Each page loads its scripts and `style.css` with a version tag, for example `scoring.js?v=12`. Browsers keep saved copies of files, so after you change a `.js` or `.css` file, bump that number in all four `.html` files (e.g. to `?v=13`). That makes everyone's browser download the new file instead of using the old one.

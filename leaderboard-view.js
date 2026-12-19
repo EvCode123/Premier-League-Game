@@ -78,7 +78,7 @@ function liveSection(data, live, me) {
   }).join("") + yourRow(live.ranks, me, live.players, games.length);
   return `
     <h2>Matchday ${live.md} so far</h2>
-    <p class="muted">${countLine(live.count ?? live.players.length, live.players.length)} Tap a score to see that player's full pick. Goalscorer points get added when the gameweek is scored.</p>
+    <p class="muted">${countLine(live.count ?? live.players.length, live.players.length)} Tap a score to see that player's full pick. Goalscorer points usually get added within an hour or so of each game ending.</p>
     <div class="table-wrap"><table class="league live">
       <thead><tr><th class="num">#</th><th>Player</th><th class="num">So far</th>${head}</tr></thead>
       <tbody>${rows}</tbody>

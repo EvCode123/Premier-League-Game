@@ -101,7 +101,10 @@
       const p = picks[m.id];
       return p && !(p.savedAt && Date.parse(p.savedAt) >= Date.parse(m.utcDate)) ? p : undefined;
     };
-    const games = list.map((m) => ({ match: m, pick: valid(m), grade: gradeMatch(m, valid(m), scorers) }));
+    // Who scored: from the per-game snapshot if we have one (ready soon after the
+    // game ends), otherwise from the matchday snapshots (ready after the round).
+    const scorersFor = (m) => data.history?.games?.[m.id]?.scorers || scorers;
+    const games = list.map((m) => ({ match: m, pick: valid(m), grade: gradeMatch(m, valid(m), scorersFor(m)) }));
     const allDone = games.every((g) => g.grade.status !== "pending");
     const released = release != null && now >= release && allDone;
     const total = games.reduce((a, g) => a + g.grade.total, 0);

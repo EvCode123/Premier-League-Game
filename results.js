@@ -5,7 +5,7 @@ let DATA;
 let PROVISIONAL = false; // true while showing "so far" points for a gameweek in progress
 
 function pts(v) {
-  if (v == null && PROVISIONAL) return `<span class="pts na" title="Goalscorer points are added when the gameweek is scored">later</span>`;
+  if (v == null && PROVISIONAL) return `<span class="pts na" title="We're still working out who scored. This usually takes up to an hour after the game, or until the gameweek is scored.">later</span>`;
   if (v == null) return `<span class="pts na" title="Scorer data wasn't available this week">n/a</span>`;
   return v ? `<span class="pts hit">+${v}</span>` : `<span class="pts miss">0</span>`;
 }
@@ -36,7 +36,7 @@ function gameRow({ match: m, pick, grade }) {
   const scorerNames = grade.actual.scorers
     ? grade.actual.scorers.map((s) => `${s.name}${s.goals > 1 ? ` (${s.goals})` : ""}`).join(", ") ||
       (ft.home + ft.away ? "own goals only" : "none")
-    : ft.home + ft.away === 0 ? "none" : PROVISIONAL ? "added when the gameweek is scored" : "not available";
+    : ft.home + ft.away === 0 ? "none" : PROVISIONAL ? "still being checked" : "not available";
   return `<tr>
     <td>${teamBadge(m.homeTeam)} <b>${ft.home}–${ft.away}</b> ${teamBadge(m.awayTeam)}<br><small class="muted">HT ${ht.home}–${ht.away} · Goals: ${scorerNames}</small></td>
     <td>${teamLabel(m, p.winner)} ${pts(grade.parts.winner)}</td>
@@ -81,7 +81,7 @@ function render(md) {
         <span>points so far for matchday ${md}, from ${finished} of ${g.games.length} games</span>
       </div>
       <div class="notice">These aren't final yet. Matchday ${md} gets scored on <strong>${when}</strong>${waiting}.
-        That's when goalscorer points get added and it goes on the leaderboard. Scores update at half-time and full-time.</div>
+        That's when it goes on the season leaderboard. Scores update at half-time and full-time, and goalscorer points get added soon after each game ends.</div>
       ${table}`;
     return;
   }

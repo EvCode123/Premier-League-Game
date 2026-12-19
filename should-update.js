@@ -4,6 +4,8 @@
 //   - full-time: a game is 115+ minutes past kick-off and we don't have it as
 //     finished yet (this keeps checking every 15 minutes until the result is in,
 //     for up to 4 hours after kick-off)
+//   - goalscorers: a game has finished but the top scorers table hasn't caught up
+//     yet, so we don't know who scored (keeps checking for up to 5 hours)
 // The every-6-hours runs and the manual Run button skip this check and always update.
 // Prints run=true or run=false into GITHUB_OUTPUT for the later steps.
 const fs = require("fs");
@@ -18,12 +20,22 @@ const now = process.env.NOW ? Date.parse(process.env.NOW) : Date.now(); // NOW i
 const data = JSON.parse(fs.readFileSync("matches.json", "utf8"));
 const lastChecked = data.fetchedAt ? Date.parse(data.fetchedAt) : 0;
 
+// Games whose goalscorers we're still waiting to work out (see fetch-matches.js).
+let history = {};
+try { history = JSON.parse(fs.readFileSync("scorer-history.json", "utf8")); } catch { /* no file yet */ }
+const SCORER_DEADLINE = 5 * 60 * MIN;
+
 const reasons = [];
 for (const m of data.matches || []) {
   const kickoff = Date.parse(m.utcDate);
   const since = now - kickoff;
-  if (since < HALF_TIME || since > GIVE_UP || OVER.includes(m.status)) continue;
   const name = `${m.homeTeam.shortName || m.homeTeam.name} v ${m.awayTeam.shortName || m.awayTeam.name}`;
+  if (["FINISHED", "AWARDED"].includes(m.status) && since <= SCORER_DEADLINE &&
+      history.before?.[m.id] && !history.games?.[m.id]) {
+    reasons.push(`${name}: goalscorers`);
+    continue;
+  }
+  if (since < HALF_TIME || since > GIVE_UP || OVER.includes(m.status)) continue;
   if (since >= FULL_TIME) reasons.push(`${name}: full-time`);
   else if (lastChecked < kickoff + HALF_TIME) reasons.push(`${name}: half-time`);
 }
