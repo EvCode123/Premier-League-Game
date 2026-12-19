@@ -2,6 +2,8 @@
 // 1. Sends kick-off times to Supabase (the database uses them to lock picks).
 // 2. Downloads everyone's picks, grades every matchday whose grading time has
 //    passed (same rules as the website, from scoring.js), and writes leaderboard.json.
+// 3. For a gameweek in progress, also writes everyone's points so far ("live"),
+//    which the leaderboard page shows separately from the final scores.
 const fs = require("fs");
 const S = require("./scoring.js");
 
@@ -73,14 +75,39 @@ async function main() {
     .sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
 
   const shownMds = mds.filter((md) => table.some((p) => md in p.byMatchday));
+
+  // Gameweeks that have started but aren't scored yet: everyone's points so far
+  // from the finished games, plus what they picked for those games (picks are
+  // locked once a game kicks off, so it's fine to show them).
+  const live = Object.keys(data.byMatchday).map(Number).sort((a, b) => a - b).map((md) => {
+    const blank = S.gradeMatchday(data, md, {}, now);
+    const finished = blank.games.filter((x) => x.grade.status === "graded").map((x) => x.match.id);
+    if (blank.released || !finished.length) return null;
+    const rows = players.map((pl) => {
+      const g = S.gradeMatchday(data, md, picksByPlayer[pl.id] || {}, now);
+      if (!g.picked) return null;
+      const games = {};
+      for (const x of g.games) {
+        if (x.grade.status !== "graded") continue;
+        const p = x.pick;
+        games[x.match.id] = {
+          points: x.grade.total,
+          pick: p ? { winner: p.winner, home: p.home, away: p.away, halftime: p.halftime, scorer: p.scorer } : null,
+        };
+      }
+      return { name: pl.name, total: g.total, games };
+    }).filter(Boolean).sort((a, b) => b.total - a.total || a.name.localeCompare(b.name));
+    return { md, release: blank.release ? new Date(blank.release).toISOString() : null, finished, players: rows };
+  }).filter((x) => x && x.players.length);
   fs.writeFileSync("leaderboard.json", JSON.stringify(
     {
       updated: new Date(now).toISOString(),
       matchdays: shownMds,
       maxByMatchday: Object.fromEntries(shownMds.map((md) => [md, maxByMatchday[md]])),
       players: table,
+      live,
     }, null, 2));
-  console.log(`Leaderboard: ${table.length} players, ${shownMds.length} graded matchdays`);
+  console.log(`Leaderboard: ${table.length} players, ${shownMds.length} graded matchdays, ${live.length} in progress`);
 }
 
 main().catch((err) => {
