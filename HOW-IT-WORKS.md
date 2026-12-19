@@ -51,6 +51,14 @@ Grading then compares two snapshots (section 5). If a player had 3 goals after m
 
 **Guard against bad API data:** football-data.org sometimes glitches and sends games that were already played back as "not started" with no score. `keepFinishedResults()` compares the new data with the `matches.json` we already have. If a game has already kicked off, has the same kick-off time, and its status went backwards (finished → in play → not started), we keep our old copy. The workflow log shows an "API sent … keeping our … copy" warning when this happens. Real postponements come through as `POSTPONED` or with a new kick-off time, so they still update.
 
+It also counts a game as an old copy when the API's own `lastUpdated` time for that game is earlier than the one we already have. When the `/matches` reply is an old copy, `main()` waits 20 seconds and asks again, up to 3 tries, and sends a `Cache-Control: no-cache` header. If every try is old:
+- **Matches:** it keeps our copies of the affected games.
+- **Goalscorers:** it skips the goalscorer snapshots for that run.
+
+Two more checks catch old copies:
+- **Scorers table:** goal totals only ever go up, so a table with fewer goals than last time (`lastGoalCount`) is treated as old.
+- **League table:** one with fewer games played than ours is ignored.
+
 **"Updated … ago" on live games:** each game being played gets a `checkedAt` time when we save it. A game the guard kept keeps its older time, so the label stays honest. On the Make picks, Results and Table pages, live games show "Playing now · Updated 12 min ago". `updatedAgo()` in `app.js` writes that label, and a timer refreshes it every 30 seconds. Older `matches.json` files only have `fetchedAt`, the time of the whole update, so the pages fall back to that.
 
 **Goalscorers game by game (`perGameScorers()`):** the free plan doesn't say who scored in each game, so we compare the top scorers table before and after each game:
