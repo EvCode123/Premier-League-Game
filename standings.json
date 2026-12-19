@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:16:30.645Z",
+  "updated": "2026-12-19T19:28:49.524Z",
   "table": [
     {
       "position": 1,
@@ -38,6 +38,23 @@
     {
       "position": 3,
       "team": {
+        "id": 64,
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "playedGames": 16,
+      "won": 8,
+      "draw": 5,
+      "lost": 3,
+      "goalsFor": 23,
+      "goalsAgainst": 16,
+      "goalDifference": 7,
+      "points": 29
+    },
+    {
+      "position": 4,
+      "team": {
         "id": 397,
         "shortName": "Brighton Hove",
         "tla": "BHA",
@@ -53,7 +70,7 @@
       "points": 27
     },
     {
-      "position": 4,
+      "position": 5,
       "team": {
         "id": 341,
         "shortName": "Leeds United",
@@ -68,23 +85,6 @@
       "goalsAgainst": 12,
       "goalDifference": 10,
       "points": 27
-    },
-    {
-      "position": 5,
-      "team": {
-        "id": 64,
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "playedGames": 15,
-      "won": 7,
-      "draw": 5,
-      "lost": 3,
-      "goalsFor": 21,
-      "goalsAgainst": 15,
-      "goalDifference": 6,
-      "points": 26
     },
     {
       "position": 6,
@@ -196,13 +196,13 @@
         "tla": "TOT",
         "crest": "https://crests.football-data.org/73.png"
       },
-      "playedGames": 15,
+      "playedGames": 16,
       "won": 5,
       "draw": 5,
-      "lost": 5,
-      "goalsFor": 16,
-      "goalsAgainst": 15,
-      "goalDifference": 1,
+      "lost": 6,
+      "goalsFor": 17,
+      "goalsAgainst": 17,
+      "goalDifference": 0,
       "points": 20
     },
     {
