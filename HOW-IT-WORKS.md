@@ -117,7 +117,7 @@ Each page loads `scoring.js`, then `app.js`, then its own script.
 
 It opens on the latest matchday that has a finished game and is still in progress or that you picked for, or else the upcoming one. A finished matchday with no picks on this device says so, and suggests joining the league to load picks made on another device. Otherwise there are three states:
 - **Nothing played yet:** "gets scored on …".
-- **Gameweek in progress:** your **points so far** from the finished games, with a note that they aren't final. Unplayed games show their kick-off time. Goalscorer picks show "later", because the scorer snapshot can only be taken once the whole round is over. (A "No goalscorer" pick on a 0–0 is the exception and scores straight away.) Nothing goes on the leaderboard yet.
+- **Gameweek in progress:** your **points so far** from the finished games, with a note that they aren't final. Unplayed games show their kick-off time. Goalscorer picks show "later", because the scorer snapshot can only be taken once the whole round is over. (A "No goalscorer" pick on a 0–0 is the exception and scores straight away.) These don't count towards the season totals yet, but the leaderboard shows everyone's points so far in a separate table.
 - **Scored:** the final total, with goalscorer points included.
 
 The line at the top adds up only the scored matchdays.
@@ -132,7 +132,11 @@ The real Premier League table, plus every result from the last two gameweeks.
 
 ### `leaderboard-view.js`: Leaderboard
 
-This page just displays `leaderboard.json`. Ties share a rank, and your own row is highlighted. Player names go through `esc()`, because friends type them, and someone could otherwise type HTML into their name and break the page.
+This page just displays `leaderboard.json`. Ties share a rank, and your own row is highlighted.
+
+It has two parts:
+- **Matchday N so far:** shown while a gameweek is in progress. One column per finished game shows each player's points and short pick. Tapping a cell shows their full pick: result, score, half-time and goalscorer. It loads `matches.json` and `teams.json` to show team and player names. These points don't count towards the season totals.
+- **Season:** final scores only, from matchdays that have been scored. Player names go through `esc()`, because friends type them, and someone could otherwise type HTML into their name and break the page.
 
 ## 7. Supabase: the shared league
 
@@ -156,6 +160,7 @@ Nobody can read anyone else's picks before games, because no function returns th
 2. It uploads every match's kick-off time to the `matches` table. **This is how the database knows when to lock picks**, and why the workflow has to run once before anyone can save.
 3. It downloads all players and picks using the secret service key, which can read everything. Supabase returns at most 1000 rows per request, so `getAll()` pages through.
 4. It grades every released matchday for every player using `scoring.js`, and writes `leaderboard.json`.
+5. For a gameweek in progress that has at least one finished game, it also writes `live`: each player's points so far and their picks for the finished games. Picks are locked at kick-off, so showing them gives nothing away.
 
 Setup steps are in [`LEAGUE-SETUP.md`](LEAGUE-SETUP.md).
 

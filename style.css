@@ -212,3 +212,14 @@ ul.results .team { font-size: 1.05rem; }
 .countdown.soon { color: var(--terracotta); }
 .big-score.provisional { color: var(--text); }
 tr.pending td { color: var(--muted); }
+
+/* Leaderboard: gameweek in progress */
+table.league.live { width: auto; max-width: none; }
+.table-wrap:has(table.league.live) { max-width: 100%; width: fit-content; }
+table.league.live td, table.league.live th { padding-left: 1rem; padding-right: 1rem; }
+table.league th.game { white-space: nowrap; font-size: .85rem; }
+table.league td.game { line-height: 1.2; cursor: pointer; text-align: center; }
+table.league th.game { text-align: center; }
+table.league td.game small { white-space: nowrap; }
+#board h2 { margin-top: 1.5rem; }
+table.league td.game small.full { white-space: pre-line; display: block; text-align: left; min-width: 9rem; }
