@@ -1,7 +1,9 @@
 const fs = require("fs"); 
 
 const BASE = "https://api.football-data.org/v4/competitions/PL";
-const HEADERS = { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN }; 
+// no-cache asks for fresh data: football-data.org sometimes serves an old copy.
+const HEADERS = { "X-Auth-Token": process.env.FOOTBALL_DATA_TOKEN, "Cache-Control": "no-cache" };
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 // Statuses that mean a match is "done" for this matchday (played, or not happening).
 const DONE = ["FINISHED", "AWARDED", "POSTPONED", "CANCELLED"];
@@ -27,7 +29,7 @@ function readJson(file, fallback) {
 // a game went backwards (same kick-off time, already kicked off), keep the copy
 // we already had. A real postponement comes through as POSTPONED or a new
 // kick-off time, so it isn't affected.
-function keepFinishedResults(data) {
+function keepFinishedResults(data, quiet = false) {
   const now = new Date().toISOString();
   let old;
   try { old = JSON.parse(fs.readFileSync("matches.json", "utf8")); } catch { old = { matches: [] }; }
@@ -36,14 +38,18 @@ function keepFinishedResults(data) {
   let kept = 0;
   data.matches = data.matches.map((m) => {
     const prev = before.get(m.id);
+    // Older copy = its status went backwards, or the API's own "last changed"
+    // time for the game is earlier than the one we already have.
+    const older = prev && prev.lastUpdated && m.lastUpdated && Date.parse(m.lastUpdated) < Date.parse(prev.lastUpdated);
     const wentBack = prev && prev.utcDate === m.utcDate && Date.parse(m.utcDate) < Date.now() &&
-      ["SCHEDULED", "TIMED", "IN_PLAY", "PAUSED"].includes(m.status) && rank(m.status) < rank(prev.status);
+      ((["SCHEDULED", "TIMED", "IN_PLAY", "PAUSED"].includes(m.status) && rank(m.status) < rank(prev.status)) || older);
     if (!wentBack) return ["IN_PLAY", "PAUSED"].includes(m.status) ? { ...m, checkedAt: now } : m;
     kept++;
-    console.warn(`API sent ${m.homeTeam.shortName} v ${m.awayTeam.shortName} as ${m.status}; keeping our ${prev.status} copy.`);
+    if (!quiet) console.warn(`API sent ${m.homeTeam.shortName} v ${m.awayTeam.shortName} as ${m.status}; keeping our ${prev.status} copy.`);
     return { ...prev, checkedAt: prev.checkedAt || old.fetchedAt }; // as of when we last got it right
   });
-  if (kept) console.warn(`Kept ${kept} game(s) from the last update because the API data went backwards.`);
+  if (kept && !quiet) console.warn(`Kept ${kept} game(s) from the last update because the API data went backwards.`);
+  return kept;
 }
 
 // ---------- Who scored in each game (per-game snapshots) ----------
@@ -119,7 +125,17 @@ function perGameScorers(matches, goals, history) {
 
 async function main() {
   // 1. Fixtures + results (same as before)
-  const data = await get("/matches");
+  // If the API hands us an old copy (games going backwards), wait and ask again,
+  // up to 3 tries. If it's still old, keep our copy of those games (see above),
+  // and don't trust this run's scorers table either.
+  let data, stale = 0;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    data = await get("/matches");
+    stale = keepFinishedResults(JSON.parse(JSON.stringify(data)), true);
+    if (!stale) break;
+    console.warn(`Try ${attempt}: the API sent an old copy of the matches (${stale} game(s) went backwards).`);
+    if (attempt < 3) await sleep(20000);
+  }
   keepFinishedResults(data);
   data.fetchedAt = new Date().toISOString(); // should-update.js uses this to know when we last checked
   fs.writeFileSync("matches.json", JSON.stringify(data, null, 2));
@@ -140,7 +156,14 @@ async function main() {
       goalDifference: r.goalDifference,
       points: r.points,
     }));
-    fs.writeFileSync("standings.json", JSON.stringify({ updated: new Date().toISOString(), table }, null, 2));
+    // Same old-copy problem: the table can't go back to fewer games played.
+    const played = (t) => t.reduce((a, r) => a + (r.playedGames || 0), 0);
+    const oldTable = readJson("standings.json", { table: [] }).table;
+    if (table.length && played(table) >= played(oldTable)) {
+      fs.writeFileSync("standings.json", JSON.stringify({ updated: new Date().toISOString(), table }, null, 2));
+    } else {
+      console.warn("The API sent an old copy of the table - keeping ours.");
+    }
   } catch (err) {
     console.warn("Could not update standings.json:", err.message);
   }
@@ -171,6 +194,16 @@ async function main() {
   }
 
   const history = readJson("scorer-history.json", { snapshots: {} });
+
+  // Goal totals only ever go up. If this copy of the scorers table has fewer goals
+  // than the last one we saw, or the match data was an old copy, it can't be
+  // trusted, so skip the goalscorer step this time.
+  const goalCount = Object.values(goals).reduce((a, p) => a + p.goals, 0);
+  if (stale || goalCount < (history.lastGoalCount || 0)) {
+    console.warn("The API data looks out of date - skipping goalscorer snapshots this time.");
+    return;
+  }
+  history.lastGoalCount = goalCount;
   const byMatchday = {};
   for (const m of data.matches) (byMatchday[m.matchday] ||= []).push(m);
 
