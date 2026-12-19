@@ -74,7 +74,7 @@ function resultRow(m) {
     note = `HT ${ht.home}–${ht.away}`;
   } else if (["IN_PLAY", "PAUSED"].includes(m.status)) {
     middle = `<b class="ft">${ft.home ?? 0}–${ft.away ?? 0}</b>`;
-    note = "Playing now";
+    note = `Playing now${updatedAgo(m, "<br>")}`;
   } else if (["POSTPONED", "CANCELLED", "SUSPENDED"].includes(m.status)) {
     middle = `<span class="tag">${m.status.toLowerCase()}</span>`;
   } else {
@@ -98,6 +98,7 @@ function gameweekBlock(md, list) {
     loadJson("standings.json", { table: [] }),
   ]);
   const matches = matchesData.matches;
+  for (const m of matches) m.checkedAt ||= matchesData.fetchedAt; // for "Updated … ago"
   if (!matches.length) {
     document.getElementById("standings").textContent = "Couldn't load the match data.";
     return;

@@ -35,6 +35,7 @@ function matchCard(m, pick) {
       <span class="vs">${locked && m.score.fullTime.home != null ? `${m.score.fullTime.home}–${m.score.fullTime.away}` : "v"}</span>
       ${teamBadge(m.awayTeam)}
     </header>
+    ${isLive(m) ? `<p class="live-note">Playing now${updatedAgo(m, " · ")}</p>` : ""}
     <p class="kickoff">${fmtDate(Date.parse(m.utcDate))}${locked
       ? ` <span class="tag">Locked</span>`
       : ` · <span class="countdown" data-kickoff="${Date.parse(m.utcDate)}"></span>`}</p>

@@ -31,6 +31,9 @@ async function loadData() {
   const byMatchday = groupByMatchday(matches.matches);
   const teamsById = {};
   for (const t of teams.teams || []) teamsById[t.id] = t;
+  // Games being played remember when we last got their data (checkedAt); older
+  // files only have the time of the whole update (fetchedAt).
+  for (const m of matches.matches) m.checkedAt ||= matches.fetchedAt;
   return { matches: matches.matches, byMatchday, teamsById, history };
 }
 
@@ -48,6 +51,25 @@ function savePick(matchId, pick) {
 const isLocked = (m) => nowMs() >= Date.parse(m.utcDate) || !["SCHEDULED", "TIMED"].includes(m.status);
 
 // "2d 4h", "4h 12m", "12m 30s"
+// "Updated 12 min ago" for a game being played, from when we last got its data.
+// Ticks along by itself (see the setInterval below).
+const isLive = (m) => ["IN_PLAY", "PAUSED"].includes(m.status);
+function updatedAgo(m, before = "") {
+  if (!m.checkedAt) return "";
+  return `${before}<span class="ago" data-at="${Date.parse(m.checkedAt)}">${agoText(Date.parse(m.checkedAt))}</span>`;
+}
+function agoText(at) {
+  const mins = Math.floor((nowMs() - at) / 60000);
+  if (mins < 1) return "Updated just now";
+  if (mins < 60) return `Updated ${mins} min ago`;
+  const hrs = Math.floor(mins / 60);
+  if (hrs < 24) return `Updated ${hrs} hr${hrs > 1 ? "s" : ""} ago`;
+  return `Updated ${fmtDate(at)}`;
+}
+setInterval(() => {
+  document.querySelectorAll(".ago").forEach((el) => { el.textContent = agoText(+el.dataset.at); });
+}, 30000);
+
 function timeLeft(ms) {
   const s = Math.max(0, Math.floor(ms / 1000));
   const d = Math.floor(s / 86400), h = Math.floor((s % 86400) / 3600), m = Math.floor((s % 3600) / 60);

@@ -21,10 +21,11 @@ function gameRow({ match: m, pick, grade }) {
     return `<tr><td>${teamBadge(m.homeTeam)} v ${teamBadge(m.awayTeam)}</td><td colspan="5" class="muted">${m.status.toLowerCase()}, doesn't count</td></tr>`;
   }
   if (grade.status === "pending") {
-    const live = ["IN_PLAY", "PAUSED"].includes(m.status);
-    const when = live ? "Playing now" : `Kick-off ${fmtDate(Date.parse(m.utcDate))}`;
+    const live = isLive(m);
+    const mid = live ? `<b>${ft.home ?? 0}–${ft.away ?? 0}</b>` : `<span class="muted">v</span>`;
+    const when = live ? `Playing now${updatedAgo(m, " · ")}` : `Kick-off ${fmtDate(Date.parse(m.utcDate))}`;
     return `<tr class="pending">
-      <td>${teamBadge(m.homeTeam)} <span class="muted">v</span> ${teamBadge(m.awayTeam)}<br><small class="muted">${when}</small></td>
+      <td>${teamBadge(m.homeTeam)} ${mid} ${teamBadge(m.awayTeam)}<br><small class="muted">${when}</small></td>
       <td>${teamLabel(m, p.winner)}</td>
       <td>${p.home != null ? `${p.home}–${p.away}` : "—"}</td>
       <td>${teamLabel(m, p.halftime)}</td>
@@ -80,7 +81,7 @@ function render(md) {
         <span>points so far for matchday ${md}, from ${finished} of ${g.games.length} games</span>
       </div>
       <div class="notice">These aren't final yet. Matchday ${md} gets scored on <strong>${when}</strong>${waiting}.
-        That's when goalscorer points get added and it goes on the leaderboard. Results update every few hours.</div>
+        That's when goalscorer points get added and it goes on the leaderboard. Scores update at half-time and full-time.</div>
       ${table}`;
     return;
   }

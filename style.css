@@ -225,3 +225,5 @@ table.league td.game small { white-space: nowrap; }
 table.league td.game small.full { white-space: pre-line; display: block; text-align: left; min-width: 9rem; }
 .notice.not-final { border-left: 4px solid var(--terracotta); }
 table.league tr.gap td { text-align: center; color: var(--muted); padding: .2rem; }
+.live-note { margin: .2rem 0 0; text-align: center; font-size: .85rem; color: var(--terracotta); font-weight: 600; }
+.live-note .ago { color: var(--muted); font-weight: 400; }
