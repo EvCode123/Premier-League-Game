@@ -923,7 +923,7 @@
   },
   "before": {
     "560693": {
-      "takenAt": "2026-12-20T00:55:01.136Z",
+      "takenAt": "2026-12-20T10:06:24.222Z",
       "goals": {
         "4158": {
           "goals": 2,
@@ -1033,7 +1033,7 @@
       }
     },
     "560694": {
-      "takenAt": "2026-12-20T00:55:01.136Z",
+      "takenAt": "2026-12-20T10:06:24.222Z",
       "goals": {
         "3316": {
           "goals": 1,
@@ -1108,7 +1108,7 @@
       }
     },
     "560697": {
-      "takenAt": "2026-12-20T00:55:01.136Z",
+      "takenAt": "2026-12-20T10:06:24.222Z",
       "goals": {
         "641": {
           "goals": 5,
@@ -1193,7 +1193,7 @@
       }
     },
     "560699": {
-      "takenAt": "2026-12-20T00:55:01.136Z",
+      "takenAt": "2026-12-20T10:06:24.222Z",
       "goals": {
         "171": {
           "goals": 5,
@@ -1288,7 +1288,7 @@
       }
     },
     "560701": {
-      "takenAt": "2026-12-20T00:55:01.136Z",
+      "takenAt": "2026-12-20T10:06:24.222Z",
       "goals": {
         "2074": {
           "goals": 3,
@@ -1389,6 +1389,80 @@
     }
   },
   "games": {
+    "560692": {
+      "takenAt": "2026-12-20T10:06:24.222Z",
+      "complete": true,
+      "scorers": {
+        "7839": {
+          "goals": 2,
+          "team": 341,
+          "name": "Dominic Calvert-Lewin"
+        },
+        "7974": {
+          "goals": 1,
+          "team": 341,
+          "name": "Daniel James"
+        }
+      }
+    },
+    "560695": {
+      "takenAt": "2026-12-20T10:06:24.222Z",
+      "complete": true,
+      "scorers": {
+        "8076": {
+          "goals": 2,
+          "team": 67,
+          "name": "Harvey Barnes"
+        },
+        "10653": {
+          "goals": 1,
+          "team": 67,
+          "name": "Joelinton"
+        },
+        "177305": {
+          "goals": 1,
+          "team": 402,
+          "name": "Dango Ouattara"
+        },
+        "213511": {
+          "goals": 1,
+          "team": 67,
+          "name": "Matias Fernandez-Pardo"
+        }
+      }
+    },
+    "560696": {
+      "takenAt": "2026-12-20T10:06:24.222Z",
+      "complete": true,
+      "scorers": {
+        "38101": {
+          "goals": 2,
+          "team": 65,
+          "name": "Erling Haaland"
+        },
+        "211740": {
+          "goals": 1,
+          "team": 322,
+          "name": "Ilyas Ansah"
+        }
+      }
+    },
+    "560698": {
+      "takenAt": "2026-12-20T10:06:24.222Z",
+      "complete": true,
+      "scorers": {
+        "113632": {
+          "goals": 1,
+          "team": 1076,
+          "name": "Tatsuhiro Sakamoto"
+        },
+        "185610": {
+          "goals": 1,
+          "team": 1044,
+          "name": "Antonio Silva"
+        }
+      }
+    },
     "560700": {
       "takenAt": "2026-12-19T19:49:00.598Z",
       "complete": true,
