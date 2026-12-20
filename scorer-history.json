@@ -922,103 +922,8 @@
     }
   },
   "before": {
-    "560699": {
-      "takenAt": "2026-12-20T15:41:20.433Z",
-      "goals": {
-        "171": {
-          "goals": 5,
-          "team": 57,
-          "name": "Kai Havertz"
-        },
-        "1684": {
-          "goals": 3,
-          "team": 57,
-          "name": "Bruno Guimarães"
-        },
-        "3257": {
-          "goals": 5,
-          "team": 66,
-          "name": "Bruno Fernandes"
-        },
-        "3658": {
-          "goals": 1,
-          "team": 66,
-          "name": "Youri Tielemans"
-        },
-        "4032": {
-          "goals": 2,
-          "team": 57,
-          "name": "Eberechi Eze"
-        },
-        "6317": {
-          "goals": 1,
-          "team": 57,
-          "name": "Ezri Konsa"
-        },
-        "7427": {
-          "goals": 5,
-          "team": 57,
-          "name": "Martin Ødegaard"
-        },
-        "7898": {
-          "goals": 1,
-          "team": 66,
-          "name": "Luke Shaw"
-        },
-        "8626": {
-          "goals": 5,
-          "team": 66,
-          "name": "Bryan Mbeumo"
-        },
-        "23128": {
-          "goals": 2,
-          "team": 57,
-          "name": "Gabriel Magalhães"
-        },
-        "30842": {
-          "goals": 3,
-          "team": 66,
-          "name": "Matheus Cunha"
-        },
-        "98816": {
-          "goals": 1,
-          "team": 57,
-          "name": "Jurrien Timber"
-        },
-        "99731": {
-          "goals": 1,
-          "team": 66,
-          "name": "Joshua Zirkzee"
-        },
-        "99813": {
-          "goals": 3,
-          "team": 57,
-          "name": "Bukayo Saka"
-        },
-        "124244": {
-          "goals": 1,
-          "team": 66,
-          "name": "Benjamin Šeško"
-        },
-        "133512": {
-          "goals": 1,
-          "team": 57,
-          "name": "Riccardo Calafiori"
-        },
-        "167720": {
-          "goals": 2,
-          "team": 57,
-          "name": "Noni Madueke"
-        },
-        "211559": {
-          "goals": 1,
-          "team": 66,
-          "name": "Patrick Dorgu"
-        }
-      }
-    },
     "560701": {
-      "takenAt": "2026-12-20T17:54:25.091Z",
+      "takenAt": "2026-12-20T20:01:12.086Z",
       "goals": {
         "2074": {
           "goals": 3,
@@ -1253,6 +1158,32 @@
           "goals": 1,
           "team": 1044,
           "name": "Antonio Silva"
+        }
+      }
+    },
+    "560699": {
+      "takenAt": "2026-12-20T20:01:12.086Z",
+      "complete": true,
+      "scorers": {
+        "171": {
+          "goals": 1,
+          "team": 57,
+          "name": "Kai Havertz"
+        },
+        "3257": {
+          "goals": 2,
+          "team": 66,
+          "name": "Bruno Fernandes"
+        },
+        "125674": {
+          "goals": 1,
+          "team": 57,
+          "name": "Piero Hincapié"
+        },
+        "144434": {
+          "goals": 1,
+          "team": 57,
+          "name": "Christos Tzolis"
         }
       }
     },
