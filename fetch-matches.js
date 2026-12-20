@@ -59,8 +59,9 @@ function keepFinishedResults(data, quiet = false) {
 //   "after":  the totals once the game has finished
 // Any player from those two teams whose total went up scored in that game.
 // The result goes in history.games[matchId] and the website grades with it
-// straight away. If there's no "before" for a game, the website falls back
-// to the matchday snapshots.
+// straight away. If a game has no "before" of its own, the previous matchday's
+// snapshot is used instead (if neither team has played since); failing that,
+// the website falls back to the matchday snapshots.
 const HOUR = 3600e3;
 const BEFORE_WINDOW = 48 * HOUR;  // start saving "before" 48 hours ahead
 const TABLE_CATCH_UP = 3 * HOUR;  // give the scorers table 3 hours to count a team's last game
@@ -70,6 +71,22 @@ function teamGoals(goals, teamIds) {
   const out = {};
   for (const [id, p] of Object.entries(goals)) if (teamIds.includes(p.team)) out[id] = p;
   return out;
+}
+
+// Backup "before" for a game that missed its own: the snapshot saved at the end
+// of the previous matchday, as long as neither team has played any other game
+// since that snapshot was taken (otherwise those goals would get mixed in).
+function beforeFromSnapshot(m, matches, history, now) {
+  const snap = history.snapshots?.[m.matchday - 1];
+  if (!snap) return null;
+  const taken = Date.parse(snap.takenAt), ko = Date.parse(m.utcDate);
+  if (taken >= ko) return null;
+  const teamIds = [m.homeTeam.id, m.awayTeam.id];
+  const otherGame = matches.some((x) => x.id !== m.id &&
+    (teamIds.includes(x.homeTeam.id) || teamIds.includes(x.awayTeam.id)) &&
+    Date.parse(x.utcDate) > taken && Date.parse(x.utcDate) <= now &&
+    !["SCHEDULED", "TIMED", "POSTPONED", "CANCELLED"].includes(x.status));
+  return otherGame ? null : { takenAt: snap.takenAt, goals: teamGoals(snap.goals, teamIds) };
 }
 
 function perGameScorers(matches, goals, history) {
@@ -100,8 +117,9 @@ function perGameScorers(matches, goals, history) {
     // After the game: work out who scored. Wait until the goals found add up to
     // the score (the table can lag a little), or give up waiting after a few
     // hours (own goals don't count for anyone, so those games never add up).
-    const before = history.before[id];
-    if (!before || !["FINISHED", "AWARDED"].includes(m.status)) continue;
+    if (!["FINISHED", "AWARDED"].includes(m.status)) continue;
+    const before = history.before[id] || beforeFromSnapshot(m, matches, history, now);
+    if (!before) continue;
     const scorers = {};
     let found = 0;
     for (const [pid, p] of Object.entries(teamGoals(goals, teams(m)))) {
