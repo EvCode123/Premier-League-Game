@@ -10269,11 +10269,11 @@
       },
       "id": 560693,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:00Z",
+      "lastUpdated": "2026-12-20T15:40:36Z",
       "homeTeam": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -10289,21 +10289,29 @@
         "crest": "https://crests.football-data.org/349.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 58025,
+          "name": "Adam Herczeg",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:41:16.016Z"
     },
     {
       "area": {
@@ -10328,11 +10336,11 @@
       },
       "id": 560694,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T01:32:00Z",
+      "lastUpdated": "2026-12-20T15:40:36Z",
       "homeTeam": {
         "id": 351,
         "name": "Nottingham Forest FC",
@@ -10348,21 +10356,29 @@
         "crest": "https://crests.football-data.org/62.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 213813,
+          "name": "Sam Barrott",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:41:16.016Z"
     },
     {
       "area": {
@@ -10387,11 +10403,11 @@
       },
       "id": 560697,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T00:20:30Z",
+      "lastUpdated": "2026-12-20T15:40:36Z",
       "homeTeam": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -10407,21 +10423,29 @@
         "crest": "https://crests.football-data.org/354.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11423,
+          "name": "Andy Madley",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
+      "checkedAt": "2026-12-20T15:41:16.016Z"
     },
     {
       "area": {
@@ -10480,7 +10504,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 23568,
+          "name": "Jarred Gillett",
+          "type": "REFEREE",
+          "nationality": "Australia"
+        }
+      ]
     },
     {
       "area": {
@@ -23522,5 +23553,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-20T10:06:18.838Z"
+  "fetchedAt": "2026-12-20T15:41:16.019Z"
 }
