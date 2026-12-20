@@ -64,6 +64,7 @@ Two more checks catch old copies:
 **Goalscorers game by game (`perGameScorers()`):** the free plan doesn't say who scored in each game, so we compare the top scorers table before and after each game:
 - **Before:** in the 48 hours before kick-off, every update saves the two teams' players' goal totals in `scorer-history.json` → `before[matchId]`. It only does this once each team's previous game finished at least 3 hours ago, so those goals are already counted in the table.
 - **After:** once the game is finished, any player from those two teams whose total went up scored. We wait until the goals found add up to the final score, because the table can lag a little. After 5 hours we give up waiting, because own goals never add up. The result goes in `games[matchId]`, and `should-update.js` keeps the 15-minute checks running until it's there.
+- **Backup "before":** if a game has no "before" copy of its own, `beforeFromSnapshot()` uses the previous matchday's snapshot instead, as long as neither team has played any other game since it was taken.
 - **Grading:** `gradeMatchday()` in `scoring.js` uses `games[matchId]` when it exists. If a game has no "before" copy (for example the updates before kick-off were skipped), it falls back to the matchday snapshots, which are ready once the whole round is over.
 
 ## 4. `data.yml`: the original workflow, extended
