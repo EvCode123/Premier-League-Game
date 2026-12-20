@@ -923,7 +923,7 @@
   },
   "before": {
     "560693": {
-      "takenAt": "2026-12-19T19:49:00.598Z",
+      "takenAt": "2026-12-20T00:55:01.136Z",
       "goals": {
         "4158": {
           "goals": 2,
@@ -1033,7 +1033,7 @@
       }
     },
     "560694": {
-      "takenAt": "2026-12-19T19:49:00.598Z",
+      "takenAt": "2026-12-20T00:55:01.136Z",
       "goals": {
         "3316": {
           "goals": 1,
@@ -1108,7 +1108,7 @@
       }
     },
     "560697": {
-      "takenAt": "2026-12-19T19:49:00.598Z",
+      "takenAt": "2026-12-20T00:55:01.136Z",
       "goals": {
         "641": {
           "goals": 5,
@@ -1193,7 +1193,7 @@
       }
     },
     "560699": {
-      "takenAt": "2026-12-19T19:49:00.598Z",
+      "takenAt": "2026-12-20T00:55:01.136Z",
       "goals": {
         "171": {
           "goals": 5,
@@ -1284,6 +1284,106 @@
           "goals": 1,
           "team": 66,
           "name": "Patrick Dorgu"
+        }
+      }
+    },
+    "560701": {
+      "takenAt": "2026-12-20T00:55:01.136Z",
+      "goals": {
+        "2074": {
+          "goals": 3,
+          "team": 61,
+          "name": "Pedro Neto"
+        },
+        "3181": {
+          "goals": 1,
+          "team": 58,
+          "name": "Leon Goretzka"
+        },
+        "3320": {
+          "goals": 2,
+          "team": 61,
+          "name": "Jordan Henderson"
+        },
+        "31941": {
+          "goals": 1,
+          "team": 58,
+          "name": "Emiliano Buendía"
+        },
+        "34646": {
+          "goals": 2,
+          "team": 58,
+          "name": "John McGinn"
+        },
+        "82140": {
+          "goals": 6,
+          "team": 61,
+          "name": "Morgan Rogers"
+        },
+        "103125": {
+          "goals": 5,
+          "team": 61,
+          "name": "João Pedro"
+        },
+        "121103": {
+          "goals": 1,
+          "team": 61,
+          "name": "Moisés Caicedo"
+        },
+        "138034": {
+          "goals": 2,
+          "team": 58,
+          "name": "João Gomes"
+        },
+        "144892": {
+          "goals": 4,
+          "team": 61,
+          "name": "Cole Palmer"
+        },
+        "150599": {
+          "goals": 4,
+          "team": 61,
+          "name": "Emanuel Emegha"
+        },
+        "152515": {
+          "goals": 9,
+          "team": 58,
+          "name": "Nicolas Jackson"
+        },
+        "170440": {
+          "goals": 2,
+          "team": 61,
+          "name": "Levi Colwill"
+        },
+        "172738": {
+          "goals": 1,
+          "team": 61,
+          "name": "Romeo Lavia"
+        },
+        "212309": {
+          "goals": 3,
+          "team": 58,
+          "name": "Johan Manzambi"
+        },
+        "244778": {
+          "goals": 2,
+          "team": 61,
+          "name": "Estevao"
+        },
+        "260718": {
+          "goals": 6,
+          "team": 58,
+          "name": "Alysson"
+        },
+        "265040": {
+          "goals": 1,
+          "team": 58,
+          "name": "Ibrahim M'Baye"
+        },
+        "280446": {
+          "goals": 2,
+          "team": 58,
+          "name": "Brian Madjo"
         }
       }
     }
