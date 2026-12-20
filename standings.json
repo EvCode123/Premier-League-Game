@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T15:41:16.195Z",
+  "updated": "2026-12-20T17:54:20.218Z",
   "table": [
     {
       "position": 1,
@@ -9,14 +9,14 @@
         "tla": "ARS",
         "crest": "https://crests.football-data.org/57.png"
       },
-      "playedGames": 15,
-      "won": 10,
+      "playedGames": 16,
+      "won": 11,
       "draw": 4,
       "lost": 1,
-      "goalsFor": 25,
-      "goalsAgainst": 12,
-      "goalDifference": 13,
-      "points": 34
+      "goalsFor": 28,
+      "goalsAgainst": 14,
+      "goalDifference": 14,
+      "points": 37
     },
     {
       "position": 2,
@@ -47,9 +47,9 @@
       "won": 9,
       "draw": 3,
       "lost": 4,
-      "goalsFor": 31,
+      "goalsFor": 32,
       "goalsAgainst": 11,
-      "goalDifference": 20,
+      "goalDifference": 21,
       "points": 30
     },
     {
@@ -259,18 +259,18 @@
     {
       "position": 16,
       "team": {
-        "id": 354,
-        "shortName": "Crystal Palace",
-        "tla": "CRY",
-        "crest": "https://crests.football-data.org/354.png"
+        "id": 71,
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://crests.football-data.org/71.png"
       },
       "playedGames": 16,
-      "won": 4,
-      "draw": 2,
-      "lost": 10,
-      "goalsFor": 22,
-      "goalsAgainst": 37,
-      "goalDifference": -15,
+      "won": 3,
+      "draw": 5,
+      "lost": 8,
+      "goalsFor": 14,
+      "goalsAgainst": 25,
+      "goalDifference": -11,
       "points": 14
     },
     {
@@ -293,19 +293,19 @@
     {
       "position": 18,
       "team": {
-        "id": 71,
-        "shortName": "Sunderland",
-        "tla": "SUN",
-        "crest": "https://crests.football-data.org/71.png"
+        "id": 354,
+        "shortName": "Crystal Palace",
+        "tla": "CRY",
+        "crest": "https://crests.football-data.org/354.png"
       },
       "playedGames": 16,
       "won": 3,
-      "draw": 4,
-      "lost": 9,
-      "goalsFor": 13,
-      "goalsAgainst": 25,
-      "goalDifference": -12,
-      "points": 13
+      "draw": 3,
+      "lost": 10,
+      "goalsFor": 22,
+      "goalsAgainst": 38,
+      "goalDifference": -16,
+      "points": 12
     },
     {
       "position": 19,
@@ -320,8 +320,8 @@
       "draw": 3,
       "lost": 10,
       "goalsFor": 18,
-      "goalsAgainst": 34,
-      "goalDifference": -16,
+      "goalsAgainst": 35,
+      "goalDifference": -17,
       "points": 12
     },
     {
@@ -332,13 +332,13 @@
         "tla": "MUN",
         "crest": "https://crests.football-data.org/66.png"
       },
-      "playedGames": 15,
+      "playedGames": 16,
       "won": 2,
       "draw": 5,
-      "lost": 8,
-      "goalsFor": 19,
-      "goalsAgainst": 32,
-      "goalDifference": -13,
+      "lost": 9,
+      "goalsFor": 21,
+      "goalsAgainst": 35,
+      "goalDifference": -14,
       "points": 11
     }
   ]

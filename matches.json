@@ -6,7 +6,7 @@
     "count": 380,
     "first": "2026-08-21",
     "last": "2027-05-30",
-    "played": 155
+    "played": 158
   },
   "competition": {
     "id": 2021,
@@ -10269,11 +10269,11 @@
       },
       "id": 560693,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T15:40:36Z",
+      "lastUpdated": "2026-12-20T15:59:48Z",
       "homeTeam": {
         "id": 397,
         "name": "Brighton & Hove Albion FC",
@@ -10292,7 +10292,7 @@
         "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 3,
+          "home": 4,
           "away": 0
         },
         "halfTime": {
@@ -10310,8 +10310,7 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ],
-      "checkedAt": "2026-12-20T15:41:16.016Z"
+      ]
     },
     {
       "area": {
@@ -10336,11 +10335,11 @@
       },
       "id": 560694,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T15:40:36Z",
+      "lastUpdated": "2026-12-20T16:05:08Z",
       "homeTeam": {
         "id": 351,
         "name": "Nottingham Forest FC",
@@ -10360,7 +10359,7 @@
         "duration": "REGULAR",
         "fullTime": {
           "home": 2,
-          "away": 0
+          "away": 1
         },
         "halfTime": {
           "home": 1,
@@ -10377,8 +10376,7 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ],
-      "checkedAt": "2026-12-20T15:41:16.016Z"
+      ]
     },
     {
       "area": {
@@ -10403,11 +10401,11 @@
       },
       "id": 560697,
       "utcDate": "2026-12-20T14:00:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T15:40:36Z",
+      "lastUpdated": "2026-12-20T16:03:00Z",
       "homeTeam": {
         "id": 71,
         "name": "Sunderland AFC",
@@ -10423,10 +10421,10 @@
         "crest": "https://crests.football-data.org/354.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 1,
+          "home": 2,
           "away": 2
         },
         "halfTime": {
@@ -10444,8 +10442,7 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ],
-      "checkedAt": "2026-12-20T15:41:16.016Z"
+      ]
     },
     {
       "area": {
@@ -10470,11 +10467,11 @@
       },
       "id": 560699,
       "utcDate": "2026-12-20T16:30:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-20T00:20:30Z",
+      "lastUpdated": "2026-12-20T17:53:24Z",
       "homeTeam": {
         "id": 57,
         "name": "Arsenal FC",
@@ -10490,15 +10487,15 @@
         "crest": "https://crests.football-data.org/66.png"
       },
       "score": {
-        "winner": null,
+        "winner": "HOME_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 3,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 2,
+          "away": 1
         }
       },
       "odds": {
@@ -10511,7 +10508,8 @@
           "type": "REFEREE",
           "nationality": "Australia"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-20T17:54:20.044Z"
     },
     {
       "area": {
@@ -23553,5 +23551,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-20T15:41:16.019Z"
+  "fetchedAt": "2026-12-20T17:54:20.049Z"
 }
