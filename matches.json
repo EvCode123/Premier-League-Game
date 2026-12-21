@@ -6,7 +6,7 @@
     "count": 380,
     "first": "2026-08-21",
     "last": "2027-05-30",
-    "played": 159
+    "played": 160
   },
   "competition": {
     "id": 2021,
@@ -10533,11 +10533,11 @@
       },
       "id": 560701,
       "utcDate": "2026-12-21T20:00:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 16,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-21T00:20:28Z",
+      "lastUpdated": "2026-12-21T22:04:04Z",
       "homeTeam": {
         "id": 61,
         "name": "Chelsea FC",
@@ -10553,21 +10553,28 @@
         "crest": "https://crests.football-data.org/58.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 2
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11327,
+          "name": "John Brooks",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -23550,5 +23557,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-21T11:45:55.627Z"
+  "fetchedAt": "2026-12-21T22:55:59.446Z"
 }

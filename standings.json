@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T11:45:55.791Z",
+  "updated": "2026-12-21T22:55:59.638Z",
   "table": [
     {
       "position": 1,
@@ -106,6 +106,23 @@
     {
       "position": 7,
       "team": {
+        "id": 58,
+        "shortName": "Aston Villa",
+        "tla": "AVL",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "playedGames": 16,
+      "won": 6,
+      "draw": 7,
+      "lost": 3,
+      "goalsFor": 29,
+      "goalsAgainst": 23,
+      "goalDifference": 6,
+      "points": 25
+    },
+    {
+      "position": 8,
+      "team": {
         "id": 67,
         "shortName": "Newcastle",
         "tla": "NEW",
@@ -121,7 +138,7 @@
       "points": 25
     },
     {
-      "position": 8,
+      "position": 9,
       "team": {
         "id": 322,
         "shortName": "Hull City",
@@ -138,24 +155,24 @@
       "points": 24
     },
     {
-      "position": 9,
+      "position": 10,
       "team": {
         "id": 61,
         "shortName": "Chelsea",
         "tla": "CHE",
         "crest": "https://crests.football-data.org/61.png"
       },
-      "playedGames": 15,
+      "playedGames": 16,
       "won": 7,
       "draw": 2,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 30,
-      "goalsAgainst": 27,
-      "goalDifference": 3,
+      "goalsAgainst": 29,
+      "goalDifference": 1,
       "points": 23
     },
     {
-      "position": 10,
+      "position": 11,
       "team": {
         "id": 1044,
         "shortName": "Bournemouth",
@@ -170,23 +187,6 @@
       "goalsAgainst": 22,
       "goalDifference": 0,
       "points": 23
-    },
-    {
-      "position": 11,
-      "team": {
-        "id": 58,
-        "shortName": "Aston Villa",
-        "tla": "AVL",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "playedGames": 15,
-      "won": 5,
-      "draw": 7,
-      "lost": 3,
-      "goalsFor": 27,
-      "goalsAgainst": 23,
-      "goalDifference": 4,
-      "points": 22
     },
     {
       "position": 12,
