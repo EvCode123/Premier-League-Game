@@ -1898,7 +1898,7 @@
   },
   "before": {
     "560702": {
-      "takenAt": "2026-12-25T11:29:37.065Z",
+      "takenAt": "2026-12-25T21:18:44.710Z",
       "goals": {
         "3181": {
           "goals": 1,
@@ -1987,8 +1987,208 @@
         }
       }
     },
+    "560703": {
+      "takenAt": "2026-12-25T21:18:44.710Z",
+      "goals": {
+        "3257": {
+          "goals": 7,
+          "team": 66,
+          "name": "Bruno Fernandes"
+        },
+        "3658": {
+          "goals": 1,
+          "team": 66,
+          "name": "Youri Tielemans"
+        },
+        "4091": {
+          "goals": 3,
+          "team": 351,
+          "name": "Morgan Gibbs-White"
+        },
+        "5435": {
+          "goals": 1,
+          "team": 351,
+          "name": "Ryan Yates"
+        },
+        "7898": {
+          "goals": 1,
+          "team": 66,
+          "name": "Luke Shaw"
+        },
+        "8626": {
+          "goals": 5,
+          "team": 66,
+          "name": "Bryan Mbeumo"
+        },
+        "30842": {
+          "goals": 3,
+          "team": 66,
+          "name": "Matheus Cunha"
+        },
+        "77641": {
+          "goals": 4,
+          "team": 351,
+          "name": "Dan Ndoye"
+        },
+        "99731": {
+          "goals": 1,
+          "team": 66,
+          "name": "Joshua Zirkzee"
+        },
+        "124244": {
+          "goals": 1,
+          "team": 66,
+          "name": "Benjamin Šeško"
+        },
+        "133765": {
+          "goals": 1,
+          "team": 351,
+          "name": "Neco Williams"
+        },
+        "151095": {
+          "goals": 5,
+          "team": 351,
+          "name": "Liam Delap"
+        },
+        "179782": {
+          "goals": 1,
+          "team": 351,
+          "name": "Jair Paula"
+        },
+        "211559": {
+          "goals": 1,
+          "team": 66,
+          "name": "Patrick Dorgu"
+        },
+        "256339": {
+          "goals": 2,
+          "team": 351,
+          "name": "Igor Jesus"
+        }
+      }
+    },
+    "560704": {
+      "takenAt": "2026-12-25T21:18:44.710Z",
+      "goals": {
+        "171": {
+          "goals": 6,
+          "team": 57,
+          "name": "Kai Havertz"
+        },
+        "641": {
+          "goals": 5,
+          "team": 354,
+          "name": "Jean-Philippe Mateta"
+        },
+        "1684": {
+          "goals": 3,
+          "team": 57,
+          "name": "Bruno Guimarães"
+        },
+        "3737": {
+          "goals": 1,
+          "team": 354,
+          "name": "Jefferson Lerma"
+        },
+        "4032": {
+          "goals": 2,
+          "team": 57,
+          "name": "Eberechi Eze"
+        },
+        "6317": {
+          "goals": 1,
+          "team": 57,
+          "name": "Ezri Konsa"
+        },
+        "6716": {
+          "goals": 1,
+          "team": 354,
+          "name": "Daichi Kamada"
+        },
+        "7427": {
+          "goals": 5,
+          "team": 57,
+          "name": "Martin Ødegaard"
+        },
+        "7800": {
+          "goals": 1,
+          "team": 354,
+          "name": "Eddie Nketiah"
+        },
+        "8065": {
+          "goals": 1,
+          "team": 354,
+          "name": "Ben Chilwell"
+        },
+        "23128": {
+          "goals": 2,
+          "team": 57,
+          "name": "Gabriel Magalhães"
+        },
+        "98816": {
+          "goals": 1,
+          "team": 57,
+          "name": "Jurrien Timber"
+        },
+        "99813": {
+          "goals": 3,
+          "team": 57,
+          "name": "Bukayo Saka"
+        },
+        "125674": {
+          "goals": 1,
+          "team": 57,
+          "name": "Piero Hincapié"
+        },
+        "133512": {
+          "goals": 1,
+          "team": 57,
+          "name": "Riccardo Calafiori"
+        },
+        "137068": {
+          "goals": 2,
+          "team": 354,
+          "name": "Tyrick Mitchell"
+        },
+        "144434": {
+          "goals": 1,
+          "team": 57,
+          "name": "Christos Tzolis"
+        },
+        "152505": {
+          "goals": 3,
+          "team": 354,
+          "name": "Yeremi Pino"
+        },
+        "167720": {
+          "goals": 2,
+          "team": 57,
+          "name": "Noni Madueke"
+        },
+        "179319": {
+          "goals": 2,
+          "team": 354,
+          "name": "Darío Osorio"
+        },
+        "191396": {
+          "goals": 1,
+          "team": 354,
+          "name": "Adam Wharton"
+        },
+        "213269": {
+          "goals": 3,
+          "team": 354,
+          "name": "Jørgen Strand Larsen"
+        },
+        "213425": {
+          "goals": 1,
+          "team": 354,
+          "name": "Anan Khalaili"
+        }
+      }
+    },
     "560705": {
-      "takenAt": "2026-12-25T11:29:37.065Z",
+      "takenAt": "2026-12-25T21:18:44.710Z",
       "goals": {
         "3316": {
           "goals": 1,
@@ -2072,8 +2272,108 @@
         }
       }
     },
+    "560706": {
+      "takenAt": "2026-12-25T21:18:44.710Z",
+      "goals": {
+        "2074": {
+          "goals": 3,
+          "team": 61,
+          "name": "Pedro Neto"
+        },
+        "3320": {
+          "goals": 2,
+          "team": 61,
+          "name": "Jordan Henderson"
+        },
+        "6308": {
+          "goals": 1,
+          "team": 1076,
+          "name": "Jay Dasilva"
+        },
+        "6389": {
+          "goals": 2,
+          "team": 1076,
+          "name": "Brandon Thomas-Asante"
+        },
+        "9218": {
+          "goals": 2,
+          "team": 1076,
+          "name": "Taiwo Awoniyi"
+        },
+        "80175": {
+          "goals": 1,
+          "team": 1076,
+          "name": "Yann Gboho"
+        },
+        "82140": {
+          "goals": 6,
+          "team": 61,
+          "name": "Morgan Rogers"
+        },
+        "103125": {
+          "goals": 5,
+          "team": 61,
+          "name": "João Pedro"
+        },
+        "113632": {
+          "goals": 3,
+          "team": 1076,
+          "name": "Tatsuhiro Sakamoto"
+        },
+        "114123": {
+          "goals": 4,
+          "team": 1076,
+          "name": "Jack Rudoni"
+        },
+        "121103": {
+          "goals": 1,
+          "team": 61,
+          "name": "Moisés Caicedo"
+        },
+        "144892": {
+          "goals": 4,
+          "team": 61,
+          "name": "Cole Palmer"
+        },
+        "146122": {
+          "goals": 1,
+          "team": 1076,
+          "name": "Ellis Simms"
+        },
+        "150599": {
+          "goals": 4,
+          "team": 61,
+          "name": "Emanuel Emegha"
+        },
+        "170440": {
+          "goals": 2,
+          "team": 61,
+          "name": "Levi Colwill"
+        },
+        "172738": {
+          "goals": 1,
+          "team": 61,
+          "name": "Romeo Lavia"
+        },
+        "213712": {
+          "goals": 1,
+          "team": 1076,
+          "name": "Sidiki Cherif"
+        },
+        "244778": {
+          "goals": 2,
+          "team": 61,
+          "name": "Estevao"
+        },
+        "286320": {
+          "goals": 1,
+          "team": 1076,
+          "name": "Stephen Mfuni"
+        }
+      }
+    },
     "560707": {
-      "takenAt": "2026-12-25T11:29:37.065Z",
+      "takenAt": "2026-12-25T21:18:44.710Z",
       "goals": {
         "612": {
           "goals": 1,
@@ -2193,7 +2493,7 @@
       }
     },
     "560708": {
-      "takenAt": "2026-12-25T11:29:37.065Z",
+      "takenAt": "2026-12-25T21:18:44.710Z",
       "goals": {
         "3392": {
           "goals": 1,
@@ -2303,7 +2603,7 @@
       }
     },
     "560709": {
-      "takenAt": "2026-12-25T11:29:37.065Z",
+      "takenAt": "2026-12-25T21:18:44.710Z",
       "goals": {
         "3992": {
           "goals": 4,
@@ -2403,7 +2703,7 @@
       }
     },
     "560710": {
-      "takenAt": "2026-12-25T11:29:37.065Z",
+      "takenAt": "2026-12-25T21:18:44.710Z",
       "goals": {
         "4309": {
           "goals": 1,
@@ -2508,7 +2808,7 @@
       }
     },
     "560711": {
-      "takenAt": "2026-12-25T11:29:37.065Z",
+      "takenAt": "2026-12-25T21:18:44.710Z",
       "goals": {
         "4158": {
           "goals": 2,
