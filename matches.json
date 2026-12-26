@@ -6,7 +6,7 @@
     "count": 380,
     "first": "2026-08-21",
     "last": "2027-05-30",
-    "played": 165
+    "played": 166
   },
   "competition": {
     "id": 2021,
@@ -10929,11 +10929,11 @@
       },
       "id": 560710,
       "utcDate": "2026-12-26T17:30:00Z",
-      "status": "IN_PLAY",
+      "status": "FINISHED",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T19:25:08Z",
+      "lastUpdated": "2026-12-26T19:30:28Z",
       "homeTeam": {
         "id": 322,
         "name": "Hull City AFC",
@@ -10970,8 +10970,7 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ],
-      "checkedAt": "2026-12-26T19:26:00.912Z"
+      ]
     },
     {
       "area": {
@@ -10996,11 +10995,11 @@
       },
       "id": 560707,
       "utcDate": "2026-12-26T20:00:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-26T00:20:28Z",
+      "lastUpdated": "2026-12-26T20:06:44Z",
       "homeTeam": {
         "id": 67,
         "name": "Newcastle United FC",
@@ -11016,11 +11015,11 @@
         "crest": "https://crests.football-data.org/65.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
           "home": null,
@@ -11037,7 +11036,8 @@
           "type": "REFEREE",
           "nationality": "England"
         }
-      ]
+      ],
+      "checkedAt": "2026-12-26T20:07:02.309Z"
     },
     {
       "area": {
@@ -23607,5 +23607,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-26T19:26:00.916Z"
+  "fetchedAt": "2026-12-26T20:07:02.313Z"
 }

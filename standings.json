@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:26:01.055Z",
+  "updated": "2026-12-26T20:07:02.458Z",
   "table": [
     {
       "position": 1,
@@ -43,14 +43,14 @@
         "tla": "MCI",
         "crest": "https://crests.football-data.org/65.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 9,
-      "draw": 4,
+      "draw": 5,
       "lost": 3,
       "goalsFor": 32,
       "goalsAgainst": 21,
       "goalDifference": 11,
-      "points": 31
+      "points": 32
     },
     {
       "position": 4,
@@ -123,6 +123,23 @@
     {
       "position": 8,
       "team": {
+        "id": 67,
+        "shortName": "Newcastle",
+        "tla": "NEW",
+        "crest": "https://crests.football-data.org/67.png"
+      },
+      "playedGames": 17,
+      "won": 7,
+      "draw": 5,
+      "lost": 5,
+      "goalsFor": 25,
+      "goalsAgainst": 21,
+      "goalDifference": 4,
+      "points": 26
+    },
+    {
+      "position": 9,
+      "team": {
         "id": 322,
         "shortName": "Hull City",
         "tla": "HUL",
@@ -135,23 +152,6 @@
       "goalsFor": 23,
       "goalsAgainst": 17,
       "goalDifference": 6,
-      "points": 25
-    },
-    {
-      "position": 9,
-      "team": {
-        "id": 67,
-        "shortName": "Newcastle",
-        "tla": "NEW",
-        "crest": "https://crests.football-data.org/67.png"
-      },
-      "playedGames": 16,
-      "won": 7,
-      "draw": 4,
-      "lost": 5,
-      "goalsFor": 25,
-      "goalsAgainst": 21,
-      "goalDifference": 4,
       "points": 25
     },
     {

@@ -1898,7 +1898,7 @@
   },
   "before": {
     "560703": {
-      "takenAt": "2026-12-26T19:26:07.302Z",
+      "takenAt": "2026-12-26T20:07:04.102Z",
       "goals": {
         "3257": {
           "goals": 7,
@@ -1978,7 +1978,7 @@
       }
     },
     "560704": {
-      "takenAt": "2026-12-26T19:26:07.302Z",
+      "takenAt": "2026-12-26T20:07:04.102Z",
       "goals": {
         "171": {
           "goals": 6,
@@ -2098,7 +2098,7 @@
       }
     },
     "560706": {
-      "takenAt": "2026-12-26T19:26:07.302Z",
+      "takenAt": "2026-12-26T20:07:04.102Z",
       "goals": {
         "2074": {
           "goals": 3,
@@ -2314,111 +2314,6 @@
           "goals": 1,
           "team": 67,
           "name": "Bazoumana Touré"
-        }
-      }
-    },
-    "560710": {
-      "takenAt": "2026-12-26T15:07:41.421Z",
-      "goals": {
-        "4309": {
-          "goals": 1,
-          "team": 322,
-          "name": "Regan Slater"
-        },
-        "4359": {
-          "goals": 7,
-          "team": 322,
-          "name": "Oliver McBurnie"
-        },
-        "6451": {
-          "goals": 1,
-          "team": 322,
-          "name": "Semi Ajayi"
-        },
-        "6486": {
-          "goals": 7,
-          "team": 64,
-          "name": "Alexander Isak"
-        },
-        "7459": {
-          "goals": 3,
-          "team": 64,
-          "name": "Cody Gakpo"
-        },
-        "16347": {
-          "goals": 3,
-          "team": 64,
-          "name": "Dominik Szoboszlai"
-        },
-        "19334": {
-          "goals": 3,
-          "team": 64,
-          "name": "Florian Wirtz"
-        },
-        "26444": {
-          "goals": 1,
-          "team": 322,
-          "name": "Sorba Thomas"
-        },
-        "45681": {
-          "goals": 1,
-          "team": 64,
-          "name": "Alexis Mac Allister"
-        },
-        "80761": {
-          "goals": 1,
-          "team": 322,
-          "name": "Joe Gelhardt"
-        },
-        "110807": {
-          "goals": 1,
-          "team": 322,
-          "name": "Liam Millar"
-        },
-        "169326": {
-          "goals": 1,
-          "team": 322,
-          "name": "Tim Iroegbunam"
-        },
-        "172762": {
-          "goals": 1,
-          "team": 64,
-          "name": "Bradley Barcola"
-        },
-        "179603": {
-          "goals": 1,
-          "team": 322,
-          "name": "Lucas Gourna-Douath"
-        },
-        "190558": {
-          "goals": 1,
-          "team": 322,
-          "name": "Nobel Mendy"
-        },
-        "211740": {
-          "goals": 1,
-          "team": 322,
-          "name": "Ilyas Ansah"
-        },
-        "213072": {
-          "goals": 4,
-          "team": 322,
-          "name": "Mohamed Belloumi"
-        },
-        "213270": {
-          "goals": 1,
-          "team": 322,
-          "name": "Mohamed Cho"
-        },
-        "273423": {
-          "goals": 3,
-          "team": 64,
-          "name": "Víctor Muñoz"
-        },
-        "273453": {
-          "goals": 1,
-          "team": 64,
-          "name": "Rio Ngumoha"
         }
       }
     }
@@ -2670,6 +2565,22 @@
           "goals": 1,
           "team": 73,
           "name": "James Maddison"
+        }
+      }
+    },
+    "560710": {
+      "takenAt": "2026-12-26T20:07:04.102Z",
+      "complete": true,
+      "scorers": {
+        "4425": {
+          "goals": 1,
+          "team": 322,
+          "name": "John Egan"
+        },
+        "45681": {
+          "goals": 1,
+          "team": 64,
+          "name": "Alexis Mac Allister"
         }
       }
     },
