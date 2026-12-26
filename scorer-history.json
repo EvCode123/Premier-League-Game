@@ -1898,7 +1898,7 @@
   },
   "before": {
     "560703": {
-      "takenAt": "2026-12-26T20:07:04.102Z",
+      "takenAt": "2026-12-26T22:58:03.419Z",
       "goals": {
         "3257": {
           "goals": 7,
@@ -1978,7 +1978,7 @@
       }
     },
     "560704": {
-      "takenAt": "2026-12-26T20:07:04.102Z",
+      "takenAt": "2026-12-26T22:58:03.419Z",
       "goals": {
         "171": {
           "goals": 6,
@@ -2098,7 +2098,7 @@
       }
     },
     "560706": {
-      "takenAt": "2026-12-26T20:07:04.102Z",
+      "takenAt": "2026-12-26T22:58:03.419Z",
       "goals": {
         "2074": {
           "goals": 3,
@@ -2194,126 +2194,6 @@
           "goals": 1,
           "team": 1076,
           "name": "Stephen Mfuni"
-        }
-      }
-    },
-    "560707": {
-      "takenAt": "2026-12-26T19:26:07.302Z",
-      "goals": {
-        "612": {
-          "goals": 1,
-          "team": 67,
-          "name": "Yoane Wissa"
-        },
-        "4417": {
-          "goals": 2,
-          "team": 65,
-          "name": "Antoine Semenyo"
-        },
-        "7798": {
-          "goals": 2,
-          "team": 67,
-          "name": "Joe Willock"
-        },
-        "7888": {
-          "goals": 1,
-          "team": 65,
-          "name": "Phil Foden"
-        },
-        "7934": {
-          "goals": 1,
-          "team": 67,
-          "name": "Jacob Murphy"
-        },
-        "8076": {
-          "goals": 8,
-          "team": 67,
-          "name": "Harvey Barnes"
-        },
-        "10653": {
-          "goals": 1,
-          "team": 67,
-          "name": "Joelinton"
-        },
-        "38101": {
-          "goals": 15,
-          "team": 65,
-          "name": "Erling Haaland"
-        },
-        "81082": {
-          "goals": 1,
-          "team": 67,
-          "name": "Sven Botman"
-        },
-        "94091": {
-          "goals": 1,
-          "team": 65,
-          "name": "Iliman Ndiaye"
-        },
-        "99775": {
-          "goals": 1,
-          "team": 65,
-          "name": "Jeremy Doku"
-        },
-        "102603": {
-          "goals": 3,
-          "team": 65,
-          "name": "Enzo Fernández"
-        },
-        "107330": {
-          "goals": 1,
-          "team": 65,
-          "name": "Elliot Anderson"
-        },
-        "111437": {
-          "goals": 1,
-          "team": 67,
-          "name": "Jacob Ramsey"
-        },
-        "118489": {
-          "goals": 1,
-          "team": 65,
-          "name": "Marc Guéhi"
-        },
-        "122266": {
-          "goals": 1,
-          "team": 65,
-          "name": "Joško Gvardiol"
-        },
-        "133242": {
-          "goals": 5,
-          "team": 65,
-          "name": "Rayan Cherki"
-        },
-        "142732": {
-          "goals": 1,
-          "team": 67,
-          "name": "Malick Thiaw"
-        },
-        "166376": {
-          "goals": 2,
-          "team": 67,
-          "name": "Anthony Elanga"
-        },
-        "169324": {
-          "goals": 1,
-          "team": 67,
-          "name": "William Osula"
-        },
-        "191140": {
-          "goals": 1,
-          "team": 67,
-          "name": "Lewis Hall"
-        },
-        "213511": {
-          "goals": 3,
-          "team": 67,
-          "name": "Matias Fernandez-Pardo"
-        },
-        "249312": {
-          "goals": 1,
-          "team": 67,
-          "name": "Bazoumana Touré"
         }
       }
     }
@@ -2536,6 +2416,27 @@
         }
       }
     },
+    "560707": {
+      "takenAt": "2026-12-26T22:58:03.419Z",
+      "complete": true,
+      "scorers": {
+        "7934": {
+          "goals": 1,
+          "team": 67,
+          "name": "Jacob Murphy"
+        },
+        "38101": {
+          "goals": 1,
+          "team": 65,
+          "name": "Erling Haaland"
+        },
+        "99775": {
+          "goals": 1,
+          "team": 65,
+          "name": "Jeremy Doku"
+        }
+      }
+    },
     "560708": {
       "takenAt": "2026-12-26T19:26:07.302Z",
       "complete": true,
@@ -2590,5 +2491,5 @@
       "scorers": {}
     }
   },
-  "lastGoalCount": 445
+  "lastGoalCount": 448
 }
