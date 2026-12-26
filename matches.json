@@ -10633,7 +10633,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11446,
+          "name": "Robert Jones",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -23557,5 +23564,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-26T02:18:49.856Z"
+  "fetchedAt": "2026-12-26T10:56:59.053Z"
 }
