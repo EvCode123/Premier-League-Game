@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:29:36.479Z",
+  "updated": "2026-12-27T19:29:43.674Z",
   "table": [
     {
       "position": 1,
@@ -9,14 +9,14 @@
         "tla": "ARS",
         "crest": "https://crests.football-data.org/57.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 11,
-      "draw": 4,
+      "draw": 5,
       "lost": 1,
       "goalsFor": 28,
       "goalsAgainst": 14,
       "goalDifference": 14,
-      "points": 37
+      "points": 38
     },
     {
       "position": 2,
@@ -213,13 +213,13 @@
         "tla": "NOT",
         "crest": "https://crests.football-data.org/351.png"
       },
-      "playedGames": 16,
+      "playedGames": 17,
       "won": 4,
       "draw": 6,
-      "lost": 6,
+      "lost": 7,
       "goalsFor": 17,
-      "goalsAgainst": 21,
-      "goalDifference": -4,
+      "goalsAgainst": 23,
+      "goalDifference": -6,
       "points": 18
     },
     {
@@ -276,6 +276,23 @@
     {
       "position": 17,
       "team": {
+        "id": 66,
+        "shortName": "Man United",
+        "tla": "MUN",
+        "crest": "https://crests.football-data.org/66.png"
+      },
+      "playedGames": 17,
+      "won": 3,
+      "draw": 5,
+      "lost": 9,
+      "goalsFor": 23,
+      "goalsAgainst": 35,
+      "goalDifference": -12,
+      "points": 14
+    },
+    {
+      "position": 18,
+      "team": {
         "id": 63,
         "shortName": "Fulham",
         "tla": "FUL",
@@ -291,7 +308,24 @@
       "points": 13
     },
     {
-      "position": 18,
+      "position": 19,
+      "team": {
+        "id": 354,
+        "shortName": "Crystal Palace",
+        "tla": "CRY",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "playedGames": 17,
+      "won": 3,
+      "draw": 4,
+      "lost": 10,
+      "goalsFor": 22,
+      "goalsAgainst": 38,
+      "goalDifference": -16,
+      "points": 13
+    },
+    {
+      "position": 20,
       "team": {
         "id": 349,
         "shortName": "Ipswich Town",
@@ -306,40 +340,6 @@
       "goalsAgainst": 35,
       "goalDifference": -17,
       "points": 13
-    },
-    {
-      "position": 19,
-      "team": {
-        "id": 354,
-        "shortName": "Crystal Palace",
-        "tla": "CRY",
-        "crest": "https://crests.football-data.org/354.png"
-      },
-      "playedGames": 16,
-      "won": 3,
-      "draw": 3,
-      "lost": 10,
-      "goalsFor": 22,
-      "goalsAgainst": 38,
-      "goalDifference": -16,
-      "points": 12
-    },
-    {
-      "position": 20,
-      "team": {
-        "id": 66,
-        "shortName": "Man United",
-        "tla": "MUN",
-        "crest": "https://crests.football-data.org/66.png"
-      },
-      "playedGames": 16,
-      "won": 2,
-      "draw": 5,
-      "lost": 9,
-      "goalsFor": 21,
-      "goalsAgainst": 35,
-      "goalDifference": -14,
-      "points": 11
     }
   ]
 }

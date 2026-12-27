@@ -1897,86 +1897,6 @@
     }
   },
   "before": {
-    "560703": {
-      "takenAt": "2026-12-27T16:29:40.297Z",
-      "goals": {
-        "3257": {
-          "goals": 7,
-          "team": 66,
-          "name": "Bruno Fernandes"
-        },
-        "3658": {
-          "goals": 1,
-          "team": 66,
-          "name": "Youri Tielemans"
-        },
-        "4091": {
-          "goals": 3,
-          "team": 351,
-          "name": "Morgan Gibbs-White"
-        },
-        "5435": {
-          "goals": 1,
-          "team": 351,
-          "name": "Ryan Yates"
-        },
-        "7898": {
-          "goals": 1,
-          "team": 66,
-          "name": "Luke Shaw"
-        },
-        "8626": {
-          "goals": 5,
-          "team": 66,
-          "name": "Bryan Mbeumo"
-        },
-        "30842": {
-          "goals": 3,
-          "team": 66,
-          "name": "Matheus Cunha"
-        },
-        "77641": {
-          "goals": 4,
-          "team": 351,
-          "name": "Dan Ndoye"
-        },
-        "99731": {
-          "goals": 1,
-          "team": 66,
-          "name": "Joshua Zirkzee"
-        },
-        "124244": {
-          "goals": 1,
-          "team": 66,
-          "name": "Benjamin Šeško"
-        },
-        "133765": {
-          "goals": 1,
-          "team": 351,
-          "name": "Neco Williams"
-        },
-        "151095": {
-          "goals": 5,
-          "team": 351,
-          "name": "Liam Delap"
-        },
-        "179782": {
-          "goals": 1,
-          "team": 351,
-          "name": "Jair Paula"
-        },
-        "211559": {
-          "goals": 1,
-          "team": 66,
-          "name": "Patrick Dorgu"
-        },
-        "256339": {
-          "goals": 2,
-          "team": 351,
-          "name": "Igor Jesus"
-        }
-      }
-    },
     "560704": {
       "takenAt": "2026-12-27T16:29:40.297Z",
       "goals": {
@@ -2094,106 +2014,6 @@
           "goals": 1,
           "team": 354,
           "name": "Anan Khalaili"
-        }
-      }
-    },
-    "560706": {
-      "takenAt": "2026-12-27T11:08:17.894Z",
-      "goals": {
-        "2074": {
-          "goals": 3,
-          "team": 61,
-          "name": "Pedro Neto"
-        },
-        "3320": {
-          "goals": 2,
-          "team": 61,
-          "name": "Jordan Henderson"
-        },
-        "6308": {
-          "goals": 1,
-          "team": 1076,
-          "name": "Jay Dasilva"
-        },
-        "6389": {
-          "goals": 2,
-          "team": 1076,
-          "name": "Brandon Thomas-Asante"
-        },
-        "9218": {
-          "goals": 2,
-          "team": 1076,
-          "name": "Taiwo Awoniyi"
-        },
-        "80175": {
-          "goals": 1,
-          "team": 1076,
-          "name": "Yann Gboho"
-        },
-        "82140": {
-          "goals": 6,
-          "team": 61,
-          "name": "Morgan Rogers"
-        },
-        "103125": {
-          "goals": 5,
-          "team": 61,
-          "name": "João Pedro"
-        },
-        "113632": {
-          "goals": 3,
-          "team": 1076,
-          "name": "Tatsuhiro Sakamoto"
-        },
-        "114123": {
-          "goals": 4,
-          "team": 1076,
-          "name": "Jack Rudoni"
-        },
-        "121103": {
-          "goals": 1,
-          "team": 61,
-          "name": "Moisés Caicedo"
-        },
-        "144892": {
-          "goals": 4,
-          "team": 61,
-          "name": "Cole Palmer"
-        },
-        "146122": {
-          "goals": 1,
-          "team": 1076,
-          "name": "Ellis Simms"
-        },
-        "150599": {
-          "goals": 4,
-          "team": 61,
-          "name": "Emanuel Emegha"
-        },
-        "170440": {
-          "goals": 2,
-          "team": 61,
-          "name": "Levi Colwill"
-        },
-        "172738": {
-          "goals": 1,
-          "team": 61,
-          "name": "Romeo Lavia"
-        },
-        "213712": {
-          "goals": 1,
-          "team": 1076,
-          "name": "Sidiki Cherif"
-        },
-        "244778": {
-          "goals": 2,
-          "team": 61,
-          "name": "Estevao"
-        },
-        "286320": {
-          "goals": 1,
-          "team": 1076,
-          "name": "Stephen Mfuni"
         }
       }
     }
@@ -2400,6 +2220,22 @@
         }
       }
     },
+    "560703": {
+      "takenAt": "2026-12-27T19:29:45.176Z",
+      "complete": true,
+      "scorers": {
+        "3331": {
+          "goals": 1,
+          "team": 66,
+          "name": "Marcus Rashford"
+        },
+        "3658": {
+          "goals": 1,
+          "team": 66,
+          "name": "Youri Tielemans"
+        }
+      }
+    },
     "560705": {
       "takenAt": "2026-12-26T19:26:07.302Z",
       "complete": true,
@@ -2413,6 +2249,22 @@
           "goals": 1,
           "team": 71,
           "name": "Nilson Angulo"
+        }
+      }
+    },
+    "560706": {
+      "takenAt": "2026-12-27T19:29:45.176Z",
+      "complete": true,
+      "scorers": {
+        "6009": {
+          "goals": 1,
+          "team": 1076,
+          "name": "Ephron Mason-Clark"
+        },
+        "103125": {
+          "goals": 3,
+          "team": 61,
+          "name": "João Pedro"
         }
       }
     },
@@ -2491,5 +2343,5 @@
       "scorers": {}
     }
   },
-  "lastGoalCount": 452
+  "lastGoalCount": 454
 }
