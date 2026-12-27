@@ -11197,7 +11197,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T20:38:44Z",
+      "lastUpdated": "2026-12-27T20:56:52Z",
       "homeTeam": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -11213,10 +11213,10 @@
         "crest": "https://crests.football-data.org/57.png"
       },
       "score": {
-        "winner": "AWAY_TEAM",
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": 0,
+          "home": 1,
           "away": 1
         },
         "halfTime": {
@@ -11235,7 +11235,7 @@
           "nationality": "England"
         }
       ],
-      "checkedAt": "2026-12-27T20:38:55.086Z"
+      "checkedAt": "2026-12-27T20:57:31.895Z"
     },
     {
       "area": {
@@ -23628,5 +23628,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-27T20:38:55.091Z"
+  "fetchedAt": "2026-12-27T20:57:31.899Z"
 }
