@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T19:30:42.493Z",
+  "updated": "2026-12-27T20:38:55.278Z",
   "table": [
     {
       "position": 1,
@@ -10,13 +10,13 @@
         "crest": "https://crests.football-data.org/57.png"
       },
       "playedGames": 17,
-      "won": 11,
-      "draw": 5,
+      "won": 12,
+      "draw": 4,
       "lost": 1,
-      "goalsFor": 28,
+      "goalsFor": 29,
       "goalsAgainst": 14,
-      "goalDifference": 14,
-      "points": 38
+      "goalDifference": 15,
+      "points": 40
     },
     {
       "position": 2,
@@ -310,23 +310,6 @@
     {
       "position": 19,
       "team": {
-        "id": 354,
-        "shortName": "Crystal Palace",
-        "tla": "CRY",
-        "crest": "https://crests.football-data.org/354.png"
-      },
-      "playedGames": 17,
-      "won": 3,
-      "draw": 4,
-      "lost": 10,
-      "goalsFor": 22,
-      "goalsAgainst": 38,
-      "goalDifference": -16,
-      "points": 13
-    },
-    {
-      "position": 20,
-      "team": {
         "id": 349,
         "shortName": "Ipswich Town",
         "tla": "IPS",
@@ -340,6 +323,23 @@
       "goalsAgainst": 35,
       "goalDifference": -17,
       "points": 13
+    },
+    {
+      "position": 20,
+      "team": {
+        "id": 354,
+        "shortName": "Crystal Palace",
+        "tla": "CRY",
+        "crest": "https://crests.football-data.org/354.png"
+      },
+      "playedGames": 17,
+      "won": 3,
+      "draw": 3,
+      "lost": 11,
+      "goalsFor": 22,
+      "goalsAgainst": 39,
+      "goalDifference": -17,
+      "points": 12
     }
   ]
 }
