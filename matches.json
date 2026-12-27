@@ -11197,7 +11197,7 @@
       "matchday": 17,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-27T19:29:24Z",
+      "lastUpdated": "2026-12-27T19:30:28Z",
       "homeTeam": {
         "id": 354,
         "name": "Crystal Palace FC",
@@ -11235,7 +11235,7 @@
           "nationality": "England"
         }
       ],
-      "checkedAt": "2026-12-27T19:29:43.553Z"
+      "checkedAt": "2026-12-27T19:30:42.359Z"
     },
     {
       "area": {
@@ -23628,5 +23628,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-27T19:29:43.558Z"
+  "fetchedAt": "2026-12-27T19:30:42.362Z"
 }
