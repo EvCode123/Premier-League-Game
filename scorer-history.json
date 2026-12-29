@@ -2898,7 +2898,7 @@
   },
   "before": {
     "560712": {
-      "takenAt": "2026-12-29T22:12:51.278Z",
+      "takenAt": "2026-12-29T22:51:52.207Z",
       "goals": {
         "171": {
           "goals": 7,
@@ -3008,7 +3008,7 @@
       }
     },
     "560713": {
-      "takenAt": "2026-12-29T22:12:51.278Z",
+      "takenAt": "2026-12-29T22:51:52.207Z",
       "goals": {
         "6009": {
           "goals": 1,
@@ -3118,7 +3118,7 @@
       }
     },
     "560714": {
-      "takenAt": "2026-12-29T22:12:51.278Z",
+      "takenAt": "2026-12-29T22:51:52.207Z",
       "goals": {
         "3181": {
           "goals": 1,
@@ -3208,7 +3208,7 @@
       }
     },
     "560715": {
-      "takenAt": "2026-12-29T22:12:51.278Z",
+      "takenAt": "2026-12-29T22:51:52.207Z",
       "goals": {
         "612": {
           "goals": 1,
@@ -3313,7 +3313,7 @@
       }
     },
     "560717": {
-      "takenAt": "2026-12-29T22:12:51.278Z",
+      "takenAt": "2026-12-29T22:51:52.207Z",
       "goals": {
         "3257": {
           "goals": 7,
@@ -3408,7 +3408,7 @@
       }
     },
     "560718": {
-      "takenAt": "2026-12-29T22:12:51.278Z",
+      "takenAt": "2026-12-29T22:51:52.207Z",
       "goals": {
         "2074": {
           "goals": 3,
@@ -3512,103 +3512,8 @@
         }
       }
     },
-    "560720": {
-      "takenAt": "2026-12-29T12:27:39.741Z",
-      "goals": {
-        "3316": {
-          "goals": 1,
-          "team": 62,
-          "name": "James Tarkowski"
-        },
-        "4417": {
-          "goals": 2,
-          "team": 65,
-          "name": "Antoine Semenyo"
-        },
-        "7792": {
-          "goals": 1,
-          "team": 62,
-          "name": "Ainsley Maitland-Niles"
-        },
-        "7888": {
-          "goals": 1,
-          "team": 65,
-          "name": "Phil Foden"
-        },
-        "38101": {
-          "goals": 16,
-          "team": 65,
-          "name": "Erling Haaland"
-        },
-        "94091": {
-          "goals": 1,
-          "team": 65,
-          "name": "Iliman Ndiaye"
-        },
-        "99775": {
-          "goals": 2,
-          "team": 65,
-          "name": "Jeremy Doku"
-        },
-        "102603": {
-          "goals": 3,
-          "team": 65,
-          "name": "Enzo Fernández"
-        },
-        "107330": {
-          "goals": 1,
-          "team": 65,
-          "name": "Elliot Anderson"
-        },
-        "118489": {
-          "goals": 1,
-          "team": 65,
-          "name": "Marc Guéhi"
-        },
-        "122266": {
-          "goals": 1,
-          "team": 65,
-          "name": "Joško Gvardiol"
-        },
-        "131569": {
-          "goals": 1,
-          "team": 62,
-          "name": "Jake O'Brien"
-        },
-        "133242": {
-          "goals": 5,
-          "team": 65,
-          "name": "Rayan Cherki"
-        },
-        "140194": {
-          "goals": 4,
-          "team": 62,
-          "name": "Kiernan Dewsbury Hall"
-        },
-        "171995": {
-          "goals": 7,
-          "team": 62,
-          "name": "Thierno Barry"
-        },
-        "218525": {
-          "goals": 1,
-          "team": 62,
-          "name": "Tyler Dibling"
-        },
-        "250436": {
-          "goals": 1,
-          "team": 62,
-          "name": "Tyrique George"
-        },
-        "264281": {
-          "goals": 1,
-          "team": 62,
-          "name": "Harrison Armstrong"
-        }
-      }
-    },
     "560721": {
-      "takenAt": "2026-12-29T22:12:51.278Z",
+      "takenAt": "2026-12-29T22:51:52.207Z",
       "goals": {
         "641": {
           "goals": 5,
@@ -4094,6 +3999,11 @@
           "name": "Charalampos Kostoulas"
         }
       }
+    },
+    "560720": {
+      "takenAt": "2026-12-29T22:51:52.207Z",
+      "complete": true,
+      "scorers": {}
     }
   },
   "lastGoalCount": 463
