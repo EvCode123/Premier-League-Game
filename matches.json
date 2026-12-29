@@ -6,7 +6,7 @@
     "count": 380,
     "first": "2026-08-21",
     "last": "2027-05-30",
-    "played": 170
+    "played": 172
   },
   "competition": {
     "id": 2021,
@@ -11259,11 +11259,11 @@
       },
       "id": 560716,
       "utcDate": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-29T00:20:29Z",
+      "lastUpdated": "2026-12-29T21:28:48Z",
       "homeTeam": {
         "id": 322,
         "name": "Hull City AFC",
@@ -11279,21 +11279,28 @@
         "crest": "https://crests.football-data.org/341.png"
       },
       "score": {
-        "winner": null,
+        "winner": "AWAY_TEAM",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 5
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 3
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11620,
+          "name": "Thomas Bramall",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -11318,11 +11325,11 @@
       },
       "id": 560719,
       "utcDate": "2026-12-29T19:30:00Z",
-      "status": "TIMED",
+      "status": "FINISHED",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-29T00:20:29Z",
+      "lastUpdated": "2026-12-29T21:25:36Z",
       "homeTeam": {
         "id": 73,
         "name": "Tottenham Hotspur FC",
@@ -11338,21 +11345,28 @@
         "crest": "https://crests.football-data.org/397.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 1,
+          "away": 1
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 23568,
+          "name": "Jarred Gillett",
+          "type": "REFEREE",
+          "nationality": "Australia"
+        }
+      ]
     },
     {
       "area": {
@@ -11377,11 +11391,11 @@
       },
       "id": 560720,
       "utcDate": "2026-12-29T20:15:00Z",
-      "status": "TIMED",
+      "status": "IN_PLAY",
       "matchday": 18,
       "stage": "REGULAR_SEASON",
       "group": null,
-      "lastUpdated": "2026-12-29T00:20:29Z",
+      "lastUpdated": "2026-12-29T22:11:28Z",
       "homeTeam": {
         "id": 62,
         "name": "Everton FC",
@@ -11397,21 +11411,29 @@
         "crest": "https://crests.football-data.org/65.png"
       },
       "score": {
-        "winner": null,
+        "winner": "DRAW",
         "duration": "REGULAR",
         "fullTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         },
         "halfTime": {
-          "home": null,
-          "away": null
+          "home": 0,
+          "away": 0
         }
       },
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11443,
+          "name": "Chris Kavanagh",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ],
+      "checkedAt": "2026-12-29T22:12:49.759Z"
     },
     {
       "area": {
@@ -23627,5 +23649,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2026-12-29T12:27:34.919Z"
+  "fetchedAt": "2026-12-29T22:12:49.762Z"
 }
