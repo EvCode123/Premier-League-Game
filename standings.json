@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T22:03:21.726Z",
+  "updated": "2026-12-30T23:56:51.306Z",
   "table": [
     {
       "position": 1,
@@ -64,9 +64,9 @@
       "won": 9,
       "draw": 6,
       "lost": 3,
-      "goalsFor": 27,
+      "goalsFor": 29,
       "goalsAgainst": 19,
-      "goalDifference": 8,
+      "goalDifference": 10,
       "points": 33
     },
     {
@@ -133,8 +133,8 @@
       "draw": 7,
       "lost": 4,
       "goalsFor": 33,
-      "goalsAgainst": 26,
-      "goalDifference": 7,
+      "goalsAgainst": 28,
+      "goalDifference": 5,
       "points": 28
     },
     {
