@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:50:09.472Z",
+  "updated": "2026-12-30T22:03:21.726Z",
   "table": [
     {
       "position": 1,
@@ -9,14 +9,14 @@
         "tla": "ARS",
         "crest": "https://crests.football-data.org/57.png"
       },
-      "playedGames": 17,
-      "won": 11,
+      "playedGames": 18,
+      "won": 12,
       "draw": 5,
       "lost": 1,
-      "goalsFor": 29,
-      "goalsAgainst": 15,
-      "goalDifference": 14,
-      "points": 38
+      "goalsFor": 31,
+      "goalsAgainst": 16,
+      "goalDifference": 15,
+      "points": 41
     },
     {
       "position": 2,
@@ -55,6 +55,23 @@
     {
       "position": 4,
       "team": {
+        "id": 64,
+        "shortName": "Liverpool",
+        "tla": "LIV",
+        "crest": "https://crests.football-data.org/64.png"
+      },
+      "playedGames": 18,
+      "won": 9,
+      "draw": 6,
+      "lost": 3,
+      "goalsFor": 27,
+      "goalsAgainst": 19,
+      "goalDifference": 8,
+      "points": 33
+    },
+    {
+      "position": 5,
+      "team": {
         "id": 341,
         "shortName": "Leeds United",
         "tla": "LEE",
@@ -70,72 +87,55 @@
       "points": 30
     },
     {
-      "position": 5,
-      "team": {
-        "id": 64,
-        "shortName": "Liverpool",
-        "tla": "LIV",
-        "crest": "https://crests.football-data.org/64.png"
-      },
-      "playedGames": 17,
-      "won": 8,
-      "draw": 6,
-      "lost": 3,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
-      "goalDifference": 7,
-      "points": 30
-    },
-    {
       "position": 6,
-      "team": {
-        "id": 58,
-        "shortName": "Aston Villa",
-        "tla": "AVL",
-        "crest": "https://crests.football-data.org/58.png"
-      },
-      "playedGames": 17,
-      "won": 7,
-      "draw": 7,
-      "lost": 3,
-      "goalsFor": 31,
-      "goalsAgainst": 23,
-      "goalDifference": 8,
-      "points": 28
-    },
-    {
-      "position": 7,
       "team": {
         "id": 402,
         "shortName": "Brentford",
         "tla": "BRE",
         "crest": "https://crests.football-data.org/402.png"
       },
-      "playedGames": 17,
-      "won": 6,
+      "playedGames": 18,
+      "won": 7,
       "draw": 8,
       "lost": 3,
-      "goalsFor": 29,
-      "goalsAgainst": 17,
-      "goalDifference": 12,
-      "points": 26
+      "goalsFor": 32,
+      "goalsAgainst": 18,
+      "goalDifference": 14,
+      "points": 29
     },
     {
-      "position": 8,
+      "position": 7,
       "team": {
         "id": 61,
         "shortName": "Chelsea",
         "tla": "CHE",
         "crest": "https://crests.football-data.org/61.png"
       },
-      "playedGames": 17,
-      "won": 8,
+      "playedGames": 18,
+      "won": 9,
       "draw": 2,
       "lost": 7,
-      "goalsFor": 33,
+      "goalsFor": 37,
       "goalsAgainst": 30,
-      "goalDifference": 3,
-      "points": 26
+      "goalDifference": 7,
+      "points": 29
+    },
+    {
+      "position": 8,
+      "team": {
+        "id": 58,
+        "shortName": "Aston Villa",
+        "tla": "AVL",
+        "crest": "https://crests.football-data.org/58.png"
+      },
+      "playedGames": 18,
+      "won": 7,
+      "draw": 7,
+      "lost": 4,
+      "goalsFor": 33,
+      "goalsAgainst": 26,
+      "goalDifference": 7,
+      "points": 28
     },
     {
       "position": 9,
@@ -145,17 +145,34 @@
         "tla": "NEW",
         "crest": "https://crests.football-data.org/67.png"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "won": 7,
-      "draw": 4,
+      "draw": 5,
       "lost": 6,
-      "goalsFor": 26,
-      "goalsAgainst": 23,
+      "goalsFor": 28,
+      "goalsAgainst": 25,
       "goalDifference": 3,
-      "points": 25
+      "points": 26
     },
     {
       "position": 10,
+      "team": {
+        "id": 1044,
+        "shortName": "Bournemouth",
+        "tla": "BOU",
+        "crest": "https://crests.football-data.org/bournemouth.png"
+      },
+      "playedGames": 18,
+      "won": 7,
+      "draw": 5,
+      "lost": 6,
+      "goalsFor": 24,
+      "goalsAgainst": 23,
+      "goalDifference": 1,
+      "points": 26
+    },
+    {
+      "position": 11,
       "team": {
         "id": 322,
         "shortName": "Hull City",
@@ -172,7 +189,7 @@
       "points": 25
     },
     {
-      "position": 11,
+      "position": 12,
       "team": {
         "id": 73,
         "shortName": "Tottenham",
@@ -189,24 +206,24 @@
       "points": 24
     },
     {
-      "position": 12,
+      "position": 13,
       "team": {
-        "id": 1044,
-        "shortName": "Bournemouth",
-        "tla": "BOU",
-        "crest": "https://crests.football-data.org/bournemouth.png"
+        "id": 351,
+        "shortName": "Nottingham",
+        "tla": "NOT",
+        "crest": "https://crests.football-data.org/351.png"
       },
-      "playedGames": 17,
-      "won": 6,
-      "draw": 5,
-      "lost": 6,
-      "goalsFor": 22,
-      "goalsAgainst": 23,
-      "goalDifference": -1,
-      "points": 23
+      "playedGames": 18,
+      "won": 4,
+      "draw": 7,
+      "lost": 7,
+      "goalsFor": 19,
+      "goalsAgainst": 25,
+      "goalDifference": -6,
+      "points": 19
     },
     {
-      "position": 13,
+      "position": 14,
       "team": {
         "id": 62,
         "shortName": "Everton",
@@ -223,72 +240,55 @@
       "points": 19
     },
     {
-      "position": 14,
-      "team": {
-        "id": 351,
-        "shortName": "Nottingham",
-        "tla": "NOT",
-        "crest": "https://crests.football-data.org/351.png"
-      },
-      "playedGames": 17,
-      "won": 4,
-      "draw": 6,
-      "lost": 7,
-      "goalsFor": 17,
-      "goalsAgainst": 23,
-      "goalDifference": -6,
-      "points": 18
-    },
-    {
       "position": 15,
-      "team": {
-        "id": 71,
-        "shortName": "Sunderland",
-        "tla": "SUN",
-        "crest": "https://crests.football-data.org/71.png"
-      },
-      "playedGames": 17,
-      "won": 4,
-      "draw": 5,
-      "lost": 8,
-      "goalsFor": 16,
-      "goalsAgainst": 25,
-      "goalDifference": -9,
-      "points": 17
-    },
-    {
-      "position": 16,
-      "team": {
-        "id": 1076,
-        "shortName": "Coventry City",
-        "tla": "COV",
-        "crest": "https://crests.football-data.org/1076.png"
-      },
-      "playedGames": 17,
-      "won": 5,
-      "draw": 1,
-      "lost": 11,
-      "goalsFor": 18,
-      "goalsAgainst": 37,
-      "goalDifference": -19,
-      "points": 16
-    },
-    {
-      "position": 17,
       "team": {
         "id": 66,
         "shortName": "Man United",
         "tla": "MUN",
         "crest": "https://crests.football-data.org/66.png"
       },
-      "playedGames": 17,
-      "won": 3,
+      "playedGames": 18,
+      "won": 4,
       "draw": 5,
       "lost": 9,
-      "goalsFor": 23,
+      "goalsFor": 25,
       "goalsAgainst": 35,
-      "goalDifference": -12,
-      "points": 14
+      "goalDifference": -10,
+      "points": 17
+    },
+    {
+      "position": 16,
+      "team": {
+        "id": 71,
+        "shortName": "Sunderland",
+        "tla": "SUN",
+        "crest": "https://crests.football-data.org/71.png"
+      },
+      "playedGames": 18,
+      "won": 4,
+      "draw": 5,
+      "lost": 9,
+      "goalsFor": 16,
+      "goalsAgainst": 27,
+      "goalDifference": -11,
+      "points": 17
+    },
+    {
+      "position": 17,
+      "team": {
+        "id": 1076,
+        "shortName": "Coventry City",
+        "tla": "COV",
+        "crest": "https://crests.football-data.org/1076.png"
+      },
+      "playedGames": 18,
+      "won": 5,
+      "draw": 1,
+      "lost": 12,
+      "goalsFor": 19,
+      "goalsAgainst": 40,
+      "goalDifference": -21,
+      "points": 16
     },
     {
       "position": 18,
@@ -298,13 +298,13 @@
         "tla": "FUL",
         "crest": "https://crests.football-data.org/63.png"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "won": 2,
       "draw": 7,
-      "lost": 8,
-      "goalsFor": 15,
-      "goalsAgainst": 27,
-      "goalDifference": -12,
+      "lost": 9,
+      "goalsFor": 16,
+      "goalsAgainst": 29,
+      "goalDifference": -13,
       "points": 13
     },
     {
@@ -315,13 +315,13 @@
         "tla": "CRY",
         "crest": "https://crests.football-data.org/354.png"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "won": 3,
       "draw": 4,
-      "lost": 10,
+      "lost": 11,
       "goalsFor": 23,
-      "goalsAgainst": 39,
-      "goalDifference": -16,
+      "goalsAgainst": 41,
+      "goalDifference": -18,
       "points": 13
     },
     {
@@ -332,13 +332,13 @@
         "tla": "IPS",
         "crest": "https://crests.football-data.org/349.png"
       },
-      "playedGames": 17,
+      "playedGames": 18,
       "won": 3,
       "draw": 4,
-      "lost": 10,
+      "lost": 11,
       "goalsFor": 18,
-      "goalsAgainst": 35,
-      "goalDifference": -17,
+      "goalsAgainst": 39,
+      "goalDifference": -21,
       "points": 13
     }
   ]

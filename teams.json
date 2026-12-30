@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:50:09.597Z",
+  "updated": "2026-12-30T22:03:21.822Z",
   "teams": [
     {
       "id": 57,
@@ -425,6 +425,11 @@
           "id": 244778,
           "name": "Estevao",
           "position": "Offence"
+        },
+        {
+          "id": 305023,
+          "name": "Chizzy Ezenwata",
+          "position": null
         }
       ]
     },
@@ -1428,6 +1433,11 @@
           "id": 290809,
           "name": "Jocelin Bi",
           "position": "Offence"
+        },
+        {
+          "id": 305022,
+          "name": "Ben Kindon",
+          "position": null
         }
       ]
     },
