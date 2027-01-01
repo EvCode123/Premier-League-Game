@@ -11953,7 +11953,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 210717,
+          "name": "Farai Hallam",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -23697,5 +23704,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2027-01-01T12:44:56.608Z"
+  "fetchedAt": "2027-01-01T22:14:31.234Z"
 }

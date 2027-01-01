@@ -3933,7 +3933,7 @@
   },
   "before": {
     "560722": {
-      "takenAt": "2027-01-01T12:45:00.528Z",
+      "takenAt": "2027-01-01T22:14:36.067Z",
       "goals": {
         "3181": {
           "goals": 1,
@@ -4033,7 +4033,7 @@
       }
     },
     "560723": {
-      "takenAt": "2027-01-01T12:45:00.528Z",
+      "takenAt": "2027-01-01T22:14:36.067Z",
       "goals": {
         "641": {
           "goals": 5,
@@ -4243,7 +4243,7 @@
       }
     },
     "560725": {
-      "takenAt": "2027-01-01T12:45:00.528Z",
+      "takenAt": "2027-01-01T22:14:36.067Z",
       "goals": {
         "171": {
           "goals": 7,
@@ -4358,7 +4358,7 @@
       }
     },
     "560726": {
-      "takenAt": "2027-01-01T12:45:00.528Z",
+      "takenAt": "2027-01-01T22:14:36.067Z",
       "goals": {
         "4309": {
           "goals": 1,
@@ -4473,7 +4473,7 @@
       }
     },
     "560727": {
-      "takenAt": "2027-01-01T12:45:00.528Z",
+      "takenAt": "2027-01-01T22:14:36.067Z",
       "goals": {
         "1780": {
           "goals": 1,
@@ -4582,8 +4582,128 @@
         }
       }
     },
+    "560728": {
+      "takenAt": "2027-01-01T22:14:36.067Z",
+      "goals": {
+        "612": {
+          "goals": 1,
+          "team": 67,
+          "name": "Yoane Wissa"
+        },
+        "2074": {
+          "goals": 3,
+          "team": 61,
+          "name": "Pedro Neto"
+        },
+        "3320": {
+          "goals": 2,
+          "team": 61,
+          "name": "Jordan Henderson"
+        },
+        "7798": {
+          "goals": 2,
+          "team": 67,
+          "name": "Joe Willock"
+        },
+        "7934": {
+          "goals": 2,
+          "team": 67,
+          "name": "Jacob Murphy"
+        },
+        "8076": {
+          "goals": 10,
+          "team": 67,
+          "name": "Harvey Barnes"
+        },
+        "10653": {
+          "goals": 1,
+          "team": 67,
+          "name": "Joelinton"
+        },
+        "81082": {
+          "goals": 1,
+          "team": 67,
+          "name": "Sven Botman"
+        },
+        "82140": {
+          "goals": 7,
+          "team": 61,
+          "name": "Morgan Rogers"
+        },
+        "103125": {
+          "goals": 9,
+          "team": 61,
+          "name": "João Pedro"
+        },
+        "111437": {
+          "goals": 1,
+          "team": 67,
+          "name": "Jacob Ramsey"
+        },
+        "121103": {
+          "goals": 3,
+          "team": 61,
+          "name": "Moisés Caicedo"
+        },
+        "142732": {
+          "goals": 1,
+          "team": 67,
+          "name": "Malick Thiaw"
+        },
+        "144892": {
+          "goals": 4,
+          "team": 61,
+          "name": "Cole Palmer"
+        },
+        "150599": {
+          "goals": 4,
+          "team": 61,
+          "name": "Emanuel Emegha"
+        },
+        "166376": {
+          "goals": 2,
+          "team": 67,
+          "name": "Anthony Elanga"
+        },
+        "169324": {
+          "goals": 1,
+          "team": 67,
+          "name": "William Osula"
+        },
+        "170440": {
+          "goals": 2,
+          "team": 61,
+          "name": "Levi Colwill"
+        },
+        "172738": {
+          "goals": 1,
+          "team": 61,
+          "name": "Romeo Lavia"
+        },
+        "191140": {
+          "goals": 1,
+          "team": 67,
+          "name": "Lewis Hall"
+        },
+        "213511": {
+          "goals": 3,
+          "team": 67,
+          "name": "Matias Fernandez-Pardo"
+        },
+        "244778": {
+          "goals": 2,
+          "team": 61,
+          "name": "Estevao"
+        },
+        "249312": {
+          "goals": 1,
+          "team": 67,
+          "name": "Bazoumana Touré"
+        }
+      }
+    },
     "560729": {
-      "takenAt": "2027-01-01T12:45:00.528Z",
+      "takenAt": "2027-01-01T22:14:36.067Z",
       "goals": {
         "3392": {
           "goals": 1,
@@ -4673,7 +4793,7 @@
       }
     },
     "560730": {
-      "takenAt": "2027-01-01T12:45:00.528Z",
+      "takenAt": "2027-01-01T22:14:36.067Z",
       "goals": {
         "3257": {
           "goals": 8,
@@ -4779,6 +4899,116 @@
           "goals": 1,
           "team": 397,
           "name": "Chema Andrés"
+        }
+      }
+    },
+    "560731": {
+      "takenAt": "2027-01-01T22:14:36.067Z",
+      "goals": {
+        "3992": {
+          "goals": 5,
+          "team": 73,
+          "name": "James Maddison"
+        },
+        "4417": {
+          "goals": 2,
+          "team": 65,
+          "name": "Antoine Semenyo"
+        },
+        "7878": {
+          "goals": 2,
+          "team": 73,
+          "name": "Dominic Solanke"
+        },
+        "7888": {
+          "goals": 1,
+          "team": 65,
+          "name": "Phil Foden"
+        },
+        "7994": {
+          "goals": 1,
+          "team": 73,
+          "name": "Ben Davies"
+        },
+        "38101": {
+          "goals": 16,
+          "team": 65,
+          "name": "Erling Haaland"
+        },
+        "66896": {
+          "goals": 2,
+          "team": 73,
+          "name": "Omar Marmoush"
+        },
+        "77399": {
+          "goals": 1,
+          "team": 73,
+          "name": "Mohammed Kudus"
+        },
+        "94091": {
+          "goals": 1,
+          "team": 65,
+          "name": "Iliman Ndiaye"
+        },
+        "98566": {
+          "goals": 2,
+          "team": 73,
+          "name": "Jan Paul van Hecke"
+        },
+        "99775": {
+          "goals": 2,
+          "team": 65,
+          "name": "Jeremy Doku"
+        },
+        "102603": {
+          "goals": 3,
+          "team": 65,
+          "name": "Enzo Fernández"
+        },
+        "107330": {
+          "goals": 1,
+          "team": 65,
+          "name": "Elliot Anderson"
+        },
+        "118489": {
+          "goals": 1,
+          "team": 65,
+          "name": "Marc Guéhi"
+        },
+        "119265": {
+          "goals": 1,
+          "team": 73,
+          "name": "Conor Gallagher"
+        },
+        "122266": {
+          "goals": 1,
+          "team": 65,
+          "name": "Joško Gvardiol"
+        },
+        "133242": {
+          "goals": 5,
+          "team": 65,
+          "name": "Rayan Cherki"
+        },
+        "171977": {
+          "goals": 1,
+          "team": 73,
+          "name": "Mathys Tel"
+        },
+        "177040": {
+          "goals": 1,
+          "team": 73,
+          "name": "Archie Gray"
+        },
+        "193622": {
+          "goals": 1,
+          "team": 73,
+          "name": "Lucas Bergvall"
+        },
+        "272687": {
+          "goals": 1,
+          "team": 73,
+          "name": "Luca Williams-Barnett"
         }
       }
     }
@@ -5333,5 +5563,5 @@
       }
     }
   },
-  "lastGoalCount": 489
+  "lastGoalCount": 493
 }
