@@ -12019,7 +12019,14 @@
       "odds": {
         "msg": "Activate Odds-Package in User-Panel to retrieve odds."
       },
-      "referees": []
+      "referees": [
+        {
+          "id": 11520,
+          "name": "Paul Tierney",
+          "type": "REFEREE",
+          "nationality": "England"
+        }
+      ]
     },
     {
       "area": {
@@ -23704,5 +23711,5 @@
       "referees": []
     }
   ],
-  "fetchedAt": "2027-01-02T02:42:00.864Z"
+  "fetchedAt": "2027-01-02T11:25:42.413Z"
 }
