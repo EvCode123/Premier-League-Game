@@ -3933,7 +3933,7 @@
   },
   "before": {
     "560722": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "3181": {
           "goals": 1,
@@ -4033,7 +4033,7 @@
       }
     },
     "560723": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "641": {
           "goals": 5,
@@ -4152,98 +4152,8 @@
         }
       }
     },
-    "560724": {
-      "takenAt": "2027-01-01T12:45:00.528Z",
-      "goals": {
-        "3316": {
-          "goals": 1,
-          "team": 62,
-          "name": "James Tarkowski"
-        },
-        "3475": {
-          "goals": 1,
-          "team": 341,
-          "name": "Nico Elvedi"
-        },
-        "4184": {
-          "goals": 2,
-          "team": 341,
-          "name": "Jayden Bogle"
-        },
-        "4955": {
-          "goals": 2,
-          "team": 341,
-          "name": "Sean Longstaff"
-        },
-        "5613": {
-          "goals": 2,
-          "team": 341,
-          "name": "James Justin"
-        },
-        "7792": {
-          "goals": 1,
-          "team": 62,
-          "name": "Ainsley Maitland-Niles"
-        },
-        "7839": {
-          "goals": 10,
-          "team": 341,
-          "name": "Dominic Calvert-Lewin"
-        },
-        "7974": {
-          "goals": 1,
-          "team": 341,
-          "name": "Daniel James"
-        },
-        "16058": {
-          "goals": 4,
-          "team": 341,
-          "name": "Noah Okafor"
-        },
-        "65843": {
-          "goals": 3,
-          "team": 341,
-          "name": "Anton Stach"
-        },
-        "113262": {
-          "goals": 1,
-          "team": 341,
-          "name": "Brenden Aaronson"
-        },
-        "131569": {
-          "goals": 1,
-          "team": 62,
-          "name": "Jake O'Brien"
-        },
-        "140194": {
-          "goals": 4,
-          "team": 62,
-          "name": "Kiernan Dewsbury Hall"
-        },
-        "171995": {
-          "goals": 7,
-          "team": 62,
-          "name": "Thierno Barry"
-        },
-        "218525": {
-          "goals": 1,
-          "team": 62,
-          "name": "Tyler Dibling"
-        },
-        "250436": {
-          "goals": 1,
-          "team": 62,
-          "name": "Tyrique George"
-        },
-        "264281": {
-          "goals": 1,
-          "team": 62,
-          "name": "Harrison Armstrong"
-        }
-      }
-    },
     "560725": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "171": {
           "goals": 7,
@@ -4358,7 +4268,7 @@
       }
     },
     "560726": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "4309": {
           "goals": 1,
@@ -4473,7 +4383,7 @@
       }
     },
     "560727": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "1780": {
           "goals": 1,
@@ -4583,7 +4493,7 @@
       }
     },
     "560728": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "612": {
           "goals": 1,
@@ -4703,7 +4613,7 @@
       }
     },
     "560729": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "3392": {
           "goals": 1,
@@ -4793,7 +4703,7 @@
       }
     },
     "560730": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "3257": {
           "goals": 8,
@@ -4903,7 +4813,7 @@
       }
     },
     "560731": {
-      "takenAt": "2027-01-01T22:54:27.982Z",
+      "takenAt": "2027-01-02T02:42:07.176Z",
       "goals": {
         "3992": {
           "goals": 5,
@@ -5559,6 +5469,32 @@
           "goals": 1,
           "team": 1044,
           "name": "Justin Kluivert"
+        }
+      }
+    },
+    "560724": {
+      "takenAt": "2027-01-02T02:42:07.176Z",
+      "complete": true,
+      "scorers": {
+        "4955": {
+          "goals": 1,
+          "team": 341,
+          "name": "Sean Longstaff"
+        },
+        "7839": {
+          "goals": 1,
+          "team": 341,
+          "name": "Dominic Calvert-Lewin"
+        },
+        "16058": {
+          "goals": 1,
+          "team": 341,
+          "name": "Noah Okafor"
+        },
+        "140269": {
+          "goals": 1,
+          "team": 62,
+          "name": "Carlos Alcaraz"
         }
       }
     }
